@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+    integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+  <title>js revesion</title>
+
+
+</head>
+ <style>
+  html {
+    scroll-behavior: smooth;
+  }
+  li {
+    margin-bottom: 100px
+  }
+  img {
+    max-width: 100%;
+  }
+  .nav a {
+    background: white;
+    color: #4a7db1;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+    font-weight: bold;
+    text-decoration: none
+  }
+
+  .cont {
+    width: 90%;
+    margin: auto
+  }
+
+  body {
+    padding-left: 50px;
+    background: #4a7db1;
+    color: white;
+    font-family: arial;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 55px;
+    word-break: break-word
+  }
+  .modify h1 a{color: white;text-decoration: none; }
+  .unvis {
+    visibility: hidden;
+  }
+
+</style>  
+
+<body>
+
+
+
+<span id="up" class="unvis" style="cursor: pointer;transition:.5s;background:white;color:#4a7db1;border-radius:10px;padding:5px;position: fixed;right:10px;bottom: 10px;">UP</span>
+
+
+
+
+  <div  class="cont">
+
+
+    <div>
+      <h1 id="script">javascript kmr, zero, maxmilian </h1>
+      <p>what is iterable mean ? any thing we can use for of with it</p>
+      <p><mark>javascript py7slha compile on the fly fe el browser 3la 3ks lo8at tania py7slha comile during the development</mark></p>
+      <p>el browser feh 7aga esmha <mark>javascript engine</mark> de ly pt3ml compile le javascript code read and understand code</p>
+      <p>javascript is a single thread y3ny el code pytnfz line by line fe 7aga esmha call stack msal 3la kda el alert py3ml block we freez le ai code p3d el alert l8ayt ma ytnfz el alert p3d kda pa2y el code ytnfz</p>
+      <p>el single tread dh pytnfz 3n tre2 el javascript engine lkn fe 7aga tania esmha javascript run time web api fe el browser ptt3amel m3 el  el asyncrouns dh py5ly el code ytnfz be shkl mokhtlf </p>
+      <p>be m3na el code pytnfz line by line lkn lo h odamo aysncrouns function hyd5ol 3la el line ly p3do m4 hy3ml block le el code 3la ma el async y5ls l2 </p>
+      <p><mark>- variables and conestant </mark><br>
+        el variable t2dr t8yr kemto fe ai w2t <br>
+        el conestent kymto sapta lo 7awlt t8yrha hyzhrlk error
+      </p>
+      <p>javascript is a case senstive y3ny el 7rof capital or small are differnte</p>
+      <p>under score is allowed in variables names but it bad pracitce the camelCase is better</p>
+      <p>-koa3ed esm el variables : mynf3sh tpd2 esm el variable be rkm , mynf3sh tst5dm be ai 3lama 8er dol $, _ ,
+        mynf3sh msafa fe esm el variable ,, t2dr tstkhdm tre2et el camel case</p>
+      <p>- js is a dynamic language py7slha compile on the fly m4 zi lo8at tania py7slha compile during the development y3ny lo mot8yer kymto number t23dr p3d shoia t5leh string </p>
+      <p>js is a weekly type programming langyage m3naha enk m4 lazem t7dd el data type we enta be tedeclare variable 3la 3ks lo8at tania lazem t7dd el data type</p>
+      <p>ai browser pykon feh built in javascript engin 34an ycopmile javascript we mn hna gt el fkra en m4 lazem el js engin ykon fe el browser momken ykon fe mkan tany fa 3mlo node js we p2ena nst5dm js fe el backend kman </p>
+      <p> <mark>Data types</mark> </p>
+      <p>- fe no3en mn el data </p>
+      <p>- awel no3 el <mark>primitive values:</mark></p>
+      <img src="images/pvalues.PNG" alt="">
+      <p>- tany no3 el <mark>objects:</mark></p>
+      <img src="images/objects.PNG" alt="">
+      <p>-el data fe mnha <mark>mutable</mark> we dht2dr t8yr fe goz2 mn el kymapta3to zi el array we el object l2n el
+        array mslan pytkon mn mgmo3a mn el kym t2dr t8yr fe kema mnhom we hy2sr 3la el array el asly m4 hy3ml nos5a gdeda</p>
+      <p>-we fe <mark>immutable</mark> we mt2dr4 t8yr fegoz2 mn kymtha zi el number we el string msal klmet ahmed lo 7pet t4el mnha el msafa be el method trim() el ntiga m4 ht2sr 3la el string el asly</p>
+      <p>- <mark>undifined</mark> el kyma el default le ai variable ai variable mlo4 kyma kymto htkon undifined
+        <br>
+        <mark>null</mark> m3naha enta 7atet kyma null le variable
+      </p>
+      <p>- <mark>comments</mark> fe single line // >>>> we fe multi line /* */</p>
+
+      <p>- <mark>operators</mark> 3lamat el (+,*,-,/) dolesmhom operators</p>
+      <p>- <mark>operand</mark> dol el rkmen ly pt3ml 3lehom 3mlia 7sapia</p>
+
+      <p>- <mark>unary operators</mark> we dh pyakhod operand wa7ed zi <mark>typeof()</mark></p>
+      <p>- <mark>binary operators</mark> wee dh pyakhod etnen operand zi (+,-,/,*)</p>
+
+      <p>- <mark>arthimitec operators</mark> el mo3amlat el 7sapya (+,/,*,-)</p>
+      <p><mark>%</mark> de m3naha pa2y el2sma y3ny mslan 7 / 2 feha el wahed y3ny atr7 kam mn el sap3a 34an t2pl el esma 3la 2</p>
+      <p>- <mark>**</mark> el os zi mslan 2 ** 3 we dh la yons7 be est5damo 3a4an m4 md3om fe kol el motsf7at</p>
+      <p>- <mark>assignment operator</mark> = dh esmo mo3amel el mosawah ptstkhdmo 3a4an t7ot kema le variable</p>
+
+      <p>- <mark>increment ++</mark> ,,, <mark>decriment --</mark></p>
+      <p>- <mark>postfix</mark> x++ y3ny el kymaapl el zyada</p>
+      <p>- <mark>prefex</mark> ++x el kyma p3d el zyada</p>
+      <p>- <mark>grroup operator</mark> (5+3) - 5 el 3mlyat ly pen el akoas</p>
+
+
+      <p>- <mark>compareson operator</mark> de daiman ptrg3 kyma boleean true ao false (>,<,==,===,>=,<=,!=,!==)</p> <p>
+            - <mark>==</mark> mtsawen fe el kyma we la y4trt el tsawy fe el datatype</p>
+      <p>- <mark>===</mark> yshtrt el tsawy fe el kyma we el datatype</p>
+      <p>- <mark>!==</mark> yshtrt 3dm el tsawy fe el kyma we el datatype</p>
+      <p>- <mark>!=</mark> yshtrt 3dm el tsawy fe el kyma fkt</p>
+      <p>- <mark>logical operators:</mark></p>
+      <p>- (&& = and) y3ny lazem el 4rten ykono true, (|| = or) momken 4rt wa7ed yb2atruem4lazem el etnen</p>
+      <p>me hytnfz el awel fe el 3mlyat el 7sapya >> el akoas akwa 7aga tp lo nfs el stra fe 7agten nfs el aoloia men
+        hytnfz feho zi el 2sma we el drp hytnfzo mn el ymen le elshmal</p>
+      <p>- lo est5dmt 3lamet el gm3 m3 tow strings hy3ml concatenet benhom</p>
+
+      <p>- <mark>if statement</mark> lo ly goa el tow brackets kemto true ly ben el curly brackets hytnfz (if,else if
+        ,else)</p>
+      <p>- lo amr w7ed t2dr t4el el akoas kda <mark>if (true) console.log("ssss")</mark></p>
+      <p>- <mark>ternary operator</mark> if condition btre2a mokhtsra</p>
+      <p>- <mark>let x = 5 > 6 ? "okay" : "not okay"</mark> console.log(x) hytp3lk okay fe 7alet t7kok el 4rt not okay
+        fe 7alet 3dm t7kok el 4rt</p>
+      <p>ternary operator lo fe if else</p>
+      <p>condition1 ? console.log() : condtion2 ? console.log() : condition3 ? console.log() : "hna ht7ot else y3ny kol ly fat false nfz dh"</p>
+      <p>ezai te convert ai value le true or false pt7ot aplha <mark>!!</mark> console.log(!!'') string fady hyrg3lk false</p>
+      <p>- <mark>switch</mark> tre2a tania lektapet if condition</p>
+      <p>- el rkm ly gmp klmet case dh m3nah lo el mot8yr x kemto 1 ao 2 we hakaza <br>
+        t2dr tktp el case kda case 1: {} we t2dr tktp mn 8er curly brackets <br>
+        default m3naha lo mfesh ai case et722t nfz el defallut ,,, btst5dm klmet break p3d kol case 3a4an lo case
+        etnfzt yfrml we mykml4 3la pa2y el cases , switch ptkaren be tre2et ===
+      </p>
+
+      <img src="images/switch.PNG" alt="">
+      <h2><mark>Loop</mark></h2>
+      <p>
+        el loop pytkon mn tlt 7gat awel 7aga no2tet el entlak htpd2 mn 0 wlla wa7ed wlla eh pzpt tany 7aga condition awel ma el condition dh yt722 el loop pyo2f talet 7aga enk m3 kol mr7la fe el loop ptzod ao t2ll no2tet el entlak pta3tk
+      </p>
+      <p>- el loop no3een no3 pt7dd 3dd tkrar mo3yn p3d kda el loop yo2f we no3 pt7dd 4rt mo3yn yo2f 3ndo el tkrar</p>
+      <p>awel no3 pt7dd 3dd mrat el tkrar <mark>for loop</mark></p>
+      <p>- tany no3 pt7dd 4rt mo3yn we dh 3n tre2 <mark>while , do while</mark></p>
+      <p>- do while pynfz el awamer el awel p3d kda y4of el 4rt et722 wlla l2 while pt4of el 4rt el awel apl ma tnfz el
+        awmer y3ny do while ptnfz el awamer mra 3la el akl</p>
+      <img src="images/while.PNG" alt="">
+
+      <p>- <mark>break , continue</mark> break m3naha w2f el loop l8ayet hna ,,,, continue m3naha tgahl el mr7la de mn
+        el loop ml7oza mohma continue ptl8i ai code fe el str ly p3dha zi el return kda fe el function</p>
+      <img src="images/break.PNG" alt="">
+      <p><mark>Loop Label</mark></p>
+      <p>- lo 3ndk loop goa loop we 3ayez 3nd mr7la mo3yna to2f el loop el ap yb2a lazem tdy le kol loop esm 5as beh be
+        el shkl dh</p>
+      <img src="images/esm.PNG" alt="">
+      <p>for(let i =0;i < 10;i++)  el i hna m4 mt4afa 8e dakhel el loop lo t7t el llop 3mlt console le el i hydek error</p>
+      <p>for() kol 7aga dakhel el kosen dol e5tyary y3ny 3la spel el msal let i = 0 tkon pra el loop kda let i = 0 for(;i< 5;i++) 5la palk mn el semecolon mfesh aplha 7aga  </p>
+      <p>ai 7aga htsepha fadya 7ot mkanha ;</p>
+      <p>i++ t2dr t7otha dakhel el loop let i = 0 for(;i< 5;) {i++}</p>
+      <p>t2dr kman t4el el condition t7oto dakhel el loop let i = 0 for(;;) {i++ if(i==5) break;}</p>
+
+      <p>- <mark>function</mark> lma ptktp function we tdeha name kda esmha <mark>function declration</mark></p>
+      <p>- lo mrrt arguments zyada le function hytagahl el zyada</p>
+      <p>- lo mrrt arguments a2l mn el parameters hytp3lk undefined fe el 7ala de ptst5dm <br>
+        <mark>default parameters</mark> be el shkl dh function(n=0,x=5)
+      </p>
+      <p>lo function feha etnen parameter we mrrt tlata arguments hyrmy el talet feel zpala typ lo 3ayz t5zn ai
+        arguments zyada fe array est5dm <mark> rest parameter</mark> function name(p1,p2,...zyada)
+        {console.log(p1,p2,zyada)}</p>
+      <p>lo hygelk 3dd enta mt3rfo4 mn el arguments est2plo be el rest parameters kda let x  = (...argu) => {}</p>
+      <p>- el function pto2f 3nd el <mark>return</mark></p>
+      <p>- <mark>void function</mark> y3ny mpt3mlsh return le 7aga</p>
+      <p>- el function fe javascript first class y3ny eh first class : <br>
+        y3ny y2dr t7otha kymale variable kda let x = function() <br>
+        we lmategy tstd3y el function de be tstd3yha be esm el variable <br>
+        we de esmha anonimous function 3a4an mn 8er esm <br>
+        we de kda esmha <mark>function expretion</mark> <br>
+        lo function leha esm 3ady hykon esmha <mark>function decleration</mark>
+      </p>
+      <p>- we momekn te call el function mn variable kda let x = myFun() >>> console.log(x())</p>
+      <p>
+         lo nadet 3la function declaration apl el str pta3 el function ht4t8l 3ady 34n el function declaration py7slha hoistin lkm lo function experstion be let hydrp error 34an let const m4 py7slhom hoisting we var hydrp prdo 34an var py7slha hositing ps ptrf3 el declaration ps mn 8er el value
+      </p>
+      <p>diffiernce between function expersion and function declaration en el expersion mpy7slhash hoisting py7sl hoisting le el variable ly 4ayl el function lkn el function declation py7slha hoisting wt5zen el function fe variable de 7aga koisa 34an tftkr tnady 3la el function p3d en4a2ha we lo nset hydrp error yfkrk lkn fe el nhaya el etnen s7</p>
+      <p>- <mark>arrow function</mark> el arrow function tre2a mo5tsra le ktapet el anonimous function <br>
+        <mark>let myFun = y => y++ >>> console.log(myFun(5))</mark>
+      </p>
+      <p>- lo fe el arrow function 3ndk parameter wa7ed t2dr tktpo mn 8er akoas <br>
+
+        - lo 3ndk amr wa7ed t2dr tktpo mn 8er klmet return wlla el two curly brackets</p>
+
+      <p>- <mark>pure function</mark> de function ptt3amel m3 el parameers pto3ha fkt weel variables ly goaha fkt lo
+        et3amlet m3 variables mn bra tb2a m4 pure function we de faidtha monzma aktr we lma trage3 error htkt4fo pshola
+      </p>
+      <p>kman el pure m4 pt3ml ai t8yrat 3la ai code outside the function we dayman ptreturn nfs el output le nfs el argument</p>
+      <p>lkn el impure pt3ml t8er fe el variables ly pra el function we kman momken kol mra tetl3 output mo5tlf le nfs el argument y3ny ptst2pl argument we t3ml 3lehom 3mlia 7sapia mslan we kol mra ttl3 nateg mokhtlf</p>
+      <p><mark>lexical scope in javascript</mark> de 7aga 5asa be el functions lma t3ml access le variable we el var dh pra el function el behavior dh esmo lexical scope</p>
+      <p>m3loma  : lo fe function goa function yb2a el inner function de t2dr te accsess ai 7aga fe el function el outer</p>
+      <p><mark>closuers</mark></p>
+      <p>py2olk lo fe function outer we goaha function inner we el inner de ptnady 3la 7aga mn el outer yb2a el inner function de yotlk 3leha <mark>closure</mark> we lo get t3ml console.dir(functionNameWithoutCosen) lo 3mlt console.dir le function ptst3ml var mn parent function htla2y el closure etp3lk fe el console</p>
+      <p>el function el outer de momken treturn el function el inner we ana h7fz el call pta3 el function el outer fe variable let x  = outer() asp7 dlo2ty kemet el x ptsawy function kamla 3ayz p2a a4of kemet el x htnady 3leha as a function 34an hia already 4ayla function console.log(x())</p>
+      <p>py2olk lo el function el child ptnady 3la var mn el parent function we p3d kda el variable dh kymto et8yrt el inner function ht7s be el t8eer 34an dh reference  34an kda py2olk en el closures 3opara 3n mgmo3et fucntions dakhel p3dha el inner dayman py7s be el t8erat ly 7slt fe variable el parent 34an 3la nfs el reference</p>
+      <p>every function is closure because every function can access what outside it</p>
+      <p>
+          fe msal m4hor hna eno y3mlk loop pylf tlt mrat we goa el loop settimeout pttp3 el i pta3et el loop we el nateg hykon enoo hytp3 arp3a tlt mrat leh tp3 kda ? 
+      </p>
+      <p>el fkra en el settimeout de asyn function fa el loop m4 hystnaha t5ls we hyd5ol fe el str ly p3do l8ayet ma el loop y5ls p3d kda yrg3 ynfz el el tlata settimeout ly etcryto fe el for loop el loop 5las 5ls we el i kymtha zadt fe el loop p2t arp3a fa el tlata settimeout hytp3o 4 kol dh lo be var lkn lo el loop  be let hytp3lk el arkam mzpota 34an local scope fa kol lfa mn el loop leeha reference 5as beha be3ml scope gded kol mra m4 glopal zi el var</p>
+      <p>fe el 3ady en el primitive value btkon by value y3ny lo 3mlt x = 5 we y = x el  t8er ly hy7sl fe x m4 hysm3 fe y kol wa7ed moskl ela fe el function lo x pr el function we y goa el function we 3mlt y = x yb2a el t8eer fe y hysm3 fe x</p>
+      <p>recursion function call it self ptnady nfsha htfedl lo 3ndk nested array of objects we enta mt3rf4 kol object feh kam nested array el 7l enk tst5dm el recursion we el function tnady 3la nfsha kol ma el 4rt yt722</p>
+      <p> <mark>scope:</mark></p>
+      <p><mark>local scope</mark> we dh variable goa function m2drsh awslo 8er mn goa el function</p>
+      <p>function 3mlt gowaha console.log(varNAme) hydow goa el function el awel 3la varname lo l2ah hytp3o lo l2 hydow 3leh prah el function</p>
+      <p><mark>glopal scope</mark> we dh variable a2dr awslo mn ai mkan</p>
+      <p><mark>lexical scope :</mark></p>
+      <p>typ lo function goa function we 3mlt console.log le kemet mot8yr mn dakhel el function el child we el motghyr
+        mogod da5el el function el parent hytp3o 3ady</p>
+      <p>laken lo el 3ks ,, 3mlt console.log mn el function el parent le motghyr deakhel el function el child hy2olk
+        undifined</p>
+      <p><mark>function scope</mark> we el scope dh pyt3ml lma te declare function <br>
+        <mark>block scope</mark> we el scope dh pyt3ml lma tktp ai code ben curly brackets zi if condition aw for loop
+      </p>
+      <p>
+          ai variable be var t2dr t3mlo redeclare m4 hydrp lkn let const hydrp m3na kda lo 3rft var glopal esmo x we rg3t 3mlt redeclare dakhel local scope if condition mslan we t7t khales console.log(x) hytp3 ly fe el local scope typ 3ayz ly mogod fe local scope m2dr4 awslo mn pra est3ml let const
+      </p>
+      <p><mark>-self invoke function</mark> de function bttnfz mn 8er ma t3mlha estd3a2 <br>
+        pttktp kda (function name(x) { console.log(x) }<br> )(5)
+      </p>
+      <p>mynf3sh p3d ma 3mlt self invoke function tsd3y el function de tany</p>
+      <p>faydet el self invoke function en mlf el javascript pta3k pytkon mn code el js el khas pek we code mktpat tania
+        fa momken el variables td5ol fe p3d ttgnp el moshkla de be enk tktp el code el khas bek dakhel self invoke
+        function</p>
+
+      <p><mark>-hoisting</mark> awel ma mlf el javascrip be yload pysl t3ref lekol el function ma3ada el function
+        expresion ly hya btb2a kymale variable m3na kda enk t2dr tstd3y function apl el declaration pta3ha l2n ael ma
+        sf7et js pe tload el function declaration py7slha hoisting pttrrf3 y3ny</p>
+      <p>- tany 7aga py7slha hoisting hya el variables pttrf el variablesps lkn al kymapta3tha m4 pttrf3 3a4an kda lo
+        get te console.log levariable apl el declartion pta3o hytp3lk undifined nfs el klam mynf3sh tsd3y expresion
+        function apl el declaration pta3ha 3a4an hya fe variable</p>
+      <p>let , const m4 py7slhom hoisting 3a4an kda a7sn 7aga tstkhdmhom laken var py7slha hoisting</p>
+      <p><mark>-semicolumn</mark> js pt7ot -semicolumn lo7dha fe 7alat mo3yna mn dmnha lo nzlt str gded p3d klmet return
+        y3ny lo nzlt str gded hy7otlk ; p3d klmet return we zi mnta 3aref ai 7aga p3d el return m4 pytnfz y3ny lo nzlt
+        str gded p3d klmet return mfesh ai 7aga httnfz</p>
+        <p><mark>this keyword:</mark></p>
+      <p>lesson 235 maxmilian</p>
+      <p>lo 3mlt console.log(this) we enta pra khales y3ny m4 goa ai function hytp3lk el window k2nk pt2olo ana wa2ef fen dlo2ty fa hy2olk el window l2nk m4 goa ai function enta pra khales</p>
+      <p>tp lo fe function kda ? function anyname() {console.log(this)} prdo hyrg3lk el window tp lo anonymous ARROW function ? prdo hytp3lk el window</p>
+      <p>tp lo fe click function (function 3adia m4 arrow fun lo arrow hytp3lk el window) kda ? document.getElementById('idname').onclick = function () {console.log(this)} hna this htrg3lk el owner pta3 el function ly hoa el html element ly wa5ed el id</p>
+      <p>lo object goah method we el method feha this ps el method 3adia not arrow yb2a this ptnady 3la el object el owner le elmethod de lkn lo arrow function method fe object ht4awer 3la el window </p>
+      <p><mark>Object:</mark></p>
+      <p>lo 3ayz tt2k property mogoda fe object wlla l2 ... let x  = {age : 30} console.log('age' in x)</p>
+      <p>- lma pt3rf variable we tdelo value dh kda esmo key value pare we el object 3opara 3n mgmo3a mn el key value
+        pares</p>
+      <p>- kol 7aga da5ele el object esmha property</p>
+      <p>-lo 3ayz tosl le property mn object : x.name we de esmha <mark>dot notation</mark> ao x["name"] we de esmha <mark>bracket notation</mark></p>
+      <p>- lo get ttp3 property m4 mogoda fe el object hytp3 undifined</p>
+      <p>- 3a4an tdef propert fe el object x.city="cairo" kda hydfhalk</p>
+      <p>- 3ayz tms7 property mn el object ,,,, delete x.city</p>
+      <p>t2dr t3ml function fe el object ps hykon esmha method let x = {move:function() {console.log("any")}}</p>
+      <p>3a4an tsd3y el function de kda >>> x.move()</p>
+      <p>ly fatet de anonimous function t2dr 3ady tktp function declaration kda</p>
+      <p>let x = {name="any",move () {console.log("any")}}</p>
+      <p>-klmet <mark>this</mark> goa el method ly fe object ptshawer 3la el obect nfso</p>
+      <p>-let x ={name:"any",move () {console.log(this.name)} } kda this ptshawe3r 3la x</p>
+      <p>- etf2na en this lma tkon dakhel method fe object htshawer 3la el object typ lo this goa function we el
+        function goa method we el method goa object fe el 7ala de this htshawer 3la el window y3ny m4 hynf3 </p>
+      <p>- let x = { <br>
+        name : "any",<br>
+        move () { <br>
+        function getInfo() { <br>
+        console.log(this.name) <br>
+        } <br>
+        } <br>
+      </p>
+      <p>- fe el msal ly fo2 dh this m4 ht4awer 3la x ht4awer 3la el window 3a4an t5leha t4awer 3la el object ptst5dm
+        arrow function</p>
+      <p>- let x = { <br>
+        name : "any",<br>
+        move () { <br>
+        let arrow = () => { <br>
+        console.log(this.name) <br>
+        } <br>
+        arrow() <br>
+        } <br>
+      </p>
+      <p>el key pta el object momken ykon number 3ady ps mynf34 rkm salep {1:'mo'} we tnady 3leh be el bracets notation x[1]</p>
+      <p>t2dr t3ml el keyName be shkl dynamic let x  = 'keyName' let y = {[x]:'any value'} lazem t7ot el x ben cosen</p>
+      <p><mark>getters and setters</mark></p>
+      <p>momeknt tp2a enta pt7ot el value pta3et kol key dynamicly fa hna set htfedk t3ml ai validation 3la el value ly gaia lo ptsawy sfr mslan t7ot ai default value we el get prdo momken t7tag enk treturn el data bshkl mo3yn to upperCase mslan  </p>
+      <p>tp3an set we get lma ptstd3ehom pykono property m4 function</p>
+      <p>
+        example let  x = {age : 30 ,set title(val) {if (val == 0) {this._title = 1;return} this._title = val},get title() {return _title.toUpperCase()}}
+      </p>
+      <p>hna enta pt2ol el user hy7ot el title bnfso lkn lo pysawy sfr 7ot enta 1 we ktpt return 34an myd5ol4 3la el str ly p3do fe 7alet t7kok el 4rt we fe el get p3ml change fe 4kl el data</p>
+      <p>x.title = 4hna pst5dm el set method we pmrrlha argument = 5</p>
+      <p>console.log(x.title) hna ptst5dm el get we hy3mlk change le el data apl ma tstd3eha</p>
+      <p>tre2a tania le en4a2 object </p>
+      <p>let obj ={name:'ali'}; let x = Object.create(obj) el method de ptakhod noskha mn object t7otha fe el object pta3k ly esmo x ps fe no2ta mohma el noskha ly enta 5dtha de ptt7t fe mkan monfsl fe el object x lo tp3to fe el console htla2y el mkan el gded dh esmo prototype fadet el klam dh lo 7pet t3ml objects gdeda pnfs el tre2a pta3et el object ly hta5od mno nos5 gdeda  </p>
+      <p>t2dr 3ady tdef proprties gdeda le el object x .... x.age =30</p>
+      <p>lo est5dmt this keyword fe el object el asly kda mslan this.name hydor el awel fe el object ly esmo x 3la name lo ml2a4 hydor 3leha fe el object el asly obj </p>
+      <p>msal 3la kda let one = {name:'ali',print(): console.log(this.name)} let tow = Object.create(one) tow.name = "zero" hna enta est5dmt this fa hydor 3la property esmha name fe el object two ml2hash hygpha mn one</p>
+      <p>tre2a tania fe el object esmha object.assign el method de pta5od 7agten awel 7aga el object el asly pta3k tany 7aga el objects ly hta5od mnha copy we t7otha fe el object el asly we t2dr t7ot aktr mn copy 3ady</p>
+      <p>example let copy1 ={name:'ali'} let copy2 = {age:20} let asly = {address:'egypt'} </p>
+      <p>let myObj = Object.assign(asly,copy1,copy2)</p>
+      <p>yb2a hna asly dh el object pta3y el asly we dh awel parameter t2dr tzow parameters tania we de 3opara 3n objects hta5od mnha copy tdefha le el asly</p>
+      <p>we enta ptkon el object be assign method lo fe properties be nfs el name hyakhod awel wahed we yhml el pa2y</p>
+      <p>el asly ynf3 ykon object fady 3ady let myObj = Object.assign({},copy1,copy2)</p>
+      <p>- ezay t3ml loop 3la el object >> fe loop mortpt be 3dd we loop mortpt beshrt hna fe el opbject mortpt be 3dd
+        hnst5dm for in fe el msal ly gay prop ptm4y 3la el properties wa7da wa7da</p>
+      <img src="images/forIn.PNG" alt="">
+      <p>- console.log("name" in x) lo ktptkda hytp3lk true ao false y3ny m3naha hl el property name mogoda fe el object
+        x wlla l2</p>
+      <p>- ka3da 3ama ai mokarna ben etnen object hydek false 3a4an el objects pykarn mkan fe el zakera be mkantany fe
+        el zakera enmael primiive value pykaren valye be value</p>
+      <p>- lo 3ndk object mo3yn we 3ayz t3ml object tany feh nfs el khwas htfdl tkrr el code fetre2ten t2dr tst5dmhom
+        3a4an mtkrrsh el code <mark>factory , constructor</mark> el constructor hoa ly mostkhdm laken hyt4r7 el tre2ten
+      </p>
+      <p>- awel tre2a hya el <mark>factory</mark> function 3adia gdan ptakhod parameters we kol mra t8yr kemet el
+        arguments pra7tk mn 8er ma t7tag t3ml object mn awel we gded</p>
+      <p>- ml7oza en lo el propert nfs el esm pta3 el parameter ptktp esm el propert ps zi el sora ly gaia</p>
+      <img src="images/factory.PNG" alt="">
+      <hr>
+      <p>- tany 7aga hya el <mark>constructor</mark> we de el most5dma fe 3ml instance mn object 3a4an pykon fe rapet
+        ben el instaces de kolha hyt4r7 el klam dh fe video el oop</p>
+      <p>- prdo function 3adia zi el factory pnmrr leha parameters wa laken kolproperty ptkon 3opara 3n variable ps mn
+        8er klmet let we ptstkhdm klmet this</p>
+      <p>- yofdl ykon awel 7rf capital we lma t3ml instance be tst5dm klmet new</p>
+      <img src="images/constructr.PNG" alt="">
+      <hr>
+      <p>- <mark>by value , by reference</mark></p>
+      <p>by value y3ny bkaren value be value lkn by reference y3ny bkaren reference be reference</p>
+      <p> lo 3ndk mot8yr esmo x we mot8yr tany esmo y lo 2olt x = y we 3mlt t8yr
+        fe wa7ed mnhom el tany m4 hy7s be el tghyr dh dh fe 7alet el by value leh m4 hy7s be el tghyr 3a4an kol wa7ed fe
+        makan mokhtlffe el zakera >>> typ by reference lo3ndk etnen variables x , y we 2olt x = y we 3mlt t8yer fe x
+        mslan y kman ht7s be el t8yr dh 3a4an x , y fe 7alet by reference byshaoro 3la nfs el makan fe el zakera</p>
+      <p>ml7oza kman 3la by value by reference en fe 7alet by value lo x = 2 , y = 2 lo 2olt console.log(x==y) hy2olk
+        true 3a4an dh by value mlosh d3owa be el memory laken lo kemet x , y nfs el object we 2olt console.log(x==y)
+        hy2olk false 3a4an kol variable fehom fe makan mokhtlf fe el zakera</p>
+      <p>- type eh el data types ly ptt3amelby value ? el primitive value</p>
+      <img src="images/pvalues.PNG" alt="">
+      <p>- we eh el data types ly ptt3amel by reference ? object</p>
+      <img src="images/objects.PNG" alt="">
+      <p>tp lo 3ayz ta5od copy mn object mn 8er ma t2sr 3la el asly est5dm spread operator  example let x = {} let y = {...x}  we kazalek fe el array [...] </p>
+      <p>5t2 4a2e3 fe el array of objects lo 3ndk array of objects we 3ayz ta5od mno copy mostkla bnfsha y3ny lo 5ert fe el asly my2sr4 3la el fr3y el 5t2 el 4a2e3 enk pt3ml kda </p>
+      <p>let asly  = [{name:'mo',hoppies:[1,2,3]}] ; let copy = [...asly]</p>
+      <p>enta kda 5dt el objects zi ma hia mn hna 7ttha hna bnfs el reference fa ai t8er ht3mlo hysm3 fe el etnen tp ezai a5od copy mn array of objects we ykon kol wa7ed fehom mostkl 3n el tany</p>
+      <p>exampl let copy = [...asly.map(item => ( {name:item.name,hoppies:[...item.hoppies]}))]</p>
+      <hr>
+      <p><mark>named parameters:</mark></p>
+      <p>lo 3ndk function ptakhod parameters kter wem4 3ayz tktp el arguments pta3thom be el trtep ptp3t le el function
+        object as a parameter we el arguments htkon kym el object dh ps mtnsa4 t3ml fe el function el 5twa ly fe el sora
+      </p>
+      <img src="images/objectfun.PNG" alt="">
+      <p>-<mark>numbers methods</mark></p>
+      <p>- el numbers fe javascript no3 wa7ed swa2 kan rkm s7e7 ao 34ry</p>
+      <p>- NaN y3ny not a number typeof(NaN) number </p>
+      <p>100.222222.toFixed(2)   hyrg3lk rkmen fkt p3d el 3lama el 34rya we py7wel el rkm string</p>
+      <p>
+        fe tre2a enk t7wel ai 7aga le number enk tdef aplha plus or minus ... console.log(+"100") hy7wel el string le number console.log(+"string") hydek NAN console.log(+false) hydek 0 lo true hydelk 1 null0 prdo nfs el klam salep apl elrkm hydek value be elsalep
+     </p>
+     <p>fe tre2a tania prdo le t7wel le number Number("100")</p>
+      <p>parseInt("100") pt7wl el string le nunmber ps elfr2 penha we ben +"100" and Number("100") en parseInt("100 osama") lo feha klma pttgahl el klma lo fe el a5r lkn lo fe el awel hydek NAN</p>
+      <p>7aga mohma kman en parseInt pttgahl el ksor lkn parseFloat() m4 pttgahl el ksor</p>
+      <p>Number.isInteger() y3ny hl dh 3dd s7e7 htdek true or false lo string false lo 34ry false lo s7e7 true</p>
+      <p>Math.round(2.3) lo el rkm el 34ry a2l mn 5 hytp 2 lo 5 ao akp hytp 3 we yrg3 3dd s7e7</p>
+      <p>Math.ceil(2.3) pyzod wa7ed we yrg3 3dd s7e7</p>
+      <p>Math.floor(2.3) py2ll wa7ed we yrg3 3dd s7e7</p>
+      <p>Math.min(2,3,4,5) , Math.max(2,3,4,5) pyrg3o akpr we as8r rkm</p>
+      <p>Math.random() ptrg3 rkm 34wa2y</p>
+      <hr>
+      <p><mark>-string:</mark></p>
+      <p>- mynf3sh double qots goa duble qots ao single goa sngle let x = "ahmed is 'good'"</p>
+      <p>- lo 3ayz tktp double goa doubleao single goa single ptstkhdm back slash <br>
+        let x = "ahmed is \"good\""
+      </p>
+      <p>- el \ lo ktpt p3dha 7rf mo3yn hykon py3ml wzefa zi mslan new line \n >>> typ lo 3ayez tktp \ fe el string
+        estkhdm aplo \ prdo let x = "ahmed \\is good"</p>
+      <p><mark>-Template Literals ` `</mark> tre2a gdeda le ktapet el string nzlt fe es6 </p>
+      <p>- lo 7apep tnzl str gded fe el tre2a el 3adia ptktp \n laken fe template Literals btnzl str gded beenter 3ady
+      </p>
+      <p>- t2dr prdo 3ntre2 template Literals tktp variable dakhel el string let x = `hello ${var}`</p>
+      <p>- fe el tre2a el 3adia kant kda let x = "hello" + x</p>
+      <p>- t2dr kman tktp douple or single qut dakhel el template literal</p>
+      <p><mark>-string methods:</mark></p>
+      <p>- ai method htrg3lk string gded m4 ht2sr 3la el asly</p>
+      <p><mark>x.length</mark> : 3dd 7rod el string</p>
+      <p>- el index fe el string pybd2 mn el zero</p>
+      <p>- <mark>x.charAt(0</mark>) el method de ptmrr leha index we hytp3lk el index dh feh 7rf eh</p>
+      <p>- <mark>x.indexOf("7rf")</mark> : ptgplk el index pta3 7rf mo3yn lo el 7rf mogod aktr mn mra pygblk index awel
+        wa7ed</p>
+      <p>- lo p7st 3n 7aga m4 mogoda be indexOf hytp3lk -1</p>
+      <p>-indexOf ptakhod parameter tany 3opara 3nhpd2 ap7s mn index kam x.indexOf("e",2)</p>
+      <p>-<mark>lastIndexOf() nfs fekret indexOf wa laken ptpd2 p7s mn el akher</mark></p>
+      <p>- <mark>x.includes("n")</mark> y3ny el string x py7toy 3la el 7rf n wlla l2</p>
+      <p>t2dr t7dd position (index) ybd2 mno el search kman x.includes("string",position)</p>
+      <p><mark>x.reapeat(number)</mark> ykrr kam mra</p>
+      <p>-<mark>x.slice(1,2)</mark> de pt2t3 mn el string we ptakhod pdaia we nhaia we lo m7ddtsh el nhaia hy2t3 mn el
+        pdaia le akhr el string ml7oza : el nhaia m4 htzhr m3ak >> ml7oza kman lma pt3ml slice m4 py2sr 3la el string el
+        asly wa laken py3ml string gded</p>
+      <p>-<mark>x.substring(1,2)</mark> nfs fkret slice laken slice pt2pl kyma salepa substring m4 pt2pl salep</p>
+      <p><mark>- x.split("")</mark> pt7wel el string le array pt7dd ben el cosen kol item fe el array hykon 3opara 3n eh
+        y3ny mslan x.split("e") y3ny kol ma te2apel e kda dh item we el e m4 htp2a mogoda fe el array tp lo ktpt benel
+        cosen string fay mn 8er msafat kol 7rf hykon item fe elarray</p>
+      <p>- split momken takhod parameter tany y3ny ana 3ayez kamitem fe el array lo spt el cosen fadyen hy3mlk array mn
+        item wa7ed 3opara 3n el string be el kamel x.split()</p>
+      <p><mark>x.toUpperCase() , x.toLowerCase()</mark> wzeftha m3rofa</p>
+      <p><mark>x.trim</mark> pt4el el msafat el zyada</p>
+      <p><mark>x.trimStart() ,, x.trimEnd()</mark> pt4el el msafat mn el pdaya ps aw mn al nhaia ps</p>
+      <p><mark>x.startsWith("any")</mark> htrg3lk true ao false</p>
+      <p><mark>x.endssWith("any")</mark> htrg3lk true ao false</p>
+      <p>t2dr t7dd el position x.strartsWith("string",position)</p>
+      <p>t2dr kman t3ml chain pen kaza method x.trim().charAt(5).toLowerCase()</p>
+      <hr>
+      <p><mark>Array:</mark></p>
+      <p>lma pt8yr kemet item py2sr 3la el array el asly 3la 3ks el primiive value zi el string lo 8yrt fe kemet 7rf m4
+        py2sr 3la el string el asly</p>
+      <p>let x = [] , index el array pybd2 mn el sfr ,, ptnady 3la 3onsr mo3ynbe el index pta3o console.log(x[0])</p>
+      <p>- 3a4an t8yr mn kemet item x[1] = 40 kda enta pt2olo item ly index pta3o 1 5ly kemto 40</p>
+      <p>- el array momken y7toy 3la data types mokhtlfa</p>
+      <p>- arry.length htgplk 3dd itemes el array 3ayz ttp3 a5r item fe el array console.log(arry[arry.length - 1])</p>
+      <p><mark>Array methods:</mark></p>
+      <p><mark>Higher order function:</mark> is a function that accept function as a parameter</p>
+      <p><mark>ary.push(6)</mark> pydef item fe el akhr</p>
+      <p><mark>ary.unshift(6)</mark> pydef item fe el awel</p>
+      <p><mark>ary.pop()</mark> pyms7 item mn el akhr we lo tp3t kdaconsole.log(ary.pop()) hytp3lk kemet el item ly enta
+        ms7to</p>
+      <p><mark>ary.shift()</mark> nfs el klam 3la pop walaken ptms7 item mn el awel</p>
+      <p><mark>ary.splice(-,-,-)</mark> ptakhod tlata parameters awel wa7ed htdef items mn index kam? tany parameters
+        htms7 kam item? talat parameter el items ly htdefha</p>
+      <p><mark>ary.fill(value,start,end)</mark> fill de ptstpdl items be items tanyeen el value de el item el gded p3d
+        kda start we end</p>
+      <p><mark>ary.slice(start,end)</mark> pt2t3 goz2 mn el array we m4 pt2sr 3la el array el asly .. ptrg3 array gdeda</p>
+      <p><mark>ary.concat()</mark> ptdmg 2 arrays ao aktr mn etnen m3 p3d</p>
+      <p><mark>ary.reverse()</mark> pt3ks items el array</p>
+      <p><mark>arry.toString()</mark> py7wel el array le string ps pykon fe fasla , lo 3ayz enta t7dd shkl el fasla
+        estkhdm join</p>
+      <p><mark>-arry.join()</mark> lo spt pen el cosen fady htp2a zyhazi toString lo 7ddt 7aga mo3yna ("*") ngma mslan
+        htp2a hia de el fsla lo 3mlt kda ("") hyb2a el string kolo laze2 fe p3do</p>
+      <p><mark>ary.indexOf(item) , ary.lastIndexOf(item), arr.includes(item)</mark> kol wa7da mn eltlata dol pta5od parameter tany 3opara 3n hypd2 p7s mnen we pykon optional lo mktpto4 hyp7s mn index 0 lo dort 3la 7aga m4 mogoda hyrg3lk -1</p>
+      <p>
+        -arry.sort() ptrtp apgdy y3ny 1,2,3,4,5,6,7,8,9,a,b,c,..... ptt3amel m3 awel rkm fe el 3dd y3ny lo 20 , 11 htgep el 11 el awel p3e kda 20 34an el wa7ed trtepo apl el 2
+      </p>
+      <p><mark>arry.find((item,index,fullArray) => e > 7)</mark> de ptdor fe el array 3la el 4rt ly enta m7ddo we mogrd ma ptla2y el item ly
+        m722 el 4rt pto2f p7s lo ml2t4 7aga ptrg3 undifined</p>
+      <p><mark>arry.filter((item,index,fullArray) => e > 7)</mark> zi find pzpt psptrg3 kol el 3naser ly pt722 el 4rt m4 awel 3onsor fkt lo ml2t4 7aga ptrg3 array fadia ptrg3 el nateg fe array gdeda</p>
+      <p><mark>arry.findIndex((element,index,array) => element > 7)</mark> nfs fkret find ps de ptgplk el index ly py722 el 4rt lo ml2t4 7aga
+        ptrg3 -1</p>
+      <p><mark>arry.every(e => e > 7) , arry.some(e => e > 7)</mark> dol pyrg3o true ao false</p>
+      <p>- ezai t3ml loop 3la array mpd2yan enta 3aref 3dd mrat el tkrar yb2a tst5dm for loop kda</p>
+      <p>- for (let i = 0;i < arry.length;i++) console.log(arry[i])</p> <p>- we fe loop tany et3ml fe es6 <mark>for (let
+            e of arry) console.log(e)</mark></p>
+      <p>-<mark>arry.forEach((element,index,array) => console.log(element,index))</mark> pt3ml loop 3la el array p4kl ashl we
+        t2dr t3rd el item wo el index mptrg34 elnateg fe array gdeda ,, break word doens stop foreach loop</p>
+      <p>-<mark>arry.map((element,index,array) => element++)</mark> pt2dr t3ml t8yerat 3la items el array we trg3 el nateg fe array gdeda</p>
+      <p>- ana la7ezt en .filter() ptdor fe el array 3la item mo3yn enta m7dd mosafato , laken .map() pt5lek t3ml t8yrat
+        fe el array zi mnta 3ayz zi mslan i++ y3ny 5ly kemet kol item tzed wa7ed</p>
+      <p>- <mark>arry.reduce((p,c,index,arry) => p+c)</mark> ptakhod 4 parameters awel param pykon 7asl el 3mlia ly enta 3mltha y3ny mslan htgm3 kol 3naser el array awel parameter fe awel lfa kymto htkon awel item fe el array tp tany parametr pykon tany item fe el array kol dh e7na fe awel lfa tp tany lfa awel param hykon nateg gm3 first and second items tp tany param hykon talet item fe el array we hakaza talet param el index rape3 paramm el array 
+       ... reduce ptrg3 one value</p>
+      <p><mark>arry.reduceRight((p,c) => p+c)</mark> zi reduce laken ptpd2 mn el ymen</p>
+      <p><mark>typeof()</mark> ptgplk el data type ,, el datatype pta3et el array object</p>
+      <p><mark>Array.isArray(var)</mark> pt2olk dh array wlla l2 true or false</p>
+      <p><mark>single Arrays</mark> de el array el 3adya</p>
+      <p><mark>Multidimensional Arrays</mark> we de array of arrays</p>
+      <p>ezai at3amel m3 <mark>array of array</mark></p>
+      <img src="images/Capture5.PNG">
+      <p>ezzai a3ml loop 3la array of array we dh est5damo aktr fe elgames develobment</p>
+      <img src="images/Capture6.PNG"><br>
+      <p><mark>Destructing Assignment</mark> 3ndk array 3ayz t5ly kolitem fe mot8yr lo7do ? a7sn ma tfdl t3ml kda let a
+        = arry[0] 2alk l2 a3ml kda let [a,b,c,d] = arry lo 3mlt console.log leay kyma mn el a ,b,c,d hytp3lk item mn el
+        array... nfs el klam 3la el object ps hykon kda let {a,b,c,d} = obj ps a,p,c,d lazem tkon nfs el asamy ly fe el
+        object</p>
+      <p>be el nsap le el array lo 3ayz t3mlskip le item mo3yn fe el array sep mkano fady kda <br>
+        let [one, , three, , five] = x
+      </p>
+      <img src="images/Capture7.PNG"><br>
+      <p><mark>spread operator</mark> 7aga nzlt fe es6 ptt3amel m3 el array we el object lo 7aga mtgm3a ptfrdha
+      </p>
+      <p>msal pset lo function ptakhod tlata parameter we lma tstd3 el function 3ayz tmrr el arguments mn array feha
+        tlata items htmrr be el shkl dh</p>
+      <img src="images/spread.PNG" alt="">
+      <p>msal kman 3la spread operator fe el masal ly gai nftrd enk 3ayz awel etnen item mn el array we el pa2y tt7fz fe
+        array gded</p>
+      <img src="images/spreadc.PNG" alt="">
+      <p><mark>Array Constructor :</mark></p>
+      <p>ai 7aga fe javascript 3opara 3n object we kol object lazem ykon leh constructor t3ml mno instance</p>
+      <p>ezay a3ml constructor le array let x = new Array(1,2,3) console.log(x) we klmet new t2dr mtktphash</p>
+      <p>ps el tre2ade feha moshkla enk lo 3ayz t3ml array mn item wa7ed m4 hynf3 el 7l let a = Array.of(1) de pt2pl
+        kema wa7da ao aktr mn kyma</p>
+      <img src="images/Capture8.PNG"><br>
+      <p><mark>let a = Array.from(arry)</mark> etf2na en ai t8yer py7sl 3la el array py2sr 3la el array el aslya typ lo
+        3ayz a3ml t8yerat mn 8er ma aasr 3la el array el asly ? 5od nos5a mn el array el asly 3n tre2 Array.from</p>
+      <p>yb2a Array.from() pta5od two parameters awel parameter ai 7aga ht7otha htt7wel le array string object ai 7aga ,
+        tany parameter pya5od arro function pt3ml map 3la el array el function de pta5od two parameters element we
+        index>>>>> let b = Array.from({length:50},(e,i) => i+1) </p>
+      <hr>
+      <p><mark>let x = new Set([1,2,3])</mark> 4ph el array el item ly ytktp mra mynf34 tktpo tany lo 7tet fe el set
+        array hy4el ai kyma motkrera,,,,, el set t2dr tfedk fe t7wel array 3adia le set 3a4an tt5ls mn el kym el mokrra
+        we trg3 t7wel el set le array ,,,,,, t2dr t2ol x.add(4) ao x.delete(4) ao x.size ttp3lk 3dd el x ,,, x.has(4)
+        ytb3 true ao false</p>
+      <hr>
+      <p><mark>Type Conversion</mark> t7wel mn no3 le no3</p>
+      <p>lma pt7wel mn no3 le no3 ptst5dm el constructor wepykon awel 7rd capital wemn 8er klmet new y3ny mslan ht7wel
+        mn string le number Numaber("string")</p>
+      <p><mark>toString()</mark> 3ayz t7wel ai 7aga le string est5dmha </p>
+      <p><mark>parseInt(3.65)</mark> pt4del el ksr mn el rkm we pt7wel el string le number </p>
+      <p><mark>Number("5")</mark> lo user pyktp rkm fe input pykon string 3ayzt7wolo le nymber pykon kda</p>
+      <p><mark>x.Array(any datatype)</mark> 3a4an t7wel ai daa type le array</p>
+      <hr>
+      <p><mark>math methods</mark></p>
+      <p>isNaN() pt3rfk dh number wla l2</p>
+      <img src="images/Capture9.PNG"><br>
+      <hr>
+      <p><mark>strict mode</mark></p>
+      <p>el defalult mode hoa <mark>sloppy mode</mark> typ lo 3ayez tktpstrict mode ptktp kda fe pdaet el mlf pta3k ao
+        goa function "strict mode"</p>
+      <p>eh el frk pen el sloppy we el strict awel fr2 fe el variables lo nset tktp let we enta pt3rf variable kda el
+        mot8yer hykon glopal 7ta lo mktop fe function lo enta sloppy mode m4 hyzhrlk error lo mktpt4 let lo strict
+        hyzhrlkerror</p>
+      <p>tany 7aga lo nset we mrrt etnen parameter be nfs el esm loppy mode m4 hytl3lk error strict hytl3lk</p>
+      <hr>
+      <p>m3lomat zyada 3n es6</p>
+      <p>let mynf34 t3ml leha re declare fe nfs el scope nfs el klam 3la const mynf3d re declare be const wla var wla
+        let</p>
+<hr>
+<h1 id="es6"><mark>ES6</mark></h1>
+<p><mark>Destructuring  </mark></p>
+<p><mark>Destructing Assignment</mark> 3ndk array 3ayz t5ly kolitem fe mot8yr lo7do ? a7sn ma tfdl t3ml kda let a
+  = arry[0] 2alk l2 a3ml kda let [a,b,c,d] = arry lo 3mlt console.log leay kyma mn el a ,b,c,d hytp3lk item mn el
+  array... nfs el klam 3la el object ps hykon kda let {a,b,c,d} = obj ps a,p,c,d lazem tkon nfs el asamy ly fe el
+  object</p>
+<p>be el nsap le el array lo 3ayz t3mlskip le item mo3yn fe el array sep mkano fady kda <br>
+  let [one, , three, , five] = x
+</p>
+<img src="images/Capture7.PNG"><br>
+<p>Destructuring  le el object ::</p>
+<p>lo 3ndk object 3a4an tnady 3la ai property pt3ml kda user.name fe tre2a ashl fe es6 esmha Destructuring 3ashan tnady 3la el proprites pshkl ashl ml7oza mohma lazm asamy el variables tkon nfs asame el properties ly fe el object lo esm mokhtlf hytp3lk undefined we t2dr t7ot default value 3a4an mytp3sh undefined </p>
+<img src="images/es6des.PNG"><br>
+<p>t2dr t7ot esm mokhtlf tnady beh 3la el property be el shkl dh</p>
+<img src="images/es6des2.PNG"><br>
+<p>lo 3ndk object goa object m4 lazm t3ml kda khales user.lang.html el tre2a el ashl fe el sora </p>
+<img src="images/des3.PNG"><br>
+<p>Destructuring  le el array ::</p>
+<p>nfs el klam we t2dr kman t7ot default value</p>
+<img src="images/desarry.PNG"><br>
+<p>lo 3ayez t3ml skip le item mn el array a3ml mkano comma zi el sora</p>
+<img src="images/skip.PNG"><br>
+<p>tp lo 3ndk array goa arry nfs el hkaia we t2dr t7ot default value</p>
+<img src="images/arryarry.PNG"><br>
+<p>Destructuring  le el parameters::</p>
+<img src="images/desparam.PNG"><br>
+<p>t7senat fe el object</p>
+<p>lo el property name btsawy el property value m4 lazm tktp el value</p>
+<img src="images/nfsesm.PNG"><br>
+<p><mark>set</mark> el set de no3ha object bt2dr t5zn feha data ps m4 pt7tag key zi el object</p>
+<p>faydet el set hia ezalet el data el motkrera</p>
+<p>lma ttp3 el data ly fe el set htla2eha object we mt2dr4 te get mnha ai data</p>
+<p>let x = new set(); console.log(type of x) hydek object</p>
+<p>t2dr t7ot fe el set ai data ynf3 yt3ml 3leha loop zi el string array object</p>
+<p>let any = new Set([1,2,3])</p>
+<p>hetgahl ai data mtkrra y3ny new Set([1,2,3,3]) hytgahl el tlata el tania de</p>
+<p>mt2drsh tnady 3la item be el index pta3o 3la 3ks el array</p>
+<p>t2dr t7wl el array le set we lma t7wlha hyshel ai items mokrra msal ::</p>
+<p>let arry = [1,1,2,3,3,4] let sett= new Set(arry)</p>
+<p>we el 3ks t2dr trg3 el set le arry tany console.log(...sett)</p>
+<p>set methods :</p>
+<p>let x = new Set(); x.add("one").add("two")</p>
+<p>x.delete("s")</p>
+<p>x.has("any") htrg3 true ao false</p>
+<p>x.clear() ptfdy el set</p>
+<p><mark>weakSet</mark> <mark>weakMap</mark>  styudy them again</p>
+<p><mark>el map </mark>  nfs fkret el object ps el elkhtlaf enk t2dr t5ly el key ai data typ</p>
+<p>t2dr tmla el map be el tre2a ly fo2 ao ly t7t fe el sora ly gaia</p>
+<img src="images/mapSet.PNG"><br>
+<p>map methods :</p>
+<p>console.log(myMap.size) hytp3lk 3dd items el object</p>
+<p>console.log(myMap.get("keyName")) btget</p>
+<p>console.log(myMap.has("keyName")) btrg3 true ao false</p>
+<p>console.log(myMap.delete("keyName")) btms7</p>
+<p>myMap.clear() ptfdy el map</p>
+<p>t2dr tst5dm forEach m3 set , map 3ady foreach m3 set awl parameter hy3rdlk el items m3 el map awl parameter hy3rdlk el value tany paameter hy3rdlk el key</p>
+
+
+
+      <hr>
+      <p><mark>Dom</mark></p>
+      <p><mark>Document object model</mark></p>
+      <p>every thing in the dom is <mark>node</mark> zi el text mslan or el tags but <mark>elements</mark> are html tags</p>
+      <p>el dom bycryt object for each element</p>
+      <p>lma el browser py3ml load le page  be y3ml create le object feh gme3 el el3naser ly hoa documetn</p>
+      <p>t2dr tktp code javascript <mark>internal</mark> fe tagscript dakhel el head ao el body lo 7teto fe el head el
+        motsf7 hy4of acoad js elawel 3a4an kda el a7sn t7oto fe a5r el body 3la ma acoad html t7ml</p>
+      <p>t2dr tktp <mark>external</mark> fe mlf khargy emtdado .js </p>
+      <p>ao t2dr tktp inline fe tag html</p>
+      <p>ai tag esmo node element we lo text mslan hykon esmha node text</p>
+      <p>3ndna mostl7 parent ,ao child dol m3rofen sibling dh ebn le nfs el node</p>
+      <!-- <p>child in dom m3naha direct child</p>
+      <p>descendant m3naha direct or indirect child</p>
+      <p>parent m3naha direct parent y3ny el parent for direct child</p>
+      <p>ancestor m3naha direct or indirect parent  y3ny for all children</p> -->
+      <p>py2olk el tre2a de ul.lastChild asr3 we afdl mn el tre2a de document.querySelector(ul:last-child) enk tst5dm tre2et el css dh apt2 mn lastchild firstchild we hakaza</p>
+      <p><mark>select element:</mark></p>
+      <p>awel tre2a <mark>document.getElementById("idName")</mark> klmet element mofrd 3a4an mfe4 3ndk 8er id wa7ed m4
+        pytkrr</p>
+      <p>tany tre2a <mark>document.getElementsByClassName("className")</mark> klmet elments hna gm3 3a4an el class
+        pytkrr lma ttp3 fe el console hytp3lk html collection 7aga 4ph el array we lazem tosl le el 3naser be el index
+      </p>
+      <p>talt tre2a hya <mark>document.getElementsByTagName("section")</mark> prdo hytp3lk html collection</p>
+      <p>fe tre2a tnady beha 3la el 3onsor zi ma ptnady 3leh fe css kda <br>
+        <mark>document.querySelector("div.demo")</mark> we de ptgplk awel 3onsor ps <br>
+        <mark>document.querySelectorAll("div.demo")</mark> we de ptgplk node list m4 html collection we feha kol el demo
+      </p>
+      <p><mark>document.documentElement</mark> lo tp3tha hytp3lk tag el html be ly feh</p>
+      <p><mark>document.body , document.head</mark> de pttp3 el body we de pttp3 el head</p>
+      <p><mark>document.title</mark> pttp3lk el title we kman momken t8yr el title document.title = "new title"</p>
+      <p><mark>document.forms</mark> pttp3lk html collection be el forms ly mogoda</p>
+      <p>console.log(document.forms[0].input1.value) y3ny atp3ly el input ly wa5ed name input1 fe el form 1 we momken
+        pdl value tktp type hygplk el type</p>
+      <p><mark>document.images</mark> tml collection be el images ly mogoda</p>
+      <p><mark>document.links</mark> ptrg3lk tag el a ly wakhed href</p>
+      <p><mark>document.anchors</mark> ptrg3lk tag el a ly wakhed name</p>
+      <p><mark>var.style.fontSize="50px"</mark> el t7kkom fe el style lo klma mn etnen yb2a camelCase</p>
+      <p>el style ly pt3mlo be javascript pykon 3ndo priority aktr mn el css style</p>
+      <p><mark>Dimentions :</mark></p>
+      <p><mark>clientHeight , clientWidth</mark> hygplk ertfa3 ao 3rd el 3onsor + el padding pspygplk ly zaher fkt ly
+        t7t fe el scroll m4 hyban</p>
+        <p><mark>clientTop, clientLeft</mark> ptgplk size el border</p>
+      <p><mark>scrollWidth, scrollHeight</mark> pygplk el ertfa3 we el 3rd + padding + ly m4 payen mn el scoll pto3 el 3onsor</p>
+      <p><mark>offsetHeight,offsetWidth</mark> pygplk ertfa3 we width + padding + bar el scroll + border pto3 el tag</p>
+      <p><mark>offsetTop,offsetLeft</mark> htgplk el msa7a mn awel el body le 7d awel el 3onsor</p>  
+      <p><mark>scrollHeght</mark> The scrollHeight property returns the height of an element including padding, but excluding (ma 3da) borders, scrollbars, or margins.</p>  
+      <p><mark>scrollTop</mark> div feh scroll bar .. hyrg3lk  enta 3mlt scroll ad eh fe el div nfso </p>  
+      <p><mark>x.innerHTML</mark> http3lk ai 7aga da5el el div swa2 kant text ao tags ,, pt4el m7twa el parent we t7ot mkano m7twa gded</p>
+      <p>lo 3ndk ul feha kaza li we 3ayz tdef 3lehom li kman momken t3ml kda ... ul.innerHtml = ul.innerHtml + '&ltli&gt any text /&ltli&gt'   ps dh hy3ml moshkla fe el performance en kol el html ly fe el ul hythd we ytbny mn gded fa el innerHtml mofyda lo rnta 3ayz t3ml update le kol el mo7twa lkn lo 3ayz tdef item gded fe el method de <mark>div.insertAdjacentHTML('beforeend','&ltli&gt any text /&ltli&gt')</mark> el method de pta5od two parameters awel wa7ed mkan el element tany wa7ed el element</p>
+      <p><mark>x.textContent</mark> http3lk aitext we hhtgahl el tags</p>
+      <p>ml7oza lo ktpt x.textContent = "< span>hello < /span>" hy3tpr kol dh ns we ytp3o laken innerHTML hy3tp el span
+            tag we ytp3 klmet hello ps</p> <p><mark>var.value</mark> py3rdlk el value pta3et el inputs we t2dr t3ml set
+            kman m4 get ps var.value = "any"</p>
+      <p><mark>radio.checked</mark> de ptst5dmha m3 el radio we el checkbox 3a4an t3rf el user e5tar de wlla l2 http3lk
+        true ao false</p>
+      <p><mark>Attributes</mark></p>
+      <p>fe Attributes ptkon property we Attributes l2 property y3ny t2dr fe js tktp x.href mslan ao x.src</p>
+      <p><mark>x.getAttribute("attrName")</mark> hy3rdlk el attribute</p>
+      <p><mark>x.setAttribute("attrName","attrValue")</mark> ht7ot kyma le attribute</p>
+      <p><mark>x.hasAttribute("attrName")</mark> hytp3lk true ao false</p>
+      <p><mark>x.removeAttribute("attrName")</mark>ptms7 el attribute</p>
+      <p><mark>x.toggleAttribute("attrName")</mark> lo el attribute mogod hy7to m4 mogod hy4elo</p>
+      <p><mark>x.hasAttributs()</mark> 5ly pallk fe s fe el akhr mpta5odsh params we ptrg3 true or false m3naha hl el tag dh feh attributes  ? </p>
+      <p>- console.log(element.attributs) hytp3lk kol el attributes ly fe el tag </p>
+      <p><mark>x.classList</mark> hy3rdlk el classes</p>
+      <p><mark>x.classList.add("any-class","class 2")</mark> hyzowd classes</p>
+      <p><mark>x.classList.remove("any-class","class 2")</mark> hyms7 el classes</p>
+      <p><mark>x.classList.toggle</mark> el classes mogod hy7to m4 mogod hy4elo</p>
+      <p><mark>x.classList.contains("any-class")</mark> hyrg3lk true ao false</p>
+      <p><mark>x.classList.replace("old","new")</mark> hypdl class be class</p>
+      <p><mark>x.classList.length</mark> hygplk 3dd el classes</p>
+      <p><mark>Create Nodes</mark> fe arp3 7aga momken t3mlhom create (tag,comment,text,attribute)</p>
+      <p><mark>document.createElment("p")</mark> ptcreate element</p>
+      <p><mark>document.createTextNode("any text you want")</mark> ptcreate text</p>
+      <p><mark>document.createComment("comment")</mark> ptcreate comment</p>
+      <p><mark>var.cloneNode()</mark> ptakhodnoskha mn el tag mn 8er m7twa el tag lo3ayz m7twa el rag kman aktp true ben
+        el kosen</p>
+      <p><mark>var1.appendChild(var2)</mark> htdef child feel akhr</p>
+      <p><mark>var1.prepend(var2)</mark> htdef child feel awel</p>
+      <p><mark>var1.before(var2)</mark> htdef child apl el child ly enta 7ddto</p>
+      <p><mark>var1.after(var2)</mark> htdef child p3d el child ly enta 7ddto</p>
+      <p><mark>list.firstElementChild.replaceWith(var2)</mark> tstpdl tag be tag</p>
+      <p><mark>var1.append(var2,var3)</mark> zi appendChild ps t2dr tdef aktr mn tag</p>
+      <p><mark>var1.insertBefore(var2, var3)</mark> y3ny def var2 apl var3 kol dol fe el parent var1</p>
+      <p><mark>Navigation</mark></p>
+      <p><mark>div.childNodes</mark> hytp3lk kol el child pta3et el div bma fehom el msafat ly ptt3ml be enter ao el comments ao el text </p>
+      <p><mark>div.children</mark> hytp3lk el tags ly goa el div ps mn 8er ai 7aga tania</p>
+      <p><mark>div.children.length</mark> hytp3lk 3dd el children</p>
+      <p><mark>div.firstChild</mark> hytp3lk awel child aian kan no3o tag , text , comment</p>
+      <p><mark>div.lastChild</mark> hytp3lk last child aian kan no3o tag , text , comment</p>
+      <p><mark>div.firstElementChild</mark> hytp3lk awel tag hytgahl ai 7aga tania</p>
+      <p><mark>div.lastElementChild</mark> hytp3lk akhr tag hytgahl ai 7aga tania</p>
+      <p><mark>div.parentElement</mark> hytp3lk parent</p>
+      <p><mark>div.nextElementSibling</mark> hytp3lk el akh el taly</p>
+      <p><mark>div.previousElementSibling</mark> hytp3lk el akh el sapek</p>
+      <p><mark>div.remove()</mark> hyms7 el 3onsor nfso</p>
+      <p><mark>p.removeChild(p.firstElementChild)</mark> hyms7lk child lazm t7dd anho child fehom </p>
+      <p><mark>var.files</mark> de ptt3amel m3 input type file</p>
+      <p><mark>Events</mark></p>
+      <p>t2dr tktp el events inline feel tag ao var.onclick=function() {}</p>
+      <p>lo ht3ml kda function name() {} btn.onclick = name yb2a t7ot esm el function mn 8er cosen lo 7tet el cosen hynfz el function mn 8er click </p>
+      <p>not recommened to write inline javascript code</p>
+      <p>ai event lo mrrtle el function parameter 3adatan pykon esmo e ao event hytp3lk m3lomat 3n el event</p>
+      <p>m3loma zi e.target de el 3onsor ly tm 3leh el event</p>
+      <p>fe method mohma leha 3laka be el parameter event we hya e.preventdefault() we ptmn3 el eftrady </p>
+      <p>lo 3amel event inline we 3ayz ttp3 m3lomat 3no ly hya e ao event lazem tktpha be klmet event m4 e ps</p>
+      <p><mark>e.stopPropagation()</mark> ptmn3 el ent4ar</p>
+      <p>lo 3mlt event we 2olt console.log(this) hytp3lk el 3onsolr ly tm 3leh el event dh lo function 3adia lo arrow
+        function ht4awer 3la el window lo datf el event inline we est5dmt this hy4aer 3la el window</p>
+      <p><mark>btn.addEventListener("eventName", function)</mark> tre2a tania le el events</p>
+      <p>eh el fr2 pen el tre2ten lo ktpt el tre2a el 3adya btn.onclick pt3ml function p3den nfs el 3onsor 3mlt 3leh
+        function mo5tlfa hynfz a5r wa7da laken add event listenet htnfz kol el functions m4 htms7 7aga</p>
+      <p>ezai tw2f el add event listener aw ezai t5ly el button ynfz el function mra wa7da</p>
+      <p>ps lazem tktp el function pra el add event listener m4 goaha 34an lma t3ml remove event listener yb2a py4awer 3la nfs el function lo 3mlt el functiongoaha el remove m4 hy4t8l</p>
+      <p>goaha a2sod kda btn.addEventListener('click',() => {}) mn el a5r 5zn el function fe variable we estd3eha fe el add and remove</p>
+      <img src="images/addEvent.PNG" alt="">
+      <p>el afdl tstkhdm addEventListener 3a4an peha t2dr tdef akt mn function m4 htms7 ly aplha</p>
+      <p>mn momyzat addEventListener enk lo 3mlt event 3la tag m4 mogod m4 hydrp error pt3ml kda document.addEventListener('click', function) we dakhel el function pt3ml check lo el e.target feh class mo3yn a3ml kaza</p>
+      <p>addEventListener('click', function) lma tegy tstd3y el function astd3yha mn 8er el cosen 34an lo ktpt el cosen kda el function httnfz mogrf ma el broswer ytft7 7ta lo ek user m3ml4 click</p>
+      <p>py2olk fe attribute esmo data-anything pysa3dk t3ml dynamic content fe el html  tags</p>
+      <p>lo 3ayz ttp3o fe el console console.log(tag.dataset)</p>
+      <p>tp lo 3ayz t7ot dataset tag.dataset.anyname = 'any value'</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <p><mark>BOM</mark></p>
+      <p>Browser object model</p>
+      <p>el t3amol m3 el broweser <mark>window object</mark></p>
+      <p>location atp3o fe el console hyrg3lk kol el data pta3et el url ly enta fat7o</p>
+      <p>awel 7aga location.href t2dr te get we te set lo 3mlt set hyro7 le link gded console.log(location.href) .... location.href=''</p>
+      <p>t2dr tt7rk le div wa5ed id location.href='/#idName'</p>
+      <p>location.reload() pt3ml reload le el page</p>
+      <p><mark>innerHeight , outerHeight, innerWidth, outerWidth</mark> ptgpolk tol ao 3rd el sf7a el outer pygep kol el
+        height + el tapat we el scrol we kol 7aga</p>
+      <p>lo 3ayz 3rd we artfa3 el 4a4a pdon el tapat we el scroll bar document.documentElement.clientHeight , document.documentElement.clientWidth</p>
+      <p><mark>console.log(scrollY) ao scrollX</mark> pytp3lk et7rkt ad eh be el scroll</p>
+      <p><mark>scrollBy(x,y)</mark> y3ny et7rk bmkda y</p>
+      <p><mark>scrollTo(x,y)</mark> y3ny scroll l8aet el no2ta y</p>
+      <p><mark>alert,confirm,prompt</p>
+      <p><mark>Broswer Storage</mark></p>
+      <p>py2olk fe tlt anwa3 mn el browser storage</p>
+      <p>1- local storage - seassion storage</p>
+      <p>we de simple key value store y3ny pt5zn object bset zi el used language el token</p>
+      <p>py2olk enha monsapa le el data el bseta wa lkn very bad for complex data l2nha just a key value store</p>
+      <p><mark>localStorage.setItem("key","value")</mark> pt5zn value fe el localStorage</p>
+      <p><mark>localStorage.getItem("key")</mark> ptrg3 data mn el localStorage</p>
+      <p><mark>localStorage.removeItem("key")</mark> ptms7 key mn el localStorage</p>
+      <p><mark>localStorage.clear()</mark> ptms7kol 7aga fe el localStorage</p>
+      <p><mark>sessionStorage.getItem()</mark>nfs 5was el local storage lkn el fr2 en seassion storage pttms7 el data ly feha mogrd ma t2fl el tap</p>
+      <p>2-  cookies</p>
+      <p>prdo for simple data we key value pare ps n2dr nms7 el data fe w2t mo7dd lkn local storagelazem nms7 el data manaualy</p>
+      <p>py2olk kman t2dr tst5dm el httpRequests m3 el cookies 34an trpot el cookies be el backend</p>
+      <p>console.log(document.cookie) dh hytp3lk ly mogod fe el cookies fe cokkies t2dr tgepha 3ady we fe cookies lazem http request</p>
+      <p>el data ly rag3a m4 ht2dr t3mlha parse zi local storage fa ptst5dm el string methods 34an t2dr t2css el dnia tp3an de 7aga m4 kois lkn mezet el cookies enha pt2dr ttwasl m3 el server we leha expiration date</p>
+      <p>py2olk 34an t5zn data fe el cookies lazem server .. pt5zn data be el shkl dh  lazem space p3d el semi colon pta5od mnk tlt 7agat 1- key=value 2- expires=date; path='' ... document.cookie = `keyHere=${valueHere};  ` yb2a key p3dha 3lamet ysawy p3d kda value we enta kda m4 pt3ml replcae value be value enta kda ptdef value gdeda el key t2dr tsmyha ai esm el value ai value ... el expires pya5od date be se8et el string lo mktpt4 el date yb2a el cooke htfdl l8ayt ma t2fl el window lo ktpto 4hr mslan yb2a htfdl 4hr,,, el path pya5od el domain lo mktpt4 el path yb2a el cookie hytp2 3la el sf7a ly enta feha ps lo ktpto hytp2 3la el moke3 kolo</p>
+      <p>34an t7ot el expires date etp3 new Date fe el console 5od el date ly hytp3 we 7to fe el cookie we 3dl 3leh</p>
+      <p>example document.cookie = 'favColor=red; expires=date; path=/'</p>
+      <p>3ayz t3dl 7aga ao tzozd 3leha path aktpo tany 3ady be el value el gdeda</p>
+      <p>3ayz t7zf cookie 7otlha expires date 2dem we lo leha path lazem tktp el path we ektp esm el value p3dha ysawy ps mn 8er el value lo leha path we mktpto4 el cookie m4 httms7</p>
+      <p>example document.cookie = 'key=; expires=any old date before today; path=/'</p>
+      <p>3- indexedDB</p>
+      <p>client side data base t2dr te manage beha el complex data</p>
+      <p><mark>setTimeout(() => {},1000)</mark> sa3at ptkon 3ayz tnzf code mo3yn p3d 3dd mo3yn mn el swany ptstkhdm de
+        clearTimeout(varContainSetTimeout) ptw2f el set</p>
+      <p><mark>setInterval</mark> nfs ly aplo psdh pytkrr ,,, clearInterval(varContainClearInterval) htw2f el
+        setInterval</p>
+      <hr>
+      <p>Date and Time</p>
+      <p>console.log(new Date()) hytp3lk kol mo3lomat el tare5</p>
+      <p>w3schools</p>
+
+      <hr>
+      <p><mark>this key word</mark></p>
+      <p>lo ktpt this global hytp3lk el window</p>
+      <p>lo ktpt this fe function prdo hytp3lk el window</p>
+      <p>this dakhel method we el method dakhel object kda this ht4awer 3la el object</p>
+      <p>el events lo lo ktptha fe mlf js this ht4awer 3la el elment ly tm 3leh el elment lo ktpt el event inline this
+        ht4awer 3lael object</p>
+      <p>lo this fe arrow functoin ptgep kemtha mn el ap pta3ha</p>
+      <p><mark>Synchronous vs Asynchronous</mark></p>
+      <p>maximilian : javascript is single thread y3ny ptnfz task wahed lma y5ls td5ol 3la ly p3do</p>
+      <p>el browser pyhndl fkret el multi task lo l2a async func pyt5ta el func de we yro7 le el func ly p3dha l8ayet ma el async t5ls we ynfzha</p>
+      <p>el async functions t2dr tmrr leha call back function httnfz el call back function de p3d ma el poeration ly 48ala ma t5ls</p>
+      <p><mark>message queue and event loop</mark></p>
+      <p>dlo2ty lo 3ndk kaza async function fe elcode kol async function leha timer awel ma el timer pta3 awel async function y5ls el function de ptnt2l le el message queue typ 3ndna 7aga esmha <mark>stack</mark> dh 3opara 3n tasks pttnfz be el trtep awel ma kol el taska ly fe el stack ttnfz kolha el event loop ybtdy ya5od awel function fe el message queue p3d kda tany wa7da we hakaza</p>
+      <hr>
+      <p>Synchronous: de m3naha en el code pytnfz str str function function mynf34 two functions y4t8lo m3 p3d el awla
+        ttnfz p3d kda el tania</p>
+      <p>Asynchronous de ptp2a function pta5od w2t kper zi mslan lma tgep data mn el api ao set time we set internal ao
+        el events fe el 7ala de el code m4 hyo2f l8aet ma el function de ttnfz l2 pa2y el code hy48l fe nfs el w2t ly el
+        function el Asynchronous pttnfz ... hna zhr mostl7 <mark>callback function</mark> defunction pt3mla we t7dd enha
+        ttnfz p3d mael Asynchronous function tnfz l2n enta lo nfzt el callback functoion apl ma el Asynchronous ttnfz
+        hyzhrlk errors zi mslan est3a2 data mn api lo 3mlt callback function el awel hy2olk ana lesa ma 4oft4 el data de
+      </p>
+      <p><mark>Promise</mark> mgmo3et awamer lo etnfzt y7sl kaza mtnfzt4 y7sl kaza ... m3mola le el t3amol m3 el
+        Asynchronous function zi mslan user py3ml create account le nfso fe a7tmal yktp eldata s7 we fe e7tma yktp
+        eldata 8lt el promise pt7ddfe 7alet enoktp s7 y7sl eh fe 7alet eno ktp 8lt y7sl eh</p>
+      <p>search for callbacl hell </p>
+      <p>be e5tsar lma ykon fe nested functions kter goa p3d dh py3mlk unreadable code we code m4  monzm t2dr thndl dh pshola be el promises we de mn ahm fwaid el promise</p>
+      <p>el promise pta5od fe el parameter pta3ha function we el function de pta5od tow parameters 3adatan pykon esmhom
+        resolve , reject momken t3ml if else fe el promise t2olo lo el code etnfz be nga7 estd3y function el resolve ly
+        ptp2a mogoda fe <mark>then</mark> we tstd3y el reject fe else ly hia mogoda fe <mark>catch</mark></p>
+        <p>t2dr t3ml then kaza mra we kol mra t3ml return el return dh pypasy el data le el return ly p3dha</p>
+      <img src="images/promise.PNG" alt=""> <br>
+      <img src="images/promise2.PNG" alt="">
+      <p>Promise.all lo 3ndk kaza prmomise we 3ayz trg3 kol el data ly rag3a mn kol promise ptst5dm primise.all ps lo wa7ed fehom reject hyrg3lk el mesg ly fe el reject tp lo akt mn wa7ed reject hyrg3lk awel wa7ed reject</p>
+      <img src="images/promiseall.PNG" alt="">
+      <p>nfs ly aplha lkn de promise.allSettled hna ptrg3lk kol el promises aian kan success or faild lkn m3 kol promise ptrg3 hoa suc or fails</p>
+      <p>a5r wa7da promise.race pyrg3lk awel promise fkt aian kan reject or success </p>
+      <p><mark>async await</mark></p>
+      <p>lo 7tet async apl  el function yb2a el function de htrg3 promise</p>
+      <img src="images/async.PNG" alt=""> <br>
+      <p>await pt4t8l fe el async function only await pt5ly javascript tstna nteget el promise ttnfz el awl apl ma y7sl ai 7aga tany</p>
+      <p>fe el msal ly gai lo 4lt async apl el function we el str ly mthm4 dh etnfz hytp3 el str rkm 15 , 18 p3d kda ytp3 el promise ly fe str 16 tp enta 3ayz ai 7aga p3d el promise mttnfz4 ela p3d ma el promise y5ls ? tst5dm await .. await kman m4 pt5lek t7tak tst5dm then we catch</p>
+      <p>7ot p2a apl async apl el fuction we est5dm await htla2y en el str ly p3d await mtnfz4 ela p3d el promise etnfz</p>
+      <p>est5d m3 await then we catch 34an tst2pl el res we el err</p>
+      <img src="images/await.PNG" alt=""> <br>
+      <p><mark>try catch</mark></p>
+      <p>py2olk fe errors momken thndlha lkn fe errors mt2dr4 tt7km feha zi el errors ly ptegy mn el user inputs eno yktp string pdl number mslan or network erros py2olk fe el 7ala de enta a3ml throw le el error pta3k 34an thndl el 5t2 ly 7asel</p>
+      <p>tp 34an te catch el error yb2a lazem t3mlo throw aslan pt3ml throw le el error 3n tre2 throw key word t2dr t3ml throw le string number object ai 7aga</p>
+      <p>try block of code pt7awl tnfzo lo mtnfz4 pyd5ol fe el catch fe kman finaly de pttnfz swa2 fe error wa mfeshy</p>
+      <img src="images/trycatch.PNG" alt=""> <br>
+      <p>py2olk t2dr thndl el errors fe async await be el try catch</p>
+
+
+
+      <p><mark>class</mark></p>
+      <p>zman kona pn3ml nmozg leobject we na5od mno nos5 be elshkl ly fe elsora dh</p>
+      <img src="images/Capture3.PNG"><br>
+      <!-- <p>el moshkla p2a lma t7p tdef method ly hia function le el nmozg dh mkn4 pynf3 we kan lazem t3ml 7aga esmha
+        prototype zi ly fe elsora </p>
+      <img src="images/Capture14.PNG"><br>
+      <p>lma t7b tsd3y elfunction ht2ol mai.welcome();</p> -->
+      <p>fe es6 p2a fe shkl a7sn le elklam ly fat dh esmo class </p>
+      <img src="images/Capture15.PNG"><br>
+      <p>we lma t7p tsd3y function hykon pnfs eltre2a mai.welcome();</p>
+      <p>ml7oza mohma mynf3sh gwa el class t3ml mot8yrat be klmet let const var t3ml mot8yer mn 8er el key words dol</p>
+      <p>lo 7apep a3ml class gded moshtrk m3 el class el 2dem fe 7agat ps elgded feh 7agat zyada p3mlo be elshkl dh</p>
+      <img src="images/Capture16.PNG"><br>
+      <p>we t2drs tstd3y method mn elclass el 2dem 3ady</p>
+      <p>el class mgmo3a mn el properties we el methods,, el modules mlf feh classes we functions we variables t2dr
+        tstkhdmhom fe aktr mn project</p>
+      <p><mark>Module</mark></p>
+      <p>py2olk lo enta 3amel kaza javascript file we ptstd3ehom fe el index lazem tst3ehom be el trtep el mzpot 34an myzhr4 error m3ak we d m4 afdl 7aga lo el project kperr el js modules 7lt el moshkla de 3n tre2 eenk pt3ml import le file wa7ed fe el index html we ptst5dm el modules t3ml mnha import we export</p>
+      <p>ptktp fe el script tag type='module'</p>
+      <p>py2olk lma t3ml le 7aga export t3mlha import kda klmet import we p3dha object feh el 7agat ly ht3mlha import fasla p3d kol 7aga {one, two, there} p3d kda klmet from we p3d kda el path <mark>import {anyThing} from 'path'</mark></p>
+    <p>tp lo 3ayz t3ml import le kol 7aga fe el module htst5dm el * we p3dha as keyword we p3dha any name <mark>import * as from 'path'</mark> p3d kda el name ly enta ktpto p3d klmet as hoa ly htstd3y peh kda anyName.anyFunction </p>
+    <p>
+       lo pt3ml import le function we 3ayz tst5dmha be esm mokhtlf htktp esm el function el asly p3d kda as p3d kda anyname  <mark>import  {originalName as anyName} from 'path'</mark>
+    </p>
+    <p><mark>default</mark> t2dr enk tst5d el key word defautl 34an lma t3ml import yfh enk asdk 3la el 7aga ly wa5da default export default class {} ... hna el class m4 lazem ya5od name 34an hoa wa5ed default ... lma tege t3ml imort ht3ml import be ai name we mt7ot4 fe { }  we hoa hyfhm enk asdk el default  <mark>import anynameWithOutCurlyBrasis from 'path'</mark></p>
+    <p>tp lo fe 7aga tania m3 el default 3ayz t3mlha import hyp2a kda <mark>import anynameWithOutCurlyBrasis , {other functions here} from 'path'</mark></p>
+    <p>
+        lma t3ml import le function 3ndk fe el js file ps enta m4 m7tag el function dh fe pdayt tnfez el file l2 enta m7tagha lma t3ml click mslan 3la button fa bdlan mn enk t3ml import fe pdayt el js file we y7sl http request le estd3a el file t2dr tst5f el method de <mark>import()</mark> de faydtha enha m4 ht3ml http request ela lma td5t 3la el button yb2a enta kda wfrt http request
+    </p>
+    <p>example : import('path').then(m => {let x  = m.anyFunction})</p>
+    <p>el code ly enta katp fe el modle htnfz mra wa7da ps p3d ma y7sl import le el module y3ny nftrd enta katep fe el module pta3k pra ai function console.lg('any') hytp3lk fe el console mra wa7da p3d ma ytm estd3a el module</p>
+    <p>kol el modules ly enta 48al peha de ht3ml httprequests kteer kol matege tstd3y module hy7sl http request 34an yro7 ygep el module mn el server 2alk t2dr tst5dm tool zi weback 23an t2ll wl js files dol </p>
+
+
+
+
+
+
+
+
+
+
+
+      <hr>
+      <h1><mark>JSON</mark></h1>
+      <p>available data in json file , string , array , number , null, object , boolean</p>
+      <p>34an t3ml json file pt7ot el data fe curly prases { }</p>
+      <p>el data ptp2a key and value el key lazem tp2a fe douple qoutes</p>
+      <p>ptfsl kol str we el tany be comma ,</p>
+      <p>el comments 8er mota7a ffe el json file</p>
+      <p><mark>API : </mark></p>
+      <p>e5tsar le application programming interface</p>
+      <p>pt2dr t4arek peha el pianat t3ml request we tst2pl response</p>
+      <p>json methods</p>
+      <p>json.parse(string) pt7wel el json le object</p>
+      <p>json.stringify(string) pt7wel el object le json</p>
+      <p>Asynchronous vs Synchronous</p>
+      <p>Synchronous motzamen y3ny el code pytnfz line by line</p>
+      <p>Asynchronous 8er motzamen y3ny el code pytnfz line by lline lo wsl le str asyncrouns pyt5ta el line dh we yd5ol 3la ly p3do</p>
+
+
+
+      <h1><mark>AJAX</mark></h1>
+      <p><mark>API</mark> application programming interface server ptgep mno el data</p>
+      <p><mark>Ajax</mark> asynchronous javascript and xml de el tre2a ly ptgep behaq el data</p>
+      <p><mark>Json</mark> javascript object notation el 4kl ly el data ptkon 3leh object ao array of objects</p>
+      <p>httpRequests awlan pt7tag url ly httwasl beh m3 el backend (end points) p3d kda pt7dd el http method put post ... t2dr tp3t headr fe el post aw body we el data ly ptp3tha momkn tkon json or form data ao ai 7aga tania</p>
+      <p><mark>status code </mark></p>
+      <p>200 = y3ny kda enta estlmt el data</p>
+      <p>201 => el request aktml</p>
+      <p>404 = file not found </p>
+      <p>500 = moshkla fe el server</p>
+      <p><mark>status code </mark></p>
+      0 === y3ny lessa m3mlt4 open <br>
+      1 === 3mlt open <br>
+      2 === send <br>
+      3 === lesa el data py7slha downloading t2dr hna t3ml function tzhrlk loading aanimation 3la ma el data tzhr <br>
+      4 === kda el data wslt mn el server <br>
+      <p><mark>Requist Methods</mark></p>
+      <p>Get : Get data</p>
+      <p>post : add data</p>
+      <p>put : t3del fe el data mslan ht3dl fe object kamel</p>
+      <p>patch : t3del fegoz2 mn object m4 7agakamla</p>
+      <p>deletee : delete data</p>
+      lazem klmet get ao post tp2a capital<br>
+      FE OBJECT BUILT IN FE EL JAVASCRIPT ESMO XMLHttprequest() bna5od mno instanse y3ny nos5a <br>
+      we n7ot elsnos5a de fe variable 3ashan net3amel be elvaraible dh p3d kda <br>
+      let requet = new XMLHttprequest();<br>
+      fe method fe el object dh esmha open ptakhod two parametres awel wa7ed el method get ao post we hakaza tany
+      parameter el url pta3 el api <br>
+      request.open("get","url");<br>
+      p3d ma 3mlt open lazem a3ml send <mark>request.send()</mark> send pta5od parameter fe 7alet put , patch,post el
+      parameter 3opara 3n el data ly enta htp3tha <br>
+      p3d kda lazm nt2kd en el stat = 4 m3na enha ptsawy arp3a yb2a kda h33rf apd2 asht8l<br>
+      fe 7aga esmha status lazem tkon ptsawy 200 3ashan t3rf tpd2 tsht8l lo hia ptasawy 404 yb2a fe 7aga 8lt <br>
+      enta mslan katep link el json 8lt ao el moke3 pta3 el json wa2e3 lo ptsay 403 yb2a anta mmno3 mn est5dam mlf el
+      json dh <br>
+      <img src="images/Capture12.PNG"><br>
+      kol mlf el json hyt5zn fe 7aga esmha response b3d kda lazem t3ml send 3ashan t3rf tst5dm pyanat mlf el json
+      request.send()<br>
+      fe moshkla en javascript ptstlm mlf el json ka string fa a7na pn7olo tany 3n tre2 JSON.parse()<br>
+      TYP LO ANA HP3T DATA LE EL API PTST5DM json.STRINGIFY 3A4AN HYA M4 PT2PL 8ER STRING <br>
+      <img src="images/Capture13.PNG"><br>
+      ezai tst5dm el promise fe ajax <br>
+      <img src="images/ajaxPromise.PNG" alt=""> <br>
+      we dh msal fe 7alet <mark>post</mark> <br>
+      <img src="images/post.PNG" alt=""> <br>
+      <p><mark>fetch api</mark></p>
+      tre2a ashl mn ajax <br>
+      ptstd3y function esmha fect() ptakhod two parameters awel wa7ed link el url tany wa7ed object
+      fe el method get wla post wlla eh el defallut method get y3ny lo htst5dm get mtktp4 el parameter el tany kda <br>
+      fetch() ptrg3 promise fa enta pt3ml then ptakhod arrow function we t3ml le el data ly rag3a parse 3n tre2 function
+      json() be el tre2a ly fe el sora we p3d ma t3ml parse pt3ml then tanis 3a4an t3rd el data ly rag3a <br>
+      <img src="images/fetch.PNG" alt=""> <br>
+      lo 3ayz t3ml <mark>post</mark> ptmrr tany parameter 3opara 3n object <br>
+      <img src="images/fetchp.PNG" alt=""> <br>
+      <p>
+        send header with fetch ... fetch(url, {method:'',body:JSON.stringfy(),headers:{ }})
+      </p>
+      <p>callback function hia function pttnfz p3d ma el function el awla t5ls</p>
+      <mark>regular expresion</mark> <br>
+      <p>el regular experstion pyt7to ben / / we el modifires pyt7to p3d el / /</p>
+      <p>modifires: i , g , m</p>
+      <p>hytklm 3n el i awel 7aga py2olk m3naha en e l7rof m4 htp2a case senstive y3ny el capital zi el small</p>
+      <p>example let x  = "osama" ; x.match(/O/i)</p>
+      <p>tany 7aga g we de m3naha glopal y3ny ydor fe el string kolo</p>
+      <p>example let x  = "osama" ; x.match(/O/ig)</p>
+      <p><mark>Ranges</mark></p>
+      <img src="images/ranges.PNG" alt=""> <br>
+      <p>awel tre2a le el rang hia de (''|''|'') m3naha dh aw dh aw dh example let x  = "com io org" ; x.match(/(org|com)/ig)</p>
+      <p>tany tre2a le el rang be el shkl dh [0-9] range arkam let x = '12345678910' console.log(x.match(/[0-9]/g)) hna enta pt2olo ai 7aga mn 0 l8ayt 9 m3aya we m4 4rt mn 0 le 9 momken 0-2</p>
+      <p>fe range el numbers kda enta pt2olo de el arkam ly ana 3ayzha t2dr kman t7otlo rang ps t2olo ai 7aga 8er el arkam de be el shkl dh </p>
+      <p>let x = '12345678910' console.log(x.match(/[^0-9]/g)) </p>
+      <p>p3d kda range el 7rof small let x = 'abcdef' console.log(x.match(/[a-z]/g)) </p>
+      <p>t2dr prdo tst5dm el not let x = 'abcdef' console.log(x.match(/[^a-z]/g)) </p>
+      <p>nfs el klam 3la el 7rof el capital let x = 'abcdef' console.log(x.match(/[A-Z]/g)) </p>
+      <p>momken kman ttlop 7rof mo3yna m4 4rt range let x = 'abcdef' console.log(x.match(/[abc]/g)) </p>
+      <p>lo 3ayz kol el 7rof capital and small let x = 'abcdef' console.log(x.match(/[a-zA-Z]/g)) </p>
+      <p>zi ma 2olna ai range [ ] t2dr tst5dm m3ah el not ^ [^ ]</p>
+      <p><mark>Character Classes</mark></p>
+      <p>awel 7aga el dot we de m3naha kol 7aga let x  = 'q123dsjg6-/' console.log(x.match(/./g))</p>
+      <p>tany 7aga /\w/ m3naha el 7rof kolha capital we small we el numbers n 0 - 9 we el underscro _ </p>
+      <p>talt 7aga w capital /\W/ m3naha ai 7aga 8er el 7rof arkam underscor</p>
+      <p>/\d/ y3ny ai rkm mn 0 - 9 /\D/ ai 7aga 8er el arkam</p>
+      <p>/\s/ y3ny ai space /\S/ ai 7aga 8er el space</p>
+      <p>/\banyword/ m3naha klma ptbd b7rof mo3yna /anyword\b/ m3naha klma ptnthy p7rof mo3yna example /\bomar/ y3ny ai klma ptpd2 be omar</p>
+      <p>3ksha 3ltol /\B/ y3ny la tpd2 aw la tnthy</p>
+      <p>el method test() ptrg3 true ao false</p>
+      <p><mark>Quantifiers</mark></p>
+      <p>m3naha el charecters ly htsa3dk 3la t7ded el kmya</p>
+      <p>3lamet el plus m3naha one or more wa7ed ao aktr example /\w+/ kda enta pt2olo ai 7rf ao rkm wa7ed ao aktr</p>
+      <p>* m3naha zero or more example let x = '0110 030 00' hatly el rkm ly pypd2 psfr we ynthy psfr we fe el nos fe rkm ao aktr mn rkm ao mfesh khales x.match(/0\d*0/ig)</p>
+      <p>? m3naha one or zero y3ny mogod ao m4 mogod msal let x  = 'https http' ht2olo rg3ly el http swa2 feha s or not x.match(/https?/ig)</p>
+      <p>/\d{4}/ y3ny 3ayz 4 arkam /\d{4,7}/ y3ny mn 4 l8ayt 7 arkam /\d{4,}/ y3ny atleast 4 ao aktr</p>
+      <p>/^/ ybd2 be /$/ ynthy be</p>
+      
+
+
+
+
+      <p>awel 7aga el range [] ly gowa el [] esmo range</p>
+      <p>[AB] m3naha a aw b tp lo ktpt ab mn 8er akwas m3naha lazem ab gmp p3d </p>
+      <p>typ lw 3aez mn A l8ayet z htfdl tktp 7rf 7rf l2 ht3ml kda [A-Z] de m3naha mn 7rf a l8ayet z we lazem ykon
+        capital</p>
+      <p>yb2a faydet [] awel 7aga enk pt3ml or y3ny dh ao dh [ab] tany 7aga pt3ml rang y3ny mn kaza le kaza [A-Z]</p>
+      <p>momken t3ml kda [A-Z0-9] m3naha lo 7rf mn a l8ayet z yb2a true ao rkm mn 0 le 9 yb2a true</p>
+      <p>tany rmz hwa rmz el or | y3ny lo ktpt A|B m3naha a ao b</p>
+      <p>\w m3naha ai 7rf mn a to z sowa2 capital ao small we ai rkm mn 0 le 9 we _ dh ao dh ao dh el w e5tsar le word
+      </p>
+      <p>\d m3naha mn sfr le 9 el d e5tsar le digit</p>
+      <p>\s m3naha space </p>
+      <p>[^ABC] m3naha ai 7aga fe eldonia 8er a , b,c true laken a,b,c false we momken tsd5dmha m3 el e5rsarat ly zi de
+        <br>
+        ps lazm tkon gwa kos zi kda [^\d] m3naha ai 7aga fe eldonia 8er el arkam mn 0 le 9 aw3a t7ot ^ pra akwas []<br>
+        ^ pra el kos leha est5dam gwa el cos leha est5dam tany
+      </p>
+      <p>lo ktpt ai mgmo3a mo5tsra be 7rf capital m3naha ai 7aga fe eldonia 8er ly goa el mgmo3a elmo5tsra zi kda <br>
+        \W m3naha ai 7aga 8er el7rof capital we small we elarkam we _
+      </p>
+      <p>. el no2ta de m3naha kol 7aga</p>
+      <p>^[Aa] m3naha lo el klma ptpd2 be A , a yb2a true ai 7aga tania yb2a false </p>
+      <p>e$ y3ny el klma ptnthy be 7rf el e lo m4 ptnthy pe 7rf el e yb2a false</p>
+      <p>lo ktpt kda mslan ^\d\d$ m3naha d5l rkmen ps aktr nmn rkmen aw a2l hydek error tp lo 3aez atp3 100 rk hktp \d
+        100 mrra <br>
+        fe 7l a7sn ^\d{10}$ el cosen dol m3nahom d5l 10 arkam <br>
+        fe ml7oza mohma {} elcosen dol lehom 3laka be ly 2plhom mopashratan fkt y3ny dh kda ^\d\d{10}$ m3naha 11 rkm m4
+        20 rkm <br>
+        ^\d{10,}$ de m3naha 10 arkam ao aktr laken a2l mn 10 arkam ydek error 3mlnaha ezai be elfsla de ,<br>
+        3lamet za2ed + m3naha rkm wa7ed ao aktr ^\d+$ laken lo mktptsh ai 7aga ydek false<br>
+        ^\d*$ 4ph el + pzpt laken elfr2 en lo mktp4 7aga 5ales m4 hydek false <br>
+        3lamet el estfham m3naha lo etktp true mtktpsh true prdo laken mra wa7da fkt ^colou?r$ m3naha 7rf el u etktp
+        tmam mtktpsh tmam prdo<br>
+        msal kman 3la ? lo mslan 3aez el user yd5l m3na klmet 7mmam spa7a be elenglezy lo d5l pool yb2a true lo d5l
+        swimming pool yb2a true prdo <br>
+        lo 3mlt kda yb2a 8lt ^swimming?pool$ l2n ? 5asa be el 7rf ly 2plha fkt el 7l n ana a3ml grouping
+        ^(swimming)?pool$<br>
+        elno2ta kan m3naha evrey thing tp lo 3aez at2kd el user katep no2ta wla l2 a3ml kda \. nfs el kllam 3la + * ?
+        ast5dm m3ahom \<br>
+        be elshkl dh \+ \* \?
+      </p>
+      <p>ezai 3ml validation le email awlan dh shkl el email mmmmmm@yahoo.com</p>
+      <p>^[A-Za-z0-9_-]+@(yahoo|gmail|hotmail)\.com$</p>
+      <p>m3nah eh elklam ly fo2 dh awlan pt7dd pdaya we nhaia be el3lamten dol ^$</p>
+      <p>sanian pt2olo aktp 7rf capital ao small ao arkam ao - _ ps lazem 3lamet + m3naha 7rf wa7ed ao aktr</p>
+      <p>p3d kda p2olo lazem wa7ed mn tlata yahoo ao gmail ao hotmail</p>
+      <p>p3d kda \. 3mlna backslash 3ashan el dot leha dor lazem al8y eldor dh be elbackslash</p>
+      <p>lo el user pyktp rkm zi kda 333-333-333 p3d kol tlt arkam py3ml el 3lama de - ana 3ayez agpro yktp el3lama el
+        awola zi el tania <br>
+        y3ny lo ktp awel mra kda - yktp tany mra kda - ktp awel mra kda . yktp tany mra kda . 3asha t3ml kda pt3ml group
+        () we t7fzo <br>
+        \d{3}([-_.])\d{3}\1\d{3} .......... \1 de m3naha hna lazem ykon zi group rkm wa7ed pzpt
+      </p>
+      <p>/a{2}/ ..... de m3naha 7rfen a aw aktr laken a2l mn etnen false </p>
+      <p>/a{2,5}$/ de m3naha 2 true tlata true 4 true 5 true 6 false</p>
+      <p>3ayez ybtdy be 7rf capital we ynthy be 7rf capital</p>
+      <p>/^[A-Z].+[A-Z]$/ ..... 7l tany /^[A-Z].{1,}[A-Z]$/ </p>
+      <p>3ayez el use yktp age mn 1 le 80 .... ^([1-7][0-9]|80)$</p>
+      <p>3ayez el user yd5l rkm tlfon msry ybd2 be 002 ao myktbhash 3ady</p>
+      <p>^(002)?01(0|1|2|5)\d{8}$</p>
+      <p>ezai norpt el klam dh be eljavascript be function esmha test</p>
+      <hr>
+
+    </div>
+    <h1 
+    style="text-align: center;">Javascript Elzero</h1>
+    <p>
+      t2dr tktp code javascript fe el html 3n tre2 script tag ao t3ml estd3a3 le file 5argy fe tag el script 3n tre2 src attribute el afdl tp3n enk t7ot el script apl aflet el body 34an 3naser el html kolha tkon zhrt
+    </p>
+    <p>
+      2olna en tag el script pyt7t apl aflet el body ps hna py7sl moshkla lo file el html kpeeeer we file el js kpeeeer kda enta pt2olo 7ml el html file el awel we mt7ml4 el js file ela p3d ma el html file yt7ml 2alk fe 7l tany afdl enk tnady 3la el js files fe nfs el w2t ly ptnady feh 3la el html file 34an tofr w2t we el js files hy7slohm download mn el server lkn m4 hytnfzo ela p3d el html ytnfz n3ml kda ezai 3n tre2 attribute pset esmo defer pt7ot el scripts pta3tk fe el head as maxmilian sead we tzod 3lehom defer attribute &lt script src="" defer > 
+    </p>
+    <p>tp lo enta 3ayz tnfz el js fils foran mn 8er ma tstna el html files ht7ot async attribute</p>
+    <p>ml7oza mohma en el scripts ly wa5da async attributes m4 bttnfz be el trtep y3ny lo el script el tany 7slo compile apl el awlany el tany hytnfz aplo lkn el scripts ly wa5da defer attribute pttnfz be el trtep</p>
+    <p>
+       <mark>break points </mark> lo ft7t el code fe el inspect mn tapet el resource we dost 3la rkm el str hy3mlk 3lama 3leh de m3naha enk 3mlt break point hna el break point pt5ly el code yo2f 3nd el line ly wa5ed break point we t2dr tkt4f el error
+    </p>
+    <p>
+       lo dost 3lamet el play htrg3 t48l el code tp el shm ly wa5ed nos da2era dh py48l el line ly p3d el break poiint tp el shm ly p3do pycal el  function ly fe el breakpoint
+    </p>
+    <p>
+      window , document , console de kolha objects feha properties kter n2dr nst5dmha
+    </p>
+    <p>
+      el console fe methods kter zi log we dh hytp3 resala 3adia we el error console.error('erroe') fe kman console.table([]) edelo array hytp3hmlk fe gdwl
+     </p>
+     <p>
+       ecma script de m3ayer ptdaf le lo8at el prmga pysa3ed en el lo8at kolha tp2a be m3ayer wa7da 4ph p3d
+     </p>
+     <p>
+        lo 3ndk aktr mn variable ptktp var name = vale we hakaza m3 kol variable 2alk t2dr tktp klmet var awel mra fkt we tfsl pen kol mot8yr we el tany be comma , >>>>> kda var x = value,y = value
+     </p>
+     <p>
+        py2olk ai html element wa5ed id pyt3ml tlka2y variable be nfs esm el id dh msal element wa5ed id esmo user lo get fe file el js 3mlt console.log(user) hytp3lk el 3onsor
+     </p>
+     <p>
+        <mark>let, const, var</mark>
+     </p>
+     <p>
+        1- reDeclare y3ny eh redeclare ? y3ny t3ml var x = 1 we trg3 t2ol var x = 2 dh ynf3 fe el var lkn let const hydrp error lkn ynf3 t3ml redeclare 3ady lo fe scope mokhtlf 
+     </p>
+     <p>
+        2- access before declare el var py7slha hoisting y3ny pttrf3 fo2 5ales pdon el value y3ny kda var x = 2 el interperetor pyrf3ha kda var x de kda kymtha undefied 34an dh el default value pta3 ai variable  fa lo nadet 3la var apl el declar hydek undefeined tp lo nadet 3la let ao const apl el declar hydrp error faydet el error hna py3rfk eh ly 7sl 3ks el var pydek undefiend we khlas we kman fydet el error eno ykhlek tktp clean code y3ny tnady 3la el variable p3d el decleration
+     </p>
+     <p>
+        3- variable be var htla2yh etdaf le el window y3ny console.log(window) htla2y el variables ly be var mogoda fe el window we dh py3ml m4akel 3ayz t3rf eh hia el ma4akel de search 3n <mark>variable scope drama</mark> lkn let const m4 pytdafo le el window 34an ttgnp el m4akel de
+     </p>
+     <p>
+      4- var (function and glopal scope) let , const (block scope) y3ny eh el klam dh
+     </p>
+     <p>zi ma etf2na eny m2dr4 anady 3la local variable mn bra el block of code hydrp error variable is not defeind el fr2 p2a ben var and (let , const) en el local fe var 3opara 3n el function fkt we pt3tpr ai block of code 8er el function eno glopal 3ady lkn let const py3tpro ai block of code eno local scope swa2 kan function, loop, if </p>
+     <p>el kholasa var loaca just in function let const ocal in any block of code</p>
+     <p>const zi ma 2olna lo 8yrt kymtha hydrp error lo 8ert el kyma be assign operator ydrp error kda const x = 4 x = 3 3mlt 3lamet ysawy gdeda hydrp error lkn lo be tpush fe array ao object m4 hydrp const x  = [] x.push(5)</p>
+     <p>
+        concatenate dh 3opara 3n gm3 kaza variable fe value wa7da kda console.log(x + y) ptst5dm 3lamet el plus
+     </p>
+
+   <p>
+      <mark>type coercion</mark> lo gm3t string m3 number hy3ml concat "10" + 20 = 1020 lkn lo tr7 hy3ml 3mlia 7sapia "20" - 10 = 10 "string" - 20 = NAN  
+   </p>
+   <p>
+      let x = 0 console.log(x || 1) hna enta pt2olo lo el x true a3rdha lo false a3rd 1 type eh el 7agat ly kymtha false ? string fady ao rkm 0 ao null ao undifined ao klmet false nfsha
+   </p>
+   <p>tp nfs el example ly fat ps pdl || hst5dm de ?? let x = 0 console.log(x || 1) hna enta pt2olo lo x kymtha null or undefiend a3rd 1 8er kda a3rd x </p>
+   <p>
+     yb2a elkholasa <mark>||</mark> m3 ai 7aga false lkn <mark>??</mark> m3 null or undefeined only
+   </p>
+   <h1><mark>js oop</mark></h1>
+   <p>start hamza nabil js oop</p>
+   <p>apl el js oop kan fe tre2a tania esmha <mark>procedural programming</mark> we de tre2et el functions kol 7agam onfsla we mostkla be zatha functions lo7dohm variables lo7dohm lo ht3dl fe function ht7tag tro7 le kol el fils t3dl nfs el function </p>
+   <p>lkn el js oop kol 7aga ptt7t fe object fa lo fe t3del ht3mlo mn mkan wa7ed we ptkon monzma aktr</p>
+   <p>el variables fe el oop esmha properties el functions esmha methods</p>
+   <p><mark>encabsolation:</mark> ai function ao variables lehom 3laka be b3d bngm3hom fe object hoa dh el encabsolation faydto by2ll el code comlipxity</p>
+   <p><mark>abstraction</mark> de function fe el object m2dr4 awslha mn bra el object</p>
+   <p><mark>inheritance</mark> lo fe kaza object ao kaza class moshtrken fe nfs el 5was b5lehom ywrso mn p3d</p>
+   <p>lma tegy t3rf object be el tre2a el 3adia esmo <mark>object leteral</mark> let x  = { }</p>
+   <p>tp lo 3ayz t3ml kaza nos5a mn el object elteral dh  be valus mokhtlfa  ? 2alk fe tre2a ashl mn enk tkrr el code</p>
+   <p>awel 7aga el <mark>factory function</mark> ctrL + search 3n el factory function htla2yha m4ro7a be el tfsel </p>
+   <p>tany 7aga el <mark>constructor function</mark> ctrL + search 3n el constructor function htla2yha m4ro7a be el tfsel </p>
+   <p>eh el fr2 ben el factory function and constructor function el factory ent pt3ml object we kol mra ptst3y el function  pe tretun el object lkn el constructor enta m4 pt3ml el object fe el function enta pt2ol this.name=name men p2a ly 3ml el object  ? lma pt3ml object gded mn el contructor pt2ol new Person() mslan klmet new p2a hia ly pt3ml object fady p3d kda t7ot fe el object dh el values ly enta 7attha fe el constructor function </p>
+   <p>py2olk p2a fe 7aga emsha <mark>constructor property</mark> kol tre2a mn tor2 en4a el object leha constructor swa2 object leteral ao factory function ao constructor function lo get tp3t fe el consol x.constructor hytp3lk el constructor fe el factory we el constructor hytp3lk el constructor ly enta 3amlo be nfsk lkn object leteral lo tp3t x.constructor hytp3lk el default constructor for leteral object</p>
+   <p>pytklm tany 3n el abstraction drp msla 3leh el msal 3opara 3n constructor function fe method dakhel el constructor de m4 3ayz awslha mn bra fa 7tha fe let we el let m2dr4 awslo mn pra el function 3ml method tania b2a dakhel el constructor btnady 3la el method de yb2a kda 5let el method t4t8l we fe nfs el w2t m7d4 y2dr ynadeha mn bra el object we hoa dh el abstraction</p>
+   <div>
+     <img src="images/abstr.PNG" alt="">
+   </div>
+   <p>ezay t3ml inheretance mn object tany lo enta 48al be el constructor m4 be el class</p>
+   <p>2alk 34an t3ml kda ptst5m classNAme.call(this,params) kda enta htwrs mn el class ly esmo class Name</p>
+   <div>
+    <img src="images/classin.PNG" alt="">
+  </div>
+  <p>tp lo 3ayz t3ml parameters 5asa be el class ly bywors ? hykon zi el sora ly  t7t</p>
+  <div>
+    <img src="images/cli.PNG" alt="">
+  </div>
+  <p><mark>prototype</mark></p>
+  <p>hyptdy ytklm 3la el prototype</p>
+  <p>2alk el constructor function ly ptwrs mn constructor function tania esmha child we el ptwrs mn el parent 
+    el prototype pta3 el child hoa el parent y3ny el prototype pta3 el child hoa el constructor function ly pwors mnha
+  </p>
+<p>ao 7ta lma pt3ml constructor function 3adia we t3ml mnha ibject gded kda x  = new  Person() kda el prototype pta3 el x hoa el Person</p>
+<p>typ lo object leteral 3ady mn 8er constructor function ? prdo hykon leh prototype </p>
+<p>yb2a ka3da kda en every object has prototype</p>
+<p>el object leteral el prototype pta3o 3opara 3n object 3ady feh properties we methods lkn el prototype pta3 el child mn constructor function pykon constructor za2ed default prototype ly hoa object 3ady t2dr tsmeh default proto type aw root prototype</p>
+<p>tp leh ai object leh prototype 34an el object pyorth mn el prototype lma tst5dm 5was el object zi object.hasOWnProperty hygep el methods de mnen ? pygbha mn el root prototype ly pywors mno </p>
+<p><mark>prototypical inheretance</mark></p>
+<p>y3ny eh prototypical inheretance? be bsata lma t3ml object we dakhel el object dh 3mlt method we get tstd3y el method de obj.print() javascript htdwor 3l el method de fe el object lo l2tha htnfzha ml2tha4 htdwor fe el parent ly hoa el prototype pta3 el object lo l2t fe el prototype htnfzo</p>
+<p><mark>constructor prototype</mark></p>
+<p>lo pt3ml constructor function we goaha method kol ma tege ta5od instance mn el constructor dh hy3rf el method mn awl we gded 2alk dh feh headache 3la el memory tp 34an t3rf el method mra wa7da we ta5od instanc pra7tk ? 2alk t7ot el method goa el prototype pta3 el constructor we kda kol el instances hy4ofoha 3ady ezai a3ml kda ? person.prtotype.methodName = function(){}</p>
+<p>el constructo function ly enta ptktpha be edak esmha instace memeber ao instance property aw own memeber ao own property </p>
+<p>t2dr t3ml method dakhel el constructor function we t2dr t3ml method 3n tre2 el prototype zi ma 2olna mn shoia kda person.prototype.say = function </p>
+<p>py2olk p2a en el el constructor function 3ndo access 3la el method ly et3mlt 3n tre2 el prtoto type we el method ly et3mlt goa el prototype leha access 3la el method ly goa el constructor function el sora ly gaoa htod7</p>
+<p>fe el sora 3mlna access 3la method fe el prototype we kman mn el constructor n2dr nwsl le el method ly esmha say</p>
+<div>
+   <img src="images/189.PNG" alt="">
+</div>
+<p>ml7oza .prototype de pnst5dmha m3 el function constructor lkn m3 el object nfso pst5dm .__proto__</p>
+<p>etklm mn shoia 3n el inheret mn constructor function we 2alk tst5dm method esmha call atl3 4ofha 34an tftkrha 2alk ps call de ptwrs ai 7aga fe el constructor function lkn mptwrs4 ly fe el prototype mna momken akon 3amel method fe el prototype kda x.prototype.method el method de kda m4 h2dr awrsha be call </p>
+<p>tp a3ml eh lo 3ayz a3ml inheret le el prototype kman pta3 el parent hypan fe el sora de ptst5dm method esmha create we tpasy leha el prototype pta3 el parent</p>
+<div>
+  <img src="images/proto2.PNG" alt="">
+</div>
+<p>kda fe el sora ly fatet el cat y2dr y2kses el method ly fe prototype el parent</p>
+<p>tp kda el cosntructor pta3 el child a5tfa pspp enk 3mlt inheret le prototype el parent lo tp3t el child fe el console apl we p3d el prototype inheret htla2y el constructor kan mogod apl we a5tfa p3d arg3o ezai ? kda  Cat.prototype.constructor = Cat</p>
+<p>ml77oza lo m3mlt4 klmet new we enta pt3ml instance kda klmet this ly fe el constructor function pt4awer 3la window</p>
+
+
+
+
+
+
+   <p><mark>end hamza nabil js oop</mark></p>
+   <p>oop : object orinted programming</p>
+   <p>is not progrmming language but way of writung code</p>
+   <p>tre2et el oop pt3tmd 3la el object</p>
+   <p>py2olk lo 3ndk e commerce project t2dr t2smo classes class le producta class le product details class le shoppingCart we hakaza</p>
+   <p>- lo 3ndk object mo3yn we 3ayz t3ml object tany feh nfs el khwas htfdl tkrr el code fetre2ten t2dr tst5dmhom
+    3a4an mtkrrsh el code <mark>factory , constructor</mark> el constructor hoa ly mostkhdm laken hyt4r7 el tre2ten
+  </p>
+  <p>- awel tre2a hya el <mark>factory</mark> function 3adia gdan ptakhod parameters we kol mra t8yr kemet el
+    arguments pra7tk mn 8er ma t7tag t3ml object mn awel we gded</p>
+  <p>- ml7oza en lo el propert nfs el esm pta3 el parameter ptktp esm el propert ps zi el sora ly gaia</p>
+  <img src="images/factory.PNG" alt="">
+  <hr>
+  <p>- tany 7aga hya el <mark>constructor</mark> we de el most5dma fe 3ml instance mn object 3a4an pykon fe rapet
+    ben el instaces de kolha hyt4r7 el klam dh fe video el oop</p>
+  <p>- prdo function 3adia zi el factory pnmrr leha parameters wa laken kolproperty ptkon 3opara 3n variable ps mn
+    8er klmet let we ptstkhdm klmet this</p>
+  <p>- yofdl ykon awel 7rf capital we lma t3ml instance be tst5dm klmet new</p>
+  <img src="images/constructr.PNG" alt="">
+  <hr>
+  <p><mark>class</mark></p>
+ 
+  
+  <p>zman kona pn3ml nmozg leobject we na5od mno nos5 be elshkl ly fe elsora dh esmo constructor function</p>
+  <img src="images/Capture3.PNG"><br>
+  <p>every object in javascript has a prototype feh methoods t2dr tst5dmha</p>
+  <p>kol intance pta5odha mn class pykon leha prototype dh 3opara 3n el class el asasy ly 5dt mno instance</p>
+  <p>lma tegy tnady 3la method or property hydor 3leeha fe el instance ml2ha4 hy4ofha fe el prototype</p>
+  <p>el constructor function pt3ml objects kol object leh prototype ly hoa el class el parent el class el parent dh  nfso leh prototype built in javascript</p>
+  <p>prototype chain ai object leh prototype type lo object 8ert kemet el prototype pta3to be object tany esmo x mslan hyb2a el object el asly leh prototype esmo x we kman el prototype dh ly hoa x leh prototype hoa dh el prototype chain</p>
+  <p>fe es6 p2a fe shkl a7sn le elklam ly fat dh esmo class </p>
+  <img src="images/Capture15.PNG"><br>
+  <p>el class pysa3dna n3ml shkl le el objects ly hna5od mno instances p3d kda</p>
+  <p>yofdl el class name ybd2 be 7rf capital </p>
+  <p>el constructor function pptnfz mogrd ma ta5od instance mn el class</p>
+  <p>trtep el classes m4 pyfr2 javascript pthndl el trtep we hia ptkr2 el file ps lo htcall method lazem tnadeha p3d el class</p>
+
+
+  <p>we lma t7p tsd3y function hykon pnfs eltre2a mai.welcome();</p>
+  <p>ml7oza mohma mynf3sh gwa el class t3ml mot8yrat be klmet let const var t3ml mot8yer mn 8er el key words dol</p>
+  <p>lo 7apep a3ml class gded moshtrk m3 el class el 2dem fe 7agat ps elgded feh 7agat zyada p3mlo be elshkl dh esmo (inheretance)</p>
+  <p>eh faydet el inheretance nftrd 3ndy class user fe name password we class tany we talet we rape3 fehom 5was kter ps mo4trken m3 class el user fe el name we el password lo m3mlt4 inheretance we 7pet a3ml t3del fe el name we el password ha alf 3la kol el classes a3dl 3lehom lkn be el inheretance h3dl fe class wa7ed we hysm3 fe pa2y el classes </p>
+  <p>mt2dr4 te inheret mn aktr mn class fe nfs el w2t</p>
+  <p>el class ly py3ml extend lo mfhosh constructor by default el constructor pta3 el parent hytnfz lkn lo feh conatructor fe el child class m4 hytnfz constructor el parent</p>
+  <img src="images/Capture16.PNG"><br>
+  <p>we t2drs tstd3y method mn elclass el 2dem 3ady</p>
+  <p>el class mgmo3a mn el properties we el methods,, el modules mlf feh classes we functions we variables t2dr
+    tstkhdmhom fe aktr mn project</p>
+  <p>update class properties</p>
+  <p>t2dr t3ml method fe el class mn 5lalha t3ml update le property</p>
+  <img src="images/updateclass.PNG"><br>
+  <p>Static Properties And Methods</p>
+  <p>34an t5ly method aw property static pt7ot aplhom klmet static</p>
+  <p>el static method and properties mt2dr4 tstd3ehom mn el instance y3ny eh  ? let x = new USer() el x dh kda instance mynf34 p2a a2ol x.name  fe 7alet en el name dh static lkn ynf3 astd3eh mn pra el class 3ady be est5dam el class nfso kda console.log(User.name) lo 4lt klmet static t2dr twslha 3ady mn el instance</p>
+  <p>static key word</p>
+  <p>el fr2 ben el static methods and properties we el properties we el methods el 3adden enk fe el static m4 m7tag ta5od instance 34an tst5dm el method or property example class Student {static age = 30} t2dr 3ltol tst5dm el age mn 8er instance console.log(Student.age) lkn lo m4 static lazem ta5od instance el awel </p>
+  <p>m4 4rt t3rf el property el gdeda fe el constructor </p>
+  <img src="images/static.PNG"><br>
+  <p>Class Encapsulation</p>
+  <p>de private property or methods mt2dr4 t4ofha pra el class lkn t2dr t4ofha mn dakhel el class lkn lo mrrtha mn dakhel public method t2dr t4ofha mn pra el class 3ady faydet el private enk momken m4 3ayz ttl3 el private ela lma t3ml 3leha p3d el 3mlyat el awel</p>
+  <p>pt3ml el private property ezai lo hia fe el constructor pt7ot aplha # we lazem t3rfha pra el constructor</p>
+  <img src="images/enca.PNG"><br>
+  <p> lma t7p tdef method le el nmozg dh  lazem t3ml 7aga esmha
+    prototype zi ly fe elsora </p>
+  <img src="images/Capture14.PNG"><br>
+  <p>lma </p>
+  <p>lma t7b tsd3y elfunction ht2ol mai.welcome();</p>
+  <p> <mark>JavaScript Accessors Getters & Setters</mark></p>
+  <p>eh el fr2 pen enk t3ml method fe el class ptreturn value we enk t3ml method ptreturn value lkn aplha klmet get</p>
+  <p>el fr2 en el awola kda method lkn be klmet get kda et7wlet le property we lma tstd3eha ptkon mn 8er cosen</p>
+  <img src="images/getter.PNG"><br>
+  <p>nfs el klam fe el set lo method 3adia ptakhod parameter we pt8yr kyemet property fe el class be el parameter dh lma tegy tstd3y el method ptmrrlha argument lkn fe el set prdo pt7wl el el method le property we ptstd3y el method k2nha property kda changeName = "new name" lkn lo method mn 8er set hykon kda changeName("new name") </p>
+  <p>call back function is a function as argument pttnfz p3d 7aga mo3yna ma ttnfz 3la spel el msal addEventListener pta5od call back function ttnfz p3d ma el click event ytnfz</p>
+  <p><mark>Error constructor</mark> ptst5dm m3ah new 34an dh constructor new Error('any error message') t2dr m3aha tst5dm throw de key word 5asa be erga3 el error</p>
+  <p>t2dr t3ml kda 3ltol throw we p3dha el err msg <mark>throw 'err msg'</mark> lkn faydet el new error eno py3rfk rkm el str ly 7sl feh el error</p>
+  <p><mark>Browser Support</mark></p>
+  <p>t2dr te check el browser pyd3m el javascript property wlla l2 3n tre2 mdn or can i use</p>
+  <p><mark>symbol</mark></p>
+  <p>m4 4a2e3 enk tst5dmha pyst5dmha aktr ly py3mlo libraries</p>
+  <p>feature gdeda fe es6 mn el primtive value m4 object</p>
+  <p>t2dr tst5dm el symbol as a key for el object 34an t2dr t3mlkey uniq 34an zi mnta 3aref en el symbols uniq zi ma hyt2al fe elstor ly gaia</p>
+  <p>py2olk t2dr tktp description fe elsymbol we dh hykon lek enta ka developer let x  = Symbol('any desc')</p>
+  <p>py2olk mn fwaid el symbol lo enta 3ayz t3ml key m7d4 y2dr y8er el value pta3tha we dh pytm pshola 3n tre2 el symbol</p>
+  <p>example let x  = Symbol('uid') let obj = {name:'max',[x]:'any id'} lazem ben el cosen [ ] ykon nfs esm el variable </p>
+  <p>t2dr enta pshola t8yr el value pta3et el symbol lkn el user l2 ... obj[x] = 'updated value'</p>
+  <p>fe built in symbols we fe symbol t2dr t3mlha bnfsk</p>
+  <p>el symbol m4 pytkrr we 8er kapel le el t3del</p>
+  <p>m4 pytkrr y3ny lo etnen symbol fehom nfs el value we karent penhom hydek false prdo</p>
+  <p>let x  = Symbol() console.log(type of x) hydek symbol</p>
+  <p>lo 3mlt fe el object el 3ady en el key tp2a symbol we get tloop 3la el object we t3rd el properties m4 htzhr htp2a m5fia</p>
+  <p>example: let x = symbol(); let y = {name:"",[x]:'this is hidden'}</p>
+  <p>console.log(Object.getOwnPropertiyName(y)) , console.log(Object.Key(y)) el tre2ten dol prdo py3rdo el object mn 8er el symbol ly feh</p>
+  <p>fe tre2a t3rd beha el symbol console.log(Object.etOwnPropertySymbols(y))</p>
+  <p>dh mofed lo fe pyanat m4 3ayz t3rdha</p>
+  <p>el symbol feha method esmha for de lo el symbol m4 mogod ptn42o lo mogod bt3ml access 3leh we ttp3o fe elconsole b2a ao ai 7aga tp3an lo 3mlt kda let x  = Symbol.for('any description') let y  = Symbol.for('any description') fe el x hoa ra7 ydor ml2a4 symbol be el description dh fa hoa 3mlo we tany mra wgd symbol be el description dh fm3ml4 wahed gded lo 3mlt enta console.log(x === y) hydek true 34an el etnen py4aoro  3la nfs el symbol bsbb el method for lkn lo mn 8er for kda enta ptn42 etnen symbol mo5tlfen 3n p3d </p>
+  <p>fe method tania tgplk el key pta3et el symbol console.log(Symbol.keyFor(variableNameCarrySymbol)) </p>
+  <!-- <p>iterators & generators</p>
+  <p>el iterators is an objects has next() method</p>
+  <p>lo el object feh key 3opara 3n array t2dr tloop 3la el array be method esmha next we lazem ykon esmha next</p> -->
+  <!-- <p>el object mt2dr4 t3ml 3leh for of loop hytl3lk error not iterable 34an t5leh iterable ptst5dm method next we lazem ykon esmha kda </p> -->
+  <!-- <p>3mlk example object awel property feha array of names asamy a45as we property tania le el index we method next pt3ml check 3la el index we treturn object {value: array[index], done:false} p3d kda tp3 fe el console obj.next() kaza mra wra p3d ly etp3 fe el console awel esm fe array p3d kda tany esm we hakaza lma wsl le a5r el array tp3lk done true</p>
+  <p>py2olk pdl ma ttp3hom kaza mra fe el console t2dr tst5dm el while loop ht2ol fe el condition tol ma el done be false atp3 esm el emploey we a3ml next</p>
+  <p>py2olk enta kda 3mlt your own method 34an t2dr tloop 3la property mo3yna fe el object</p>
+  <p>py2olk fe built in next method fe javascript t3mlk el iterator esmha generator pdl ma t3mlha bnfsk</p> -->
+  <p><mark>Security : </mark></p>
+  <p>xss attack el no3 dh mn el attack t2dr ttgnpo be enk be kdr el emkan ttgnp est5dam inner html lo enta ptst5dm inner html be shkl dynamic kda el user y2dr y7ot ai script tag we y3ml attack</p>
+<p>lo e7tagt inner html t2dr tst5dm npm pacakge m3aha 34an tt2kd en mfe4 7d daf script le el inner html</p>
+
+<p><mark>Performance : </mark></p>
+<p>eh hoa el performance ?  py2olk el performance n2dr n2smo le 7agten awel 7aga el website 5d w2t ad eh 34an ytft7 tany 7aga we enta pttsf7 el website sre3 m3ak wlla pte2</p>
+
+
+</body> 
+</html> 

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCSS Revision</title>
+  <style>
+    body {
+      background-color: #4fc7f5;
+      color: white;
+    }
+
+    * {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    p {
+      font-weight: bold;
+      font-size: 25px;
+    }
+  </style>
+</head>
+<body>
+    <h1 style="text-align:center;">SCSS Revesion</h1>
+    <h2 style="font-size:40px;text-align: center;"><mark>elzero revesion</mark></h2>
+    <h1 id="sass"><mark>sass</mark></h1>
+      <p>dh esmo <mark>preprocessor</mark></p>
+      <p>3a4an tktp sass m7tag 7aga t3mlk compile le css el 7aga de hya roby bt3mlha download</p>
+      <p>awel 7aga be teinstall sass</p>
+      <p>gem install sass</p>
+      <p>sass --watch msar mlf style.scss : msra mlf style.css</p>
+      <p>
+          jonas 2alk fakes rouby we est5dm node js 3ady
+      </p>
+      <p>
+        et2kd enk 3mlt download le node <mark>node -v</mark>
+      </p>
+      <p>
+         a3ml folder 3a4an t3ml test 3la sass aft7 comand prompt aw2f 3la msar el folder aktp <mark>npm init</mark> 34an y3mlk pacakge.json hyzhrlk options p3d ma tdos npm init aktp ai 7aga
+      </p>
+      <p>
+          pacakje.json faydto enk lma trf3 el project 3la el server we developer tany ynzlo hy3ml npm i le el packages 34an enta m4 ptrf3 el node modules fa el developer mogrd ma y3ml npm i el node modules htnzl pona2n 3la el pacakje.json
+      </p>
+      <p>
+         a3ml install le el package ly ht3ml compile le sass <mark>npm i node-sass --save-dev</mark>
+      </p>
+      <p>
+        3ml folder esmo sass gowah style.scss
+      </p>
+      <p>
+         fe el pacakge.json fe el scripts ktp el str dh 3a4an t3ml watch we compile el path pta3 scss msafa el path pta3 css
+         <mark>"compile:sass":"node-sass sass/style.scss index.css"</mark>
+      </p>
+      <p>
+          we fe el prompt comand ktp <mark>npm run compile:sass</mark> p3d kol code scss tktpo ha trun el str dh
+      </p>
+      <p>
+         typ lo 3ayz tktpo mra wa7da yb2a tzwd <mark>-w</mark> kda "compile:sass":"node-sass sass/style.scss index.css -w"
+      </p>
+      <p>el fr2 pen sass we scss howa en sass m4 pt3ml dol {} pt3tmd 3la el msafat laken scss pt3ml dol {}</p>
+      <p><mark>variables</mark></p>
+      <p>ezai t3ml variable fe sass ,,, $maincolor:red ,,, 3lamet el dolar esm el variable : value</p>
+
+      <p>p3d kda 3nk div mslan ht3ml kda .test{background:$maincolor}</p>
+      <p><mark>nesting</mark></p>
+      <p>dlo2ty anta 3ndk div esmo parent goa el parent 10 devat child1 , child2 we hakaza kont 3a4an awsl le kol child
+        pktp kda</p>
+      <p>.parent .child1 , ao .parent .child2 we hakaza kol shoia tktp parent 3a4an tosl le ai child goah laken fe sass
+        el wd3 a5tlf</p>
+      <p>enta htktp .parent mra wa7da we goaha el child pto3o zi el sora de kda </p>
+      <img src="images/Capture18.PNG">
+      <p>typ pt3ml kda .parent { .child1{} } type lo 3ayez tnsk .parent nfso ht3ml kda .parent { background:red;
+        .child1{} } </p>
+      <p>kda background:red de 3ayda 3la .parent,,, lo get gmp.parent:hover we 3mlt hover kda enta pt2olo lma a3ml hover
+      </p>
+      <p>3la .parent 5ly .child1 y7slo kaza typ lo 3ayez lma ahover 3la .parent .parent hoa ly yt2sr m4 welado</p>
+      <p>.parent { &:hover{background:red} .child1{color:tomato } kda el & maska el parent we anta pt2olo lma ahover 3la
+        paren 8yr el bg</p>
+      <p>we fe nfs el w2t pt2olo a3mly .child1 lono tomato</p>
+      <p><mark>@extend</mark></p>
+      <p>fe 7aga esmha @extend y3ny hatly khoas el class dh 7tholy hna pytktp kda</p>
+      <p>.class1 {@extend .main} kda hygplk kol khoas main y7otha fe class1</p>
+      <p>t2dr t3ml multiable extend aktr mn extend</p>
+      <img src="images/multi.PNG" alt="">
+      <p><mark>placeholder</mark></p>
+      <p>etklmna 3n el extend enk momken te extend class typ lo el class dh m4 htst5dmo fe tags el html 5ales yb2a el a7sn tst5dm el placeholder y3ny pdl ma kont p3ml kda .main{color:red} section{@extend .main} ana m4 hst5dm class main dh 5ales fe html fa p3ml placeholder kda <br> 
+        <mark>%main {color:red} section{@extend %main}</mark> ptst5dm 3lamet %</p>
+     
+      <p><mark>@import</mark></p>
+      <p>lo el project kpeeeer pyt2sm le files kteeeer file le el variables we file le navBar we file le el header we hakza typ enta 3ayz t3ml import le file goa file tany y3ny mslan file el variables enta 3ayz t3mlo import fe file el footer pt3ml import kda <mark>@import "variables.scss";</mark> we momken kman tktp esm el file mn 8er scss ,,, ml7oza kman lo fe mlf enta 3amlo 3a4an t3mlo import ps  y3ny m4 m7tag t3mlo compile 5ly apl el esm pta3o under score 3a4an el _ de pt3rfo enk m4 3ayz t3ml compile dh mlf le el import fkt <mark>_variables.scss</mark> 3a4an my3mlk4 file css 3la el fady</p>
+      <p><mark>@mixin ,, @include</mark></p>
+      <p>el mixinde 3amla zi el function pta5od parameters we ptmrrlha arguments 3a4an lo fe 7aga kol mra pta5od kyma mokhtlfa zi el msal ly gay</p>
+      <img src="images/mixen.PNG">
+      <p><mark>loop</mark></p>
+      <p>3ndk .parent goa el .parent 6 child ezai t3ml for loop 3la el 6 child 3a4an tnfz 7aga mo3yna</p>
+      <img src="images/Capture19.PNG">
+      <p><mark>if condition</mark></p>
+      <p>shkl el if condition fe sass</p>
+      <img src="images/Capture20.PNG">
+      <p>fe 3mliat 7sapia momken tst5dmha kda >> font-size : $mainFont + 5 </p>
+      <hr>
+      <h2 style="font-size:40px;text-align: center;"><mark>Jonas revesion</mark></h2>
+      <p>
+        <mark>jonas py2ol en el developer m4 pyst5dm el loops we el if conditions 8alpn est5damhom pykon fe en4a2 el css frameworks</mark>
+      </p>
+      <p>
+         3ayz tktp first-child le el parent t3mlha ezai ? <mark>ul { li color:green; { $:firest-child {color:red}}}</mark>
+      </p>
+      <p>
+         m4 4rt el mixin ykon py2pl parameters msal tany 3la el mixin @mixin clearfix {&:after {content:'';clear:both;display:table}} 
+      </p>
+      <p>
+         fe el msal ly fat 3ml el clear pta3 el float fe el mixin function we pystd3eh kol mra 
+      </p>
+      <p>
+         fe kman 7aga 4ph el mixin we hia el function example @function functionname($num1,$num2) {@return $num1 / $num2} we tstd3eha 3ady margin : functionname(60 / 2) * 1px
+      </p>
+     <p>
+        3a4an twsl le el parent swa2 fe el hover ao first-child ao ai 7aga zi kda ptst5dm 3lamet el and <mark>&</mark> kda .parent { &:first-child {color:red}}
+     </p>
+     <p>
+       py2olk p2a en 3lamet el & de pt3ml copy le el parent kolo we el m3looma de htfydk fe el <mark>BEM</mark> approach ly hoa nzam tsmyt el classes y3ny lo el parent esmo kda .header we el child esmo kda .header__child lma tege t3ml nesting m4 m7tag kol shoia tktp klmet header m3 el child ykfy enk tktp kda <mark>&__child</mark> 3a4an zi ma 2olna el 3lama de & ptns5 esm el parent 
+     </p>
+     <p>
+       lma tege t3ml compile le scss htla2y en el css p2a mktop kda <mark>.parent__child</mark> m4 kda <mark>.parent .parent__child</mark>
+     </p>
+     <p>
+        7aga mohma lo 3mlt kda .parent { $__child { color:red; &p1{color:green}}} dh hytrgm kda .parent_child {color:red} ... .parent_child--p1 {color:green} 
+     </p>
+     <p>
+        py3ml architecture le el css 3opara 3n folders we files file le component mo3ynfile le btns file cards we hakaza we py3ml import le el files de kolha fe file wa7ed py2olk en el tre2a de htsa3dk t3ml ai t3del fe el code pshola fe 7alet en el project d5m gdn 3la 3ks lo enta ptktp kol el code fe page wa7da htla2y el code p2a kper we s3p t3dl 3leh
+     </p>
+     <p>
+       lo htst5dm sass variable m3 calc yb2a el variable pytktp kda #(variable name) example 
+       <mark>width:calc(100% - #($variable_name))</mark> 
+     </p>
+     <p>
+        lo 3ayz tmsk el direct child .parent { & > .direct_child { }}
+     </p>
+     <p>
+        nftrd enta 3amel kda fe el scss => <mark>html {font-size:20px}</mark> we 3ayz t3ml media query hna 2alk t2dr tst5dm el nesting pta3 el scss m3 el media quers kman kda <mark>html {font-size:20px @media(max-width:600px) {font-size:16px}}</mark>
+     </p>
+     <p>
+       fe 7aga fe el mixins esmha <mark>@content</mark> lo e7tagtha htla2eha fe el video rkm 56 fe course jonas
+     </p>
+</body>
+
+
+</html>
