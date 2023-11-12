@@ -138,8 +138,10 @@
         <li>we ptft7 el <mark>node js command prompt</mark> 3a4an t7ml 7aga esmha <mark>cli</mark> tp3 angular we de
           btnzlmra wa7da ps ptnzlha tany lo 8yrt el windows el cli ptsa3dk fe 7aga kter a7sn ma t3mlha be edk zi mslan
           enk t3ml component</li>
-        <li> we enta pt7ml cli ptktp -g y3ny ykon glopal 3la ai project a7sn ma tnzl cli fe kol project gded be el shkl
-          dh <mark>npm install -g @angular/cli</mark></li>
+        <li> 
+          we enta pt7ml cli ptktp -g y3ny ykon glopal 3la ai project a7sn ma tnzl cli fe kol project gded be el shkl
+          dh <mark>npm install -g @ angular/cli </mark>
+        </li>
         <li>3a4an t3rf version angular <mark>ng version</mark></li>
         <li>p3d kda ptft7 cmd we t3ml ng new name 3a4an tnzl project gded <mark>ng new my-first-project</mark></li>
         <li>
@@ -295,6 +297,10 @@
                 7aga esmha <mark>style binding</mark> y3ny fe 7alet elshrt t7kk 7ot el style dh
           </p>
           <p>
+            < p [ class ]=" compare() " > < /p>
+            compare de function btreturn value el value ly rag3a de htp2a hia el class de tre2a mokhtlfa le el class binding we t2dr tst5dmhha m3 el ng class prdo py2olk kman t2dr treturn array of strings we kol el array dh hyb2a classes le el html element
+          </p>
+          <p>
             < p [style.colormslan]='varname > 5 ? "green" : "black"' < /p> </p> <p>lo el style binding mn klmten ptst5dm
               el camel case <br>
               we m4 lazm tktp 4rt t2dr t7ot style 3ltol < p [style.colormslan]='varname' < /p>
@@ -339,7 +345,10 @@
           <p>el variable ly esmo #username dh enta 3rfto fe tag hoa kda masek el tag dh t2dr p2a tst5dmo fe aktr mn tag
           </p>
 
-
+          <p>py2olk lma tst5dm el property binding ai update hy7sl le el variable hysm3 m3ak fe el input we 7aga kman enk momken fe el binding tst5dm method be treturn value</p>
+          <p>
+            <mark> < input [value]="getPassword()" > </mark>
+          </p>
 
           <h1><mark id="five">Directives</mark> </h1>
           <p>fe tlt anwa3 mn el directives awel no3 hoa el component el component dh directive modaf 3leh view y3ny lo fe view a2dr a4ofo fe el browser yb2a dh directive mn no3 component typ lo mlosh view yb2a el directive wahed mn el etnen ly gaien fe el str ly gai</p>
@@ -543,7 +552,7 @@
           <p>lma tegy tmrr parameter lazem fe el path no2ten fo2 p3d aplha kda path:home/:id</p>
           <p>3az tstlm el parameter l ymrrto fe el path fe component tan</p>
           <p>hteg fe el component l htstlm feha el parameter we t3ml import le dh</p>
-          <p><mark>import {ActivatedRoute} from "@angular/router"</mark></p>
+          <p><mark>import {ActivatedRoute} from "@ angular/router"</mark></p>
           <p>p3d kda ptnzl takhod noskha t7otha fe el constructor we tkhleha private 3a4an t2dr tstkhdmha fe el class
             kolo lo m3mlt4 private hykon mota7 fe el constructor ps</p>
           <p>kda private _ActivatedRoute:ActivatedRoute</p>
@@ -615,6 +624,9 @@
 <p>we fe app routing module t2olo lo el path be kaza 7ml el module el folany be e; syntax de</p>
 <p><mark>{path:'test',loadChildren: () => import("src/app/styudin/styudin.module").then(m => m.StyudinModule)}</mark></p>
 <img src="images/lazy.PNG"  alt=""> <br>
+<p>
+  <mark>lazy loading</mark> kol module pytm t7melo lma tnady 3leh <mark>eager loading</mark> kol el modules ptt7ml mra wa7da mogrd ma el application ytft7
+</p>
 <p><mark>preLoading Strategy</mark></p>
 <p>dh ptst5dmo m3 el lazy loding ly pysl en el 7aga ly ptnady 3leha fe el app routing be el tre2a el 3adia mn 8er loadChildren y3ny htt7ml fe el bdaia p3d kda pa2y el lazy loading modules hyt7ml y3ny msla 3ndk tlala lazy module we 3ndk el home page fe el pdaia el home ps htt7ml p3d kda el tlala modules dh hyfedk en el start pta3tk tp2a sre3a we ptst5dm el klam dh lo enta mot2k en el user hyft7 mo3zm el sf7at kda lma tstd3y ai module m4 hy7sl http request 34an kolo et7ml </p>
 <p>kol ly ht3ml enk tzod el property ly fe el sora ly gaia</p>
@@ -722,6 +734,7 @@
                 <p><mark>async pipe</mark></p>
                 <p>el tre2a el 3adia lma ptgep data enk ptstna el request ytm we el data trg3lk 3la hy2t observable bt5zn el data fe variable we a5r 7aga trender el data fe el html 2alk b2a el async pipe hyofrlk 5twa ly hia t5zen el data fe variable we kman hy3mlk unsubscribe lma t5rog mn el component we kman hy3ml subscribe 3la ai data gdeda y3ny mn el a5r t2dr pdl ma pt7ot array fe el ngFor t2dr t7ot observable </p>
                 <img src="images/asynk.PNG"><br>
+                <p>t2dr kman tst5dm el async pipe m3 el ngif ,, ngIf='isLogin | async'</p>
                 <p>example 3la async pipe : </p>
                 <p>fe el example dh est5dmna el tre2a el 3adia enk t3ml then 3la el promis we tstor el respone fe variable we t3rd be el interpoltion mn 8er async pipe</p>
                 <p>p3d kda est5dmn el async pipe we 3mlna comment 3la el code el adem we el variable ly esmo result = el method ly ptrg3 promise mn 8er ma t3ml then we kzlk m3 el observable ps el example dh 3la el promis</p>
@@ -772,6 +785,7 @@
 <p>fe p3d el aw2at ht7tag t3ml mgmo3a mn el inputs fe group 3a4an ykon el group dh kolo 5as be no3 mo3yn mn el data n3ml el group dh ezai zi el sora ly gaia</p>
 <img src="images/group.PNG" alt="">
  <h1><mark>reactive forms</mark></h1>
+                <p>lma t3ml import fe el module le reactiveFormsModule ai form tag htst5dmo hydrp lazem tr3ml binding be el [formGroup]='formVariable'</p>
                 <p>ml7oza mohma ai button fe el form py3ml submit 7ta lo el type pta3o m4 submit<br>
                   typ lo m4 3ayzo y3ml submit 5ly el type ptq3o button
                 </p>
@@ -812,7 +826,9 @@
 <p>fe p3d el a7ian ht7tag t3ml group mn el inputs 3a4an el data ly fehom leha 3laka be b3d a3ml group ezai el awel fe mlf el ts ht3ml goa el new formGroup new formGroup tania feha el inputs we fe el html ht7ot el inputs fe div wa5ed formGroupName="propertyName"</p>
 <img src="images/rGroup.PNG">
 <img src="images/rGroup2.PNG"><br>
-
+<p>
+   lo 3ayz t3ml input disabled t2dr t3mlo kda name:new formControl({value:'',disabled:true}) ,,, ps kda lo get ttp3 fe el console form.value htla2y el input el disabled dh m4 mtpo3 we pa2y el inputs mtpo3en 3ady ttp3o ezai ? kda <mark>console.log(form.getRawValue)</mark>
+</p>
 <p><mark>ml7ozat angular army</mark></p>
 <p>formGRoup , fromControl , fromControlName ,,, de kolha directives ,,, ngSubmit dh 3opara 3n @output fe formGroup directive lma pt3ml submit el ngSubmit p3ml emit</p>
 <p>touched : el input et3ml 3le3h focus wlla l2 untouched 2ksha dirty etktp fe wlla l2 pristine true lo mtktp4 feh false lo etktp  feh</p>
@@ -851,6 +867,7 @@
 <p>
   <mark>Reactive Forms</mark>
 </p>
+<p>fe el cours pta3 stephen htla2eh 3amel video 3n el custome form control dh 3opara 3n form control t2dr tt7km fe el value ly pttktp feh we t3dl 3leha y3ny tmn3o yktp 7rof mslan 3amla zi el custom validators</p>
 <p>
   Reusable Inputs : 
 </p>
@@ -864,10 +881,15 @@
   <mark>Custom Validation</mark>
 </p>
 <p>
-  ht3ml file.ts hat export function el function de ya2ma btstlm form control ya2ma ptstlm form group 7sp ent htstd3yha fen el sora el aola de kda ptstlm form control ly t7tha 3ltol ptstlm form group we pt3ml  if condition we treturn el error pta3k {errorname:true}
+  ht3ml file.ts hat export function el function de ya2ma btstlm form control ya2ma ptstlm form group 7sp ent htstd3yha fen el sora el aola de kda ptstlm form control ly t7tha 3ltol ptstlm form group we pt3ml  if condition we treturn el error pta3k {errorname:true} aw treturn null
+</p>
+<p>lo ht3ml validation 3la el form kolha yb2a tany parameter hna mkan klmet here we ptt7t fe array => new formGroup({},[HERE]) t2dr tktp function 3ltol mkan klmet here aw tstd3y custome validation mogod fe file ts el function de pta5od parameter pykon 3opara 3n el form kolha ,,, lo mfe4 error a3ml return le null fe el function de lo fe error a3ml return le object kda mslan {required:true}</p>
+<p>
+  formGroup({name:new formControl('')},[(form:abstractcontrol)=>{ if(any condition) return null; retun {errorName:true} }])
 </p>
 <img src="images/cvtone.PNG" alt="">
 <img src="images/cvtwo.PNG" alt="">
+<p>lo ht3ml custom validator 3la el form kolha monfsl fe file 5argy lma tegy tsdt3eh fe el form hyb2a kda esm el class dot esm el method pdon cosen [CustomValidatorClass.MethodNAme] 34an tstd3y method mn class lazm t3ml instance mn el class tp e7na hna m4 3ayzen n3ml nistance yb2a t5ly el method static el method ly fe file 5argy pta3 el custom validation kda ,,, static methodName() {} ,,, el klam dh lo el file el 5argy 3opara 3n class enta a3mlo function we ry7 nfsk </p>
 <p>
   typ lo htstlm fe ts el validators form group we htst5m el value pta3et el form , el value de m4 sapta y3ny momken mra tkon esmha mslan first name we form tania el value ykon esmha studentname we hakaza fa enta m7tag tmrr el value be shkl dynami be el shkl dh talma htp3t paramerters mn el form le sf7et el validators yb2a lazem fe sf7et el validators t3ml function btstlm el arguments we gwaha function treturn el error , kda ht2dr tstkfm el validator dh fe aktr mn component
 </p>
@@ -887,7 +909,9 @@
 <p>
   fe observer kman esmo value changes
 </p>
-
+<p>nftrd 3ayz t3ml custom attribute directive 3la el input ly fe el form group htp2a m7tag twsl le el formGroup fe el directive aw el formControl t3ml kda ezai ? </p>
+<p>fe el constructor pta3 el directive t3ml import le NGControl we fe el ngonint console.log(this.NGControl.control.parent) kda wslt le el form group 3ayz el inpur nfso  fe el ngonint console.log(this.NGControl)</p>
+<p>we tp3an t3ml imort le elementRef 3a4an twsl le el tag nfso</p>
 <p>
   <mark>Async Validator</mark>
 </p>
@@ -895,6 +919,7 @@
   hyshr7 ezai t3ml request m3 el input awel 7aga pt3ml class m4 mogrd function ng g class classname
   el class dh pt3ml feh @injectable 3a4an t2dr tst3y el validator dh fe el component ly feh el form el class dh hyb2a feh inject le el httpClient fe el constructor lo m3mlt4 el class injectable m4 ht2dr te access el http 3a4an kda bnst5dm el constructor be el shkl dh
 </p>
+<p>el class dh lazem yreturn observable or promise</p>
 <img src="images/injectable.PNG" alt="">
 <p>
   py2olk kman li 3ayz t7dd interface le el class 3a4an yfkrk be el shkl el s7e7 le el custom validator be el shkl dh
@@ -971,6 +996,7 @@
                       return this._HttpClient.get("https://js.....") <br>
                       } <br>
                   </div>
+
                   we htegy fe el home mslan<br>
                   <mark> _MoviesService.getMovies().subscribe(e => console.log(e));</mark> subscribe de lazem takhod
                   arrow function<br>
@@ -990,6 +1016,12 @@
                   <p><mark>post:</mark> ptdef data 3la el data ly mogoda mn 8er ma t7zf 7aga</p>
                   <p><mark>patch:</mark> pt3ml update 3la 7aga fe el data</p>
                   <p><mark>delete:</mark> pms7 peha data data</p>
+                  <p>
+                    t2dr  t7dd el type ly rag3 mn el GET request http.get< yourTypeHere >
+                 </p>
+                 <p>
+                   kman lma t3ml subscribe t2dr t7dd no3 el reposne method.subscribe(res:type) tp3n t2dr ta5od mn el respobse el property ly enta 3ayzha be el pluk 3n tre2 el pipe
+                 </p>
                   <p>el sentacs pta3et post ao put ptkon kda </p>
                   <p>function(){this._HttpClient.anyMethod("ApiURL",{el object ly enta htdefo})}</p>
                   <p>el sentacs pta3et delete ptkon kda </p>
@@ -1282,10 +1314,7 @@
 
 <!-- start angular udemy course notes -->
 <h1 id="angularudemy">Angualr udemy course notes</h1>
-<p>py2olk lma tst5dm el property binding ai update hy7sl le el variable hysm3 m3ak fe el input we 7aga kman enk momken fe el binding tst5dm method be treturn value</p>
-<p>
-  <mark> < input [value]="getPassword()" > </mark>
-</p>
+
 <p>pytkl 3n el css files access py2olk en el style.css file y2dr yosl le ai componente lkn el style ly fe component mo3yn my2drsh yol ela le el component dh y3ny lo 3mlt style fe el home component el style dh hytp2 fe el home component fkt</p>
 <p>sa3at py7sl thnega fe visual studio code lazem t3ml reload le el editor 3a4an el thnega tro7 ptdos 
   <mark>ctrl + shift + p</mark>  we tktp fe el p7s reload window htzhrlk dos 3leha</p>
@@ -1296,15 +1325,8 @@
   <p>py2olk lo 3ayz t3ml style le el parent component we enta wa2ef fe css el child yb2a tktp el selector dh
   <mark>:host { stye here }</mark>
 </p>
-<p>
-  < p [ class ]=" compare() " > < /p>
-  compare de function btreturn value el value ly rag3a de htp2a hia el class de tre2a mokhtlfa le el class binding we t2dr tst5dmhha m3 el ng class prdo py2olk kman t2dr treturn array of strings we kol el array dh hyb2a classes le el html element
-</p>
-<p>
-  <mark>
-   pipes are functions that format data for use in a template only used in a template
-  </mark>
-</p>
+
+
 <p>
   py2olk lma tegy t3ml component we 3ayz el component dh fe module mo3yn t3mlo kda <br>
   <mark>ng g c moduleName/componentName </mark>
@@ -1419,12 +1441,14 @@
   pt3ml new observable e observable pyakhod arro function as an argument el arrow function de ptakhod awel 7aga <mark>next(any data you want to pass)</mark> next de ly bt3ml emit le el data tany 7aga el <mark>complete()</mark> lo 3ml ai next or error p3d el complete m4 hytnfz akhr 7aga <mark>error()</mark> ptstkhdmo 3a4an te emit error prdo el error my py7sl p3do ai data 
 </p>
 <img src="images/observable.jpg" alt="">
+<p><mark>unicast observables vs multicast observables</mark></p>
 <p>
   <mark>unicast observables</mark>
 </p>
 <p>
-  py2olk lo 3mlt subscribe marerten (twice) kol el next ly fe el observable hytnfz we kol el code ly fe el pipe line hytnfz we dh hyo2dy le bad behavior fe el akher  tp leh bad behaviour ? py2olk lo enta pt3ml subscribe 3la observable mn kaza component mokhtlf we pygelk id mslan mn el obesrvale htst5dm el id dh enk t3ml http request fe el 7ala de el http request hytnfz mrten we enta 3ayz tnfzo ma wa7da
+  py2olk lo 3mlt subscribe marerten (twice) y3ny mslan subscribe 3la el observable fe component we mra tania fe component tany kol el next ly fe el observable hytnfz we kol el code ly fe el pipe line hytnfz we dh hyo2dy le bad behavior fe el akher  tp leh bad behaviour ? py2olk lo enta pt3ml subscribe 3la observable mn kaza component mokhtlf we pygelk id mslan mn el obesrvale htst5dm el id dh enk t3ml http request fe el 7ala de el http request hytnfz mrten we enta 3ayz tnfzo ma wa7da
 </p>
+<p>el example ht3ml new obervable 3ady we t3ml next we console log p3d el next,,  we pipe line tst5dm tap operator 34an t3ml console log fe el pipe line,, htla2y en el console log  ly fe el next we ly fe el pipe line etp3 fe el subscribe el awel we el tany   </p>
 <img src="images/unicast.jpg" alt="">
 <p>
   <mark>multicast observables</mark>
@@ -1433,28 +1457,32 @@
   el multi cast lw 3mlt 3leh subscribe mrten el next we el pipe line hytnfzo mra wa7da ps
 </p>
 <p>
-  lw 3amel subscribe marrteen 3la unicast observable el subscribe el awel hystlm el data lkn el subscribe el tany m4 hystlmha 3a4an el unicast observable by emit mra wa7da 
+  lw 3amel subscribe marrteen 3la multicast observable el subscribe el awel hystlm el data lkn el subscribe el tany m4 hystlmha 3a4an el multicast observable by emit mra wa7da 
+</p>
+<p>py2olk en fe wered behavior by7sl fe el multi cast enk lo 3mlt settimeout we gwaha 3mlt next el subscribe el tany hy4t8l m3 en el tpe3y awel subscribe ps ly py4of el data</p>
+<p>
+   zi ma t2ol kda en el subscribe el tany 3la ma ytft7 pykon el data 5las etp3tt lkn lma pt3ml set time out el t25er ly 7sl pspp el settimeout pykon 5las kol el subscribes etft7t we pyst2plo el data
 </p>
 <p>
-  lo est5dmt el complete() el observable el awl hy4of el data we p3d kda el observable el tany hy4of e; data prdo
+    etf2na en el subscribe el awel hoa ps ly py4of el data ly gaia mn el next ,,, lkn lo 3mlt complete or error p3d el next kol el subscribes ht4of el data
 </p>
+
+<p>el example ht3ml new obervable 3ady we t3ml next we console log p3d el next,,,  we pipe line tst5dm tap operator 34an t3ml console log we t7t el tap tst5dm share() 34an t7wel el observable multi cast hoa hykon kda fady share() ,, fe el pipe line htla2y en el console log  ly fe el next we ly fe el pipe line etp3 fe el subscribe el awel we m7sl4 7aga fe el subscribe el tany lkn lo 3mlt complete or error kol el subscribes ht4t8l   </p>
 <img src="images/multicast.jpg" alt="">
 <p>
   <mark>unicast is the default behavior for any observable we made it from scrach</mark>
 </p>
 <p>el ml7oza ly fo2 de 3ltol py2olk en el observable ly bn3mlo from scrach el behavior ptao unicast</p>
+<p><mark>hot observables</mark> 4ph el multcast ,,, el data pttp3t mn el observable mra wahda ,,, nftrd enk 3mlt next 5ms mrat el subscribe el awlany hyst2pl 1 p3d kda 2 p3d kda 3 kol dh el subscribe el tany mtft74 we m4af4 1 , 2 ,3 p3d kda el subscribe el tany hyft7 we hyptdy y4of mn awel 4 , 5 we el subscribe el awlany kda kda etft7 mn bdry we hy4of prdo 4 , 5</p>
+<p><mark>cold observables</mark> lkn el cold de 4ph el unicast py2olk en el next we el pipe line pytnzo m3 kol el subscribes 3ks el hot pytnfz mra wahda</p>
 <p>
   py2olk t2dr t3ml generec type le el obesrvable new observable< Car > hysa3dk tkt4f ai error mn el editor mn 8er ma tdtr t4of mn el browser 
 </p>
-<p>
-  we t2dr kman t7dd el type ly rag3 mn el GET request http.get< yourTypeHere >
+<p>el request aian kan post wlla get wlla ai 7aga el generec type pykon 3opara 3n el tyype pta3 el response y3ny lo post request m4 hykon el type pta3 el data ly hp3tha l2 htkon el type pta3 el response this.http.post< typeOfResponse>()</p>
+<p>p3d ma7ddt el generic type we get t3ml sucscribe(res => {}) lo get to2f 3la el res htla2eha mn no3 Car 
 </p>
-<p>
-  kman lma t3ml subscribe t2dr t7dd no3 el reposne method.subscribe(res:type) tp3n t2dr ta5od mn el respobse el property ly enta 3ayzha be el pluk 3n tre2 el pipe
-</p>
-<p>
-  <mark>lazy loading</mark> kol module pytm t7melo lma tnady 3leh <mark>eager loading</mark> kol el modules ptt7ml mra wa7da mogrd ma el application ytft7
-</p>
+<p>tp lo est5dmt rxjs operator pyrg3 goz2 mn el Car ps nftrd el car feh proprties kter mn dmnha name lo enta fe el pipe line est5dmt operator pyrg3 el name ps sucscribe(res => {}) we get to2f tany 3la el res htla2eh mn no3 string y3ny typescript fahma eh el type ly rage3 mn el observable</p>
+
 <p>
   dlo2ty hoa 3ayz y3ml mot8yer boolean 3a4an t2dr tetabe3 mn khelalo el user logon or not fa 2alk lo ht3ml observable m4 ht2dr t3ml next ela mn dakhel el obesrvable lkn 3a4an t3ml next mn ai component yb2a tst5dm el subject
 </p>
@@ -1481,7 +1509,7 @@
 </p>
 <img src="images/subscribercomplete.PNG" alt="">
 <p>
-  fe el application ly hoa py4r7o hoa pyt4ek el user login wlla m4 login 3n tre2 http request typ kda el guard hytnfz apl ma el request y5ls we m4 hynf3 tst5dm el behavior subject 3a4an zi ma2olna lazem t3ml complete le el observable fe el guard we el behavior subject mafehosh complete fa est5d el rxjs be el shkl dh
+  fe el application ly hoa py4r7o hoa pyt4ek el user login wlla m4 login 3n tre2 http request typ kda el guard hytnfz apl ma el request y5ls we m4 hynf3 tst5dm el behavior subject 3a4an zi ma2olna lazem t3ml complete le el observable fe el guard we el behavior subject mafehosh complete fa est5dm el rxjs be el shkl dh
 </p>
 <p>
   awel 7aga 3ml el behavior subject we 3ml el intial value be null m4 be false 3a4an lessa m4 3arfen hoa login wlla m4 login
@@ -1524,7 +1552,8 @@
 <p>
   el funstion ly fe el resolver ly ptgep el data momken y7sl feha error fa enta ht2olo fe 7alet el error ro7 le el not found page htst5dm el catcherror 3a4an thndl el error ps lazem treturn observable fa htrg3 observable esmo empty htrg3 empty 3a4an lazem trg3 observable fahtrg3 empty we khlas
 </p>
-
+<p>y3ny soret el resolver ly fo2 de ht3ml pipe 3la el function ly fe el resolve kda ,,,</p>
+<p>resove() {return this.service.getEmail(id).pipe(catchError(err) => {this.router.navigate();EMPTY})}</p>
 
 <p>
   <mark>Final App</mark>
