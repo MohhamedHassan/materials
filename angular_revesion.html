@@ -113,7 +113,8 @@
 
       
   
-      
+        <p>Angular ptsa3dk t3ml single page application y3ny ptgep file html wahed fkt we file javascript wahed fkt we el entkal ben el sf7at bytm btre2a mo3yna fe javascript bdon reload</p>
+        <p>awel version ef angular kan esmo angularjs p3d kda angular kolha etktpt mn awel we gded bdaytn mn angular 2 we be el monsapa max py2ol en version 3 7slo skip ps m2alsh leh </p>
         <!-- ------------------------------ -->
         <h1 id="army"><mark>Angular Army</mark></h1>
         <p>cli e5tsar le command line interface de 4a4a ptktp feha commands mo3yna ptsa3dk fe el brnamg ly pt3mlo</p>
@@ -451,6 +452,9 @@
           </p>
           <p>lo 3mlt fe css el home component h1{color red } ai h1 fe el component hy7s be el style ly fe el home css lkn lo fe h1 gailk be el ng-content m4 hy7s be el style</p>
           <p>fe 7l t2dr t3mlo 34an ai tag gai be el ng content y7s be el style ly fe el component el decorator ly fo2 esm el class 3ltol tzod feh property esmha encapsoluation:ViewEncapsolution.none kda y7s be ai t8eer el default ViewEncapsolution.Emulated we la yofdl enk t5leha none a4t8l be el defalut afdl</p>
+          <p><mark>ViewEncapsolution</mark></p>
+          <p>angular ptdef le kol tag attriputes faydedt el attributes de en kol component ykon leh style 5as beh we el style pta3 component mo3yn m2sr4 3la component tany hoa dh el ViewEncapsolution t2dr fe el decorator pta3 el component t5leh none zi a mktop fo2 we be el shkl dh ai style htktpo fe el component hytnfz 3la el project kolo</p>
+          <p>============</p>
           <p id="view">p3d ma 7tet #anyname fe el tag a2dr a3rfo fe mlf el ts 3n tre2 <mark>@viewChild</mark> zi el
             sorten</p>
           <p>@viewChild() pta5od two parameter awel parameer ly hoa esm el id ly enta <br> 7ato fe tag el html tany
@@ -458,6 +462,9 @@
           <p>we ptdy le view child esm 3a4an tnady 3leha py lo tp3t fe el console 3la kda hytp3lk object esmo ElementRef goa property esmha native elmenet native element de goaha el tag 3a4an kda pt7dd no3 el viewChild mn no3 elementRef we lma tnady pt2ol viewChildName.nativeElement</p>
           <p>lo get tp3tha fe el constructor hydek error l2n el constructor pttnfz apl zhor tags el html</p>
           <p>el mfrod tetp3 el viewChild fe el ngAfterViewInit 34an ykon el html kolo et7ml lo 3ayz ttp3 el viewchild fe el ngonint t5ly el static true hia by defalut false </p>
+          <div>
+            <img src="images/vchild2.jpeg">
+          </div>
           <img src="images/vchild.PNG">
           <img src="images/vichild.PNG">
           <p><mark>@viewChildren()</mark></p>
@@ -475,8 +482,7 @@
               < app-home [t7ot el asm ly gmp @Input fe ts el child]="esm el var ly 3ayz tmrro mn ts el parent">
                 < /app-home> </mark> </p> <p>a3rd p2a fe el home component fe ai tag html 3a4an tt2kd enk p3t data {{}}
           </p>
-          <p>fe 7aga esmha <mark>alias</mark> dh pytktp goa el cosen we pykon string @Input('alias') we dh sapet m4
-            pytgher laken el asm ly gmp klmet Input dh ly pktpo fe tag el html</p>
+          <p>fe 7aga esmha <mark>alias</mark> dh pytktp goa el cosen we pykon string @Input('alias') we dh ptst5dmo  outside the child component lkn el name ly gmp klmet input dh ptst5dmo da5el el component el alias dh e5tyary t2dr mtst5dmosh </p>
           <p>nftrd el data ly gaia mn el @input 3ayz a3ml feha ai tghyeer t8er fe shkl el data ly gaia mn el input mslan t2dr tst5dm <mark>set</mark> </p>
           <p>example @input set title('anyAliasName'){this.myTitle=anyAliasName} myTitle:string htshl 3lek shoia mn 8er ma t7tag tst5dm ngonchanges</p>
           <p>kda kona pnp3t data mn el parent le el child y3ny mn app compoenet le any component ezai p2a ap3t mn el
@@ -675,7 +681,7 @@
                 <p><mark>ngOninit()</mark></p>
                 <p> pttnfz mra wa7da awel ma el class y7slo create lo 3mlt console log feha htla2eha p3d el constructor we el onchanges</p>
                 <p><mark>ngDoCheck()</mark>
-                  docheck ptra2ep el change detection y3ny pt2olk al72 fe change 7sl a3mlo render ai change py7sl el function de pttnfz we m4 mn el best practice est5dam onchanges and docheck in the same component
+                  docheck ptra2ep el change detection y3ny pt2olk al72 fe change 7sl a3mlo render <mark>change detection dh system fe angular pyra2ep ai change 34an ynfzo fe el dom</mark> ai change py7sl el function de pttnfz we m4 mn el best practice est5dam onchanges and docheck in the same component
                 </p>
                 <p><mark>ngAfterContentInit()</mark>
                  pttnfz mra wa7da  awel ma el 3naser ly gaia be ng-content tt7ml el fun de ttnfz 
@@ -958,6 +964,9 @@
                 <h1><mark id="service">Service</mark></h1>
                 fe 7aga esmha servise y3ny 7aga mo3yna kol el component t2dr toslha pyt3ml kda >> <br><mark>ng g s
                   servesName --skipTests</mark><br>
+                <p>
+                   zman kona pnrpot el service be el app module 3n tre2 enna n7otha fe arra el providers lkn dlo2ty dh py7sl be tre2a tania enk fe el service tst5dm decorator esmo injectable we goah t2ol providein:'root' 
+                </p>
                 ezai arpot kol component be el service awel 7aga p3ml
                 <mark>imoprt {nameService} from "../name.service"</mark>
                 <br>
@@ -1559,6 +1568,10 @@
   <mark>Final App</mark>
 </p>
 <p>
+  nftrd 3ndk method fe el service ptrg3 data we enta 3amel pipe 3la el data de typ fe el components sa3at pt7tag tst5dm el method be el pipe we sa3at pt7tag mn 8er el pipe 2alk t3ml 7l kois hyp2a fe method btreturn el getRequest we method tania pt3ml pipe we lo 3ayz tst5dm de est5dmha we lo 3ayz tst5dm el tania est5dmha example fe el str ly gai 
+</p>
+<p>getDataMethod() {return this.http.get()}  getDataWithPipe(){return this.getDataMethod().pipe(operators here)}</p>
+<p>
   pytklm 3n el fr2 pen <mark>switchMap</mark> , <mark>mergeMap</mark> py2olk el etnen py3mlo return le observable 
   nftrd el observable el asasy 3ml next le kaza value lma t3ml subscribe 3la el observable dh lo mst5dm mergeMap hyrg3lk kol el values ly et3mlha nex lkn el switchMap pyrg3 a5r value fkt
 </p>
@@ -1584,9 +1597,16 @@
 <p>
   py2olk lo ent 3amel subscribe aktr mn mra le nfs el observable yb2a kol el operators ly fe el pipe line httnfz aktr mn mra  we htp3t el data aktr mn mra we lo fe http request dakhel el pipe line hytnfz aktr mn mra 3la 7sp 3dd el subscribes ly enta 3amlha py2olk p2a lo 3ayz el data ttp3t mra wa7da yb2a tst5dm share operator t7t 5ales t7t a5r operator 
 </p>
+<p><mark>subjects</mark></p>
+<p>py2olk mezet el subjects eny a2dr a3ml next mn pra el observable 3la 3ks el observable el 3ady lazem mn dakhel el observable</p>
+<p>py2olk el subjects 3opara 3n oservable we observer fe nfs el w2t pt3ml next we kman subscribe</p>
+<p>py2olk el subject hot by defalut bt emit values 7ta lo mfe4 7d 3amel 3leha subscribe hot kman m3naha en el next py7sl fawran we 3la ma el subscribe y7sl momkn yfoto el value ly gaia mn el next ,,,,,  we kman multicast by default btemit mra wahda we el pipe line py4t8l mra wahda</p>
+<p>ps lo 3mlt pipe 3la el subjects htrg3 observable cold and unicast ,,, hna fe 7aga tania mohma lo 3mlt variable mn no3 subject we 3mlt pipe 3la el variable dh hydrp error 34an el pipe 3la el subjects pyolha observale 3ady fa ezay enta 3amel el type subject we hoa et7wel observable stephin 3ml 7l le el moshkla de fe el str ly gai</p>
+<p>ht3ml variable nm no3 subject we variabe tany mn no3 observable kda one:Subject< number > ; two: Observable < any >; this.two= this.one.pipe();;; we kda 7let el moshkla </p>
 <p>
   <mark>Async subject</mark>   <mark>behavior subject</mark>   <mark>replay subject</mark>
 </p>
+<p>el tlata zi el subject pzpt wa lkn kol wahed fehom 3ndo meza zyada</p>
 <p>
   py2olk el   <mark>Async subject</mark> m4 hay emit any value ela lma t3mlo complete we lo 3mlt next aktr mn mra hyst2pl a5r value fkt py2olk nadrn ma hatst5dm el async subject
 </p>
@@ -1597,9 +1617,12 @@
   <mark>replay subject</mark>  pyst2pl kol el values m4 el a7ds  lma t3ml 3leh subscribe
 </p>
 <p>
-  py2olk el obervable ly enta pt subscribe 3leh ya2m abe next value ya2ma be error error fe 7alet eno pyp3t error t2dr tmsk el error dh fe el pipe line be el catch error operator catch error lazem treturn observable ly hoa throwError
+  py2olk el obervable ly enta pt subscribe 3leh ya2ma be next value ya2ma be error error fe 7alet eno pyp3t error t2dr tmsk el error dh fe el pipe line be el catch error operator catch error lazem treturn observable ly hoa throwError
 </p>
+<p>scan operator py2olk 3amla zi el reduce method el reduce kant pta5od 2 paameters el awel pya5od intial value we el tany el current value we kona be el reduce bengm3 kol 3naser el array el scan operator nfs el fkra kol ma el subscribe yst2bl value t2dr tdef el value de le array we kda uba m3ak kol el values el 2ddema we lma te subscribe hyb2a m3ak kol el values ly gm3tha be scan operator </p>
 
+<p>lo ptst5m new subject m3 scan operator we 3mlt subscribe mra wahda kol 7aga htb2a tmam el scan hy4t8l mzpot we ygm3lk el data zi mnta 3ayz lkn lo 3mlt  p3d 10 swany subscribe tany 8er el awlany sa3tha el subscribe el tany hybd2 ygep el value el aola 5ales bynma el subscribe el awlany wsl le value rkm sta mslan 2alk el 7l enk tst5dm replaySubject pdlan mn subject  fe el replay subject lma t3ml tany subscribe m4 ps hygep awel value 3dt 3la el scan l2 hygep kol el values el 2dema example nftrd enta 48al be el subject we kol 10 swany ptp3t rkm we be el scan ptgm3 el arkam de we 3amel subscribe rkm wahed hna el subscribe hytp3 kol value rag3a mra ytp3 wahed p3d kda 2 , 3 , 4 tp get 3mlt subscribe tany p3d 10 swany ? hytp3 awel value ps l hia 1 we p3d shoia ytb3 2 tp lo est5dmt replay subject m4 subject ? hna el subscribe el tany mogrd ma y4t8l hytp3 kol el values el 2dema  m4 ps awel value hytp3 1 , 2, 3 p3d kda el etnen subecibe ytb3o nfs el 7aga subscribe one hytp3 rkm 3 subscribe 2 hytp3 3 we hakaza </p>
+<p>el pipe line pyt8l lma t3ml next we lo 7sl error el operators m4 ht4t8l </p>
 <p>==========================</p>
 
 <p id="ChangeDetectionStrategy"><mark>Change Detection Strategy</mark></p>
