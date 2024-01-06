@@ -94,6 +94,9 @@
       <a href="#sharedmodule">Shared Module</a>
       <a href="#DependencyInjection">Dependency Injection</a>
       <a href="#rxjs">RXJS</a>
+      <a href="#standalone">Standalone Components</a>
+      <a href="#signals">Signals</a>
+      <a href="#universal">Angular Universal</a>
       <a href="#angularudemy">angular udemy coourse notes</a>
     </div>
     <div>
@@ -614,7 +617,8 @@
 <img src="images/guardFour.PNG"  alt=""> <br>
 <p>talt 7aga fe el guards <mark>canDeactivate</mark> </p>
 <p>we de ptmn3 5rog el user mn el componenet la p3d t7kok 4rt mo3yn</p>
-<p>pt3ml impement le canDeactivate we lazm t7dd el componenet gmp el implement p3d kda t3ml function el canDeactivate ptreturn true ao false we t7ot el guard fe appRouting</p>
+<p>pt3ml impement le canDeactivate we lazm t7dd el componenet gmp el implement p3d kda t3ml function el canDeactivate ptreturn true ao false we t7ot el guard fe appRouting lo e7tagt candeactivate fe projec ab2a rage3ha mn max 4areha be el tfsel we 5ly palk en el guard mn awel v16 p2et function m4 class</p>
+<p>be e5tsar fe el guard htkon fe method esmha canDeactivate el method de pta5od kaza parameter mn dmnhom parameter esmo componet dh faydto enk t3ml connection ben el guard we el component faydet el connection dh enk tktp el llojec dakhel el component nfso lojeck pysm7 le el user y5rog mn el component aw my5rog4 bona2n 3la 4rt mo3yn fa enta fe el candeactivate guard fe el method ly esmha candeactivate htreturn component.caDeactivate kda enta ptnady 3la method mn el component we el method de tktp feha el lojeck ly hysm7 ao ymn3 el 5rog</p>
 <img src="images/deAct.PNG"  alt=""> <br>
 <img src="images/deAct1.PNG"  alt=""> <br>
 <p><mark>Resolver</mark></p>
@@ -983,6 +987,7 @@
                   el function ly ptktpha momkn t7d7 gmpha eh ly ht3mlo return we lo 3mlt return le 7aga mo5tlfa trg3
                   error <br>
                   <img src="images/Capture17.PNG"><br>
+                  <p>t2dr t3ml inject le el service fe el component be shkl tany,,, we enta wa2ef fe ai component  ht3ml variable mn no3 el service <mark>private authService:AuthService</mark> p3d kda fe el constructor <mark>this.authService = Inject(AuthService)</mark> we t3ml impoer le el inject mn angular core </p>
                   <h1><mark id="api">Http</mark></h1>
                   et3lmna ezai n3rd mlf json be el ajax 3ayzen n3rdo be angular <br>
                   lazem t3mlo import fe mlf app.module >>><br>
@@ -1049,6 +1054,8 @@
                   <p>lo htp3t 7aga m3 el request yb2a htp3to apl el <mark>next.handle</mark> lkn lo hthndl el error ly rage3 mn el request pn3mlo p3d el <mark>next.handle</mark> 3a4an ykon el request etp3t 5las</p>
                   <p>zi mnta shaef fe method (intercept) el method de ly ptp3t ai 7aga m3 el request zi 7aga fe el header mslan</p>
                   <p>fe etnen parameter el awl hoa el tlp ly enta htp3to le el server we el tany el tlp p3d ma tdef el adfat pta3tk</p>
+                  <p>yb2a awel parameter hwa el request p3ml 3leh t3delaty hdef header msan kda el request m4 hytnfz lo w2ft l8ayt hna 34an ytnfz pst5dm el parameter el tany we a3ml return le parameter el tany.handle</p>
+                  <p>lo tp3t awel parameter fe el console ht4of el request mn dmn properties el request hia el request url t2dr tt4k 3leh we t3ml condition lo el url py7twy 3la aga mo3yna t3ml lojec mo3yn</p>
                   <p>awel param lazm takhod mno noskha 3a4an hoa read only 3a4an t2dr tp3t ai 7aga fe el api ptakhod noskha be method clone p3d kda tstkhdm el parameter el tany be method handle 3a4an tp3t el adfat de</p>
                   <img src="images/next.PNG"><br>
                   <p>we dh msal lo 3ayez tp3t token fe el header</p>
@@ -1598,6 +1605,7 @@
   py2olk lo ent 3amel subscribe aktr mn mra le nfs el observable yb2a kol el operators ly fe el pipe line httnfz aktr mn mra  we htp3t el data aktr mn mra we lo fe http request dakhel el pipe line hytnfz aktr mn mra 3la 7sp 3dd el subscribes ly enta 3amlha py2olk p2a lo 3ayz el data ttp3t mra wa7da yb2a tst5dm share operator t7t 5ales t7t a5r operator 
 </p>
 <p><mark>subjects</mark></p>
+<p>nftrd 3ndk kaza component pyst5dm nfs el data fa pdl ma t3ml nfs el http request fe kol component a3ml el request mra wahda we 5zn el response fe behavior subject we kol el components tsubscribe 3la el behavior subject typ ht2oly a5zn el data fe array we 5las h2olk l2 faydet el behavior subject eno pyra2ep ai change 3n tre2 el subscribe y3ny fe el pdaya el array pyb2a fady 3la ma el request ytnfz htkon enta 5dt array fady lkn lo e3tmdt 3la behavior subject hyra2ep el request l8ayt ma ytnfz</p>
 <p>py2olk mezet el subjects eny a2dr a3ml next mn pra el observable 3la 3ks el observable el 3ady lazem mn dakhel el observable</p>
 <p>py2olk el subjects 3opara 3n oservable we observer fe nfs el w2t pt3ml next we kman subscribe</p>
 <p>py2olk el subject hot by defalut bt emit values 7ta lo mfe4 7d 3amel 3leha subscribe hot kman m3naha en el next py7sl fawran we 3la ma el subscribe y7sl momkn yfoto el value ly gaia mn el next ,,,,,  we kman multicast by default btemit mra wahda we el pipe line py4t8l mra wahda</p>
@@ -1645,6 +1653,70 @@
 <p>el decorator ly esmo injectable ly pykon fe el services dh m3nah en el service de a2dr a3mlha inject fe ai component</p>
 <p>34an tstd3y service fe component lazme ykon leha provide lo mlha4 provide hyzhrlk error no provide el provide dh momken ykon fe el app module fe array el providers lkn dlo2ty m4 m7tag t7oto fe el provider mogrd ma t3ml service be el cli hyktp fe el decorator ly esmo injectable ly ogod fe el service hyktplk eno fe el root fa kda m4 m7tag t7otha fe el providers ht3mlha import 3ltol</p>
 <p>fe el klam 3n el inject 2alk t2dr t3ml inject le el title we t8yr el title pta3 el sf7a we kman inject le el meta we teef meta tags we t4el meta tags</p>
+<h2 id="standalone"><mark>Standalone Components</mark></h2>
+<p>zhrt fe version 14 we mknt4 stable sa3tha ps dlo2ty p2t el defalut fe ai project gded</p>
+<p>el tre2a el 2dema fe angular hia tre2et el modules we 2alk de momken tp2a s3pa shoia we feha code kter we modules kter ptnady 3la p3d 34an kda 3mlo standalone components 34an yshl el dnia</p>
+<p>el awel kona pn3ml shared module fe components we pips we directives kter we n3ml import le el shared fe ai module tany nftrd enta 3ayz component wahed fkt mn el shared fe module o3yn ht3ml import le eshared kolo lkn fe el stanalone components ht3ml import le el component ly enta 3ayzo ps</p>
+<p>34an el component ykon standalone ptdef propert emsha standalone el defalut pta3ha false enta t5leha true tdefha fe el decorator pta3 el component</p>
+<p>lo 5let el component standalone mynf34 t7to fe el declerations fe el app module hydrp error ht2oly ps mfe4 app module aslan fe version 17 h2olk nftrd htst5dm el satnadalone component fe project 2dem y3ny</p>
+<p>ps lma t4el el component mn el declarations kda el component hy5tfy nftrd enk ptnady 3la selector pta3 component esmo child ptstd3eh fe component esmo parent yb2a fe component e parent fe el decorator tzod property esmha imports el value pta3tha array tdef feha esm el component ly hoa el child mslan</p>
+<p>ps 34an t3ml import le el child component fe el parent lazem el parent kman ykon standalone</p>
+<p>tp nftrd enta m4 3ayz t5ly el component el parent standalone yb2a t3ml import le el child fe el app modules ps fe array el imports m4 el declarations we de 7ala nadra dayman ht3ml el import fe el component nfso</p>
+<p>typ lo 3ndk custome directive ?  we 5las enta mfe4 3ndk modules yb2a t5ly el directive dh standlone we t3mlo import fe ai 7ta enta 3ayzha </p>
+<p>py2olk lo enta fe prject 2dem we 7atet el directive fe shared module t2dr t3ml import le el shared module fe el component 34an el component y7s be el directive ps lazem el component ykon standalone</p>
+<p>typ hoa kan fate7 project 2dem we py7wel kol el components le standalone we 4al kol el components mn el declarations fe el app module na2es p2a el root component ly hoa el app component 4alo mn el app modules we 7to fe file el main js 8alpan fe version 17 dh hyt3ml lo7do 7to fe file el main js be el tre2a de estd3a function esmha bootstrapApplicaton(AppComponent) we mrr leha el app component we 7zf el app module 5ales we f3lan fe version 17 m4 htla2y app module</p>
+<p>services in standlone</p>
+<p>py2olk t2dr t7ot el services fe el decorator pta3 ai component fe property esmha providers ps kda kol component hyp2a 3ndo nos5 mo5tlfa mn nfs el service we el tre2a de mn import el service 2dema aslan , typ lo 3ayz kol el components t4of nfs el instance mn el service  ? yb2a tktp fe el service provide in root ao t7ot el service fe el providers fe al pp modules  ,type m3 el standalone components mfe4 app modules yb2a t7ot el services fe file el main js kda bootstrapApplicaton(AppComponent,{providers:[serviceName]}) ps enta m4 ht3ml kda fe el standalone components htktfy be el provide in root </p>
+<p>el routing fe el standalone project </p>
+<p>p3d ma ms7t el app module lazem angular tp2a 3arfa 3n el routing fa ht3ml import le el routermodule fe el app component we el main js file we kol dh hyt3ml lo7do fe version 17</p>
+<p>lazyloading in standalone components</p>
+<p>kona el awel pn3ml lazyloading le modules t2dr dlo2ty t3ml lazyloading le components kda</p>
+<p>{path:'anypath',loadComponent:() => import('./about/about.componnent').then(c => c.aboutComponent) }</p>
+<p>tp kda 3mlna lazyloading le component wahed lo 3ayzen p2a lazyloading le kaza component m3 p3d ? m4 mtagen nothom fe module zi zman hn3ml eh ? htg3m el cmponents fe folder we tzod m3ahom file le el routing 8alpan el file dh hyt3ml lew7do be el cli aw ab2a 4of maxmilian 3mlo ezai </p>
+<p>3moman file el routing m4 s3p ht3ml export le const el value pta3et el const 3opara 3n array mn no3 Route t3ml import le el type dh mn angular router we dakhel el array object we path we component 3ady gdan</p>
+<p>we fe el app routing tnady 3leh kda 5ly palk hyb2a load children m4 load component</p>
+<p>{path:'anypath',loadChildren:() => import('folderName/routerFileName').then(c => c.ConstantName) }</p>
+<p>we t3ml import le router module fe ai component pystdm routerLink directive fe 7alet ht3ml lazy loading le kaza component m3 p3d</p>
+<h2 id="signals"><mark>Signals</mark></h2>
+<h2 id="universal"><mark>Angular Universal</mark></h2>
+<p>ly gai dh 4r7 maxmilian we py4r7 fe angular 16 </p>
+<p>py2olk mn 8er angular universal el seo pykon sy2 leh ? 34an lo 3mlt view page source htla2y mfe4 tags mfe4 8er tag app root tany moshkla en mn 8er angular universal momken ykon fe pot2 shoia fe el website we dh pspp en javascript lazem y7slha load el awel lkn m3 el universal el tags ptzhr we kman pykon fe 7agten 48alen m3 p3d client side and server side el server side py7mlk awel sf7a don el 7aga le entzar javascript loading p3d kda el client side y5ls pra7to t7mel el js we dh py5ly el dnia asr3 shoia</p>
+<p>typ 3ayzen ndef angular universal le el project ? lo enta angular 16 or lower tst5dm el command dh <mark
+>ng add @nguniversal/express-engine</mark></p>
+<p>el package htptdy tnzl we htla7z fe el app routing etdaf property esmha initial navigation lazem tedaf m3 angular universal 34an el routing y4t8l mzpot we htla2y prdo etdaf 3ndk app.server.module we main.server.ts we htla2y 7agat etdaft fe angular json we kman file gded etdaf ly hoa server.ts we mktop fe node js an expresjs </p>
+<p>py2olk server.ts dh ms2ol eno y3ml loading le filat el project we kman htla2y str 3n el bootstrap ly hoa el component ly yzhr fe pdayet el project htla2eh be el shkl dh bootstrap:appServerModule</p>
+<p>fe el 3ad yptrun el project kda lkn fe el universal kda <mark>npm run dev:ssr</mark> we htla2y el commands de fe file package.json lo 3mlt view page source tany htla2y el tags zhrt we lo ft7t el console htla2y en awel sf7a zhrt psor3a we fe el 5lfya pa2y el scripts pt7ml we de zi ma 2olna fe el pdaya mezet angular universal en awel sf7a ptzhr by server side bdon el 7aga le entza el js files enha tnzl mn el server</p>
+<p>2olna fe el pdaya ptzhr awel sf7a p3d kda pytm t7mel pa2y el sf7at,,, lma pt3ml build le el universal pykon 3ndk foldren browser and server folder el browser dh ly feh pa2y el sf7at  ,,, fe server.ts htla2y code ms2ol 3n t7mel pa2y el sf7at ly fe el browser folder ly hoa el str dh server.get*.* expres.static (distfolder) 7aga 4ph kda</p>
+<p>2olna fe el pdaya ptzhr awel sf7a p3d kda pytm t7mel pa2y el sf7at,,, ps awel s7fa de m4 4rt tp2a el home component mnta momken tft7 el website 3la el cart component mslan fe el 7ala de awel sf7a hytm t7melha psor3a hia el cart componet we hakaza m3 ai sf7a tft7ha el awel tp eh el code ly fe file el server.ts el ms2ol 3n kda ?  res.render(index.html) str 4ph kda</p>
+<p>py2olk fe el server.ts file t2dr tktp code backend we t3ml project full stack de meza ptofrhalk angular universal</p>
+<p>py2olk lma tege trf3 angular universal app lazem a hosting provider that support a server side rendring search for nodejs hosting providers htla2y kter,,, lma tegy trf3 htrf3 folder el dist and angular json and package json pa2y el files and folders m4 htrf3hom </p>
+<p>we el sora ly gaya ptwd7 el updates fe angular universal fe angular 17</p>
+<div>
+  <img src="images/171.jpg" alt="">
+</div>
+<div>
+  <img src="images/172.jpg" alt="">
+</div>
+<p><mark>Work space</mark></p>
+<p>lo 3ayz t2sm el project pta3k le kaza project we tetl3 build dist mo5tlf le kol project zi mslan prject feh user we admin ptst5dm 7aga esmha work space lma tege t3ml project gded pykon dh el command <mark>ng new projectname --create-application=false</mark>  el command dh m3nah eno m4 hykon application 3ady wa lkn work space pykon feha node modules wahda le kol el projects we package json wahda prdo le kol el projects</p>
+<p>fe angular json pykon feh object esmo projects pyt7t feh el projects pta3tk 34an t3ml project gded <mark>ng g application projectname</mark></p>
+<p>htla2y prdo 3la 4mal vs code folder esmo projects feh el projects pta3tk</p>
+<p>3ayz trun project mn el projects de <mark>ng s --port 3000 --project=projectname</mark></p>
+<p>3ayz t3ml build ao t3ml component ao ai 7aga lazem fe a5r el command tktp esm el project --porject=projectname eexample <mark>ng g c compName --project=projectName</mark></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
