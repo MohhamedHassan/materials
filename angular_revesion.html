@@ -1769,7 +1769,7 @@ kona bn3ml check be el tre2a de 34an nt2kd en el variable m4 null or undefeiend 
 <p>v17 we enta pt3ml project gded t2dr tst5dm ssr flag 34an ynzlk el ssr package <mark>ng new name--ssr</mark> m3rf4 el mfrod p3d klmet new tktp esm el project wlla l2</p>
 <p>lo mst5dmt4 el ssr flag t2dr tnzl el ssr package kda <mark>ng add @angular/ssr</mark></p>
 <p>v17 <mark>control flow</mark> ngif become @if , ngfor become @for ,,, ngswitch become @switch py2olk el spp fe dh en el syntax el gdeda asr3 pnspt 90 % we 34an tst5dm el syntax el gdeda  m4 m7tag t3ml import le ai 7aga</p>
-<p>v17 example o if conditions feha if and if else and else </p>
+<p>v17 example  if conditions feha if and if else and else </p>
 <div>
   <img src="images/controlflow1.PNG">
 </div>
@@ -1781,8 +1781,26 @@ kona bn3ml check be el tre2a de 34an nt2kd en el variable m4 null or undefeiend 
 <div>
   <img src="images/controlflow3.PNG">
 </div>
-<p>v17 @defer{} el page feha content kter t2dr t5tar goz2 mno myt7ml4 8er lma pa2y el content  pta3 el page yt7ml 34an el page tt7ml asr3 y3ny mslan sf7a 3ndk feha content kter we fe a5r el sf7a fe list of comments lo ht7ml el sf7a kolha 3la p3d hta5od w2t kper lkn lo 5let el list of comments yt7mlo p3d ma el sf7a kolha tt7ml el modo3 hyyb2a asr3 tp ezai n3ml dh ? be est5dam 7aga esmha defer t7ot el content ly 3ayzo yt7ml fe el a5r fe block of cove be el shkl dh @defer {any content lazy}</p>
+<p>v17 @defer{} el page feha content kter t2dr t5tar goz2 mno myt7ml4 8er lma pa2y el content  pta3 el page yt7ml 34an el page tt7ml asr3 y3ny mslan sf7a 3ndk feha content kter we fe a5r el sf7a fe list of comments lo ht7ml el sf7a kolha 3la p3d hta5od w2t kper lkn lo 5let el list of comments yt7mlo p3d ma el sf7a kolha tt7ml el modo3 hyyb2a asr3 tp ezai n3ml dh ? be est5dam 7aga esmha defer t7ot el content ly 3ayzo yt7ml fe el a5r fe block of code be el shkl dh @defer {any content lazy}</p>
 <p>defer de pta5od mgmo3a mn el options or condition btktp el option da5el cosen kda @defer (any option here) {lazy content here} </p>
+<p>awel option hoa <mark>on idle</mark> @defer (on idle) {} we dh el defalut option y3ny lo mktpto4 hytnfz prdo el option dh m3nah en el content lu inside the defer yt7ml p3d ma kol mo7twa el sf7a yt7ml </p>
+<p>tany option @defer (on viewport) {} we hna el content ly fe defer m4 hyt7ml ela lma twslo be el scroll  ps kda hydrp m3ak error lazem tst5dm @placeholder m3 on viewport py7t fe placeholder ai 7aga htzhr 3l ma el contetnt pta3 defer yt7ml example @defer (on viewport) {...} @placeholder {...}</p>
+<p>fe option tany esmo on interaction we dh pytnfz lma teinteract m3 el content t3ml click mslan @defer (on interaction) {...} @placeholder {...}</p>
+<p>nfs el 7kaya ps on hover m3 el lms @defer (on hover) {...} @placeholder {...}</p>
+<p> @defer (on immidiate) {...} @placeholder {...} nfs fkret on idle el content yzhr mogrd ma el sf7a tt7ml</p>
+<p> @defer (on timer(2000)) {...} @placeholder {...} y3ny mo7twa el defer yzhr p3d ma el sf7a tzh be 2 seconds</p>
+<p>p2olk t2dr tst5dm agten m3 p3d @defer (on hover ;on timer(2000)) {...} @placeholder {...}</p>
+<p>fe kman condition be est5dam <mark>when</mark> we dh m3nah el content myt7ml4 ela lma el condition yb2a true example @defer (when isUserLogin) {...} @placeholder {...} ht2oly eh el fr2 benha we ben ngif ,,, ngif el content et3mlo render ps m5fy lkn <mark>when</mark> mt3mlhash render 5ales ela lma el condition true m4 3ayzen render 34an ns3r el code </p>
+<p>t2dr t3ml 7agten m3 p3d t2olo emta y7s fetch le el content we emta yzhr be est5dam <mark>when and prfetch</mark> prefetch t2dr tst5dm m3aha when or on < option > example @defer (when isUserLogin prefetch when anyCondition) {...} @placeholder {...} el example dh m3nah eh  ? lma el anyCondition yb2a true hat el content mn el server lkn hyfdl el content m5f lma el isUserLogin yb2a true tzhr el content  </p>
+<p>el defer pt2pl tlt 7agat @placeholder @loading @error</p>
+<div>
+   <img src="images/after.PNG">
+</div>
+<p>@error lo 7sl error hzhr el content ly fe @error</p>
+<p>@loading{} t2dr t7ot feha spinner loading y5tfy awel ma el content pta3 deffer ywsl loading pt2pl 2 prameters <mark>minimum</mark> we de m3naha el spinner yfdl a2l 7aga zaher kam sania we <mark>after</mark> we dh m3nah el loading hzhr p3d kam sania</p>
+<p>ama el placeholder ......</p>
+
+
 <p>v17 ai project ht3mlo hyb2a standalone by defalut no flags are needed ng new and ng g will build standalone components pipes and directives</p>
 <p>lo 3ayz t4t8l be el ngmodules hykon kda ng new name --standalone fasle</p>
 <p>v17 estpdlo webpack be vite for ng serve and esbuild for building</p>
