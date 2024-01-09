@@ -97,6 +97,8 @@
       <a href="#standalone">Standalone Components</a>
       <a href="#signals">Signals</a>
       <a href="#universal">Angular Universal</a>
+      <a href="#aot">JIT vs AOT</a>
+      <a href="#updates">Updates</a>
       <a href="#angularudemy">angular udemy coourse notes</a>
     </div>
     <div>
@@ -1655,9 +1657,10 @@
 <p>fe el klam 3n el inject 2alk t2dr t3ml inject le el title we t8yr el title pta3 el sf7a we kman inject le el meta we teef meta tags we t4el meta tags</p>
 <h2 id="standalone"><mark>Standalone Components</mark></h2>
 <p>zhrt fe version 14 we mknt4 stable sa3tha ps dlo2ty p2t el defalut fe ai project gded</p>
-<p>el tre2a el 2dema fe angular hia tre2et el modules we 2alk de momken tp2a s3pa shoia we feha code kter we modules kter ptnady 3la p3d 34an kda 3mlo standalone components 34an yshl el dnia</p>
-<p>el awel kona pn3ml shared module fe components we pips we directives kter we n3ml import le el shared fe ai module tany nftrd enta 3ayz component wahed fkt mn el shared fe module o3yn ht3ml import le eshared kolo lkn fe el stanalone components ht3ml import le el component ly enta 3ayzo ps</p>
-<p>34an el component ykon standalone ptdef propert emsha standalone el defalut pta3ha false enta t5leha true tdefha fe el decorator pta3 el component</p>
+<p>el tre2a el 2dema fe angular hia tre2et el NGmodules we 2alk de momken tp2a s3pa shoia we feha code kter we modules kter ptnady 3la p3d 34an kda 3mlo standalone components 34an yshl el dnia</p>
+<p>el awel kona pn3ml shared module fe components we pips we directives kter we n3ml import le el shared fe ai module tany nftrd enta 3ayz component wahed fkt mn el shared fe module mo3yn ht3ml import le eshared kolo lkn fe el stanalone components ht3ml import le el component ly enta 3ayzo ps</p>
+<p>34an el component ykon standalone ptdef property emsha standalone el defalut pta3ha false enta t5leha true tdefha fe el decorator pta3 el component</p>
+<p>With standalone components, directives and pipes, the standalone: true flag allows you to add imports directly in your @Component() without an @NgModule().</p>
 <p>lo 5let el component standalone mynf34 t7to fe el declerations fe el app module hydrp error ht2oly ps mfe4 app module aslan fe version 17 h2olk nftrd htst5dm el satnadalone component fe project 2dem y3ny</p>
 <p>ps lma t4el el component mn el declarations kda el component hy5tfy nftrd enk ptnady 3la selector pta3 component esmo child ptstd3eh fe component esmo parent yb2a fe component e parent fe el decorator tzod property esmha imports el value pta3tha array tdef feha esm el component ly hoa el child mslan</p>
 <p>ps 34an t3ml import le el child component fe el parent lazem el parent kman ykon standalone</p>
@@ -1678,6 +1681,18 @@
 <p>{path:'anypath',loadChildren:() => import('folderName/routerFileName').then(c => c.ConstantName) }</p>
 <p>we t3ml import le router module fe ai component pystdm routerLink directive fe 7alet ht3ml lazy loading le kaza component m3 p3d</p>
 <h2 id="signals"><mark>Signals</mark></h2>
+<p>zi mnta 3aref en fe 7aga esmha change detection strategy lma py7sl update fe el data el strategy de ptrage3 el code kolo 34an t3ml render le el update dh py7sl bst5dam zone.js library el library de pta5od msa6a + el performance m4 a7sn 7aga 34an kol mra pt3ml reveiw 3la el code kolo lkn m3 el signals htst8na 3n zone.js fa el bundles htp2a a2l we kman m4 htarge3 8er 3la el mkan ly 7sl feh update</p>
+<p>el tre2a el 2dema fe change detection kan el update pysl automatic lkn with signals enta ly ht2ol le angular t3ml update emta 3n tre2 el signals</p>
+<p>kda performance afdl bkter with signals</p>
+<p>ezai nst5dm el signals  ? awlan a3mlha import mn angular core sanian a3ml propert fe el component we el value pta3tha signal we lazem el signal ya5od initial value x = signal(0) kda angular ht3rf en fe update sl fe el signal de</p>
+<p>tp ezai a3ml update le el value pta3et el signal  ? method esmha update pta5od arrow function el parameter pta3ha 3opara 3n el old value x.update(oldValue => oldValue++)</p>
+<p>ezai n3rd el value fe el template  ? ptnady 3la el property k2nha function kda {{x()}}</p>
+<p>lo 3ayz t3ml update le el signal value mn 8er ma tst5dm el old value est5dm el set 3ltol this.x.set(5)</p>
+<p>we t2dr kman tst5dm el value el 2dema m3 el set kda this.x.set(this,x() + 5) </p>
+<p>t2dr t3ml generic tyype for signals <mark>x = signal< strin[] >nameOfSignal([])</mark></p>
+<p>lo el signal py7twy 3la array we 3ayz t3ml push le el arra pykon kda this.x.update(old => [...old,newItem]) lkn mynf34 t3ml old.push() el klam dh fe 16 m3rf4 fe 17 ynf3 n3ml push wlla l2 lma a3ml update le 17 hgrp</p>
+
+
 <h2 id="universal"><mark>Angular Universal</mark></h2>
 <p>ly gai dh 4r7 maxmilian we py4r7 fe angular 16 </p>
 <p>py2olk mn 8er angular universal el seo pykon sy2 leh ? 34an lo 3mlt view page source htla2y mfe4 tags mfe4 8er tag app root tany moshkla en mn 8er angular universal momken ykon fe pot2 shoia fe el website we dh pspp en javascript lazem y7slha load el awel lkn m3 el universal el tags ptzhr we kman pykon fe 7agten 48alen m3 p3d client side and server side el server side py7mlk awel sf7a don el 7aga le entzar javascript loading p3d kda el client side y5ls pra7to t7mel el js we dh py5ly el dnia asr3 shoia</p>
@@ -1703,11 +1718,74 @@
 <p>htla2y prdo 3la 4mal vs code folder esmo projects feh el projects pta3tk</p>
 <p>3ayz trun project mn el projects de <mark>ng s --port 3000 --project=projectname</mark></p>
 <p>3ayz t3ml build ao t3ml component ao ai 7aga lazem fe a5r el command tktp esm el project --porject=projectname eexample <mark>ng g c compName --project=projectName</mark></p>
-
-
-
-
-
+<p id="aot"><mark>JIT vs AOT</mark></p>
+<p>mbd2yan el aot is the default from vesion 9 we t2dr tl8eh mn angular json mn object esmo development t7ot aot:false m4 ht7tag tp3an t3ml kda</p>
+<p>jit e5tsar just in time tp3an el browser m4 pyfhm el syntax pta3et angular wla pyfhm javascript fa el jit py3ml compile le kol dh fe el browser lkn AOT ly hia e5tsar le a head of time pysl compile le kol 7aga we ytp3t el js le el browser gahez kda el dnia asr3 34an m7tet4 compile fe el browser we kman 7gm el file a2l </p>
+<p>tany myza en zi ma 2olna pt3ml compile apl ma tetl3 3la el browser fa dh y5lek tkt4f el error we enta ptktp el code y3ny lo ptnady 3la method m4 mogoda htla2y el termnal pyzhrlk el error lkn jit ptft7 el browser p3d kda yzhr el error fa aot wfr 3lek </p>
+<p id="updates"><mark>Updates</mark></p>
+<p>de el updates bshkl 3am ps htla2y section for each update</p>
+<p>version 10 t2dr t5ly el project with strict mode <mark>ng new strict</mark> bdaytn mn version 12 strict is defalut</p>
+<p>version 11 feha 7aga esmha <mark>hot module replacment</mark> el tpe3y enk lma pt3ml t8eer fe el code we t3ml save el browser pslo reload we lo enta katep data fe el form mslan el data kolha httms pspp el reload lkn m3 el 5asa el gdeda lo 3mlt t3del fe el code hyzhrlk el t3del pdon reload le el browser eza nst5dmha ? t3ml run be el shkl dh <mark>ng s --hmr</mark></p>
+<p>version 12 ef feature esmha <mark>Nullish Coalescing</mark>   el awel kona 34an n3ml check en el variab;e la ysaw null wa la ysawy undefeind kona bn3ml kda {{ name!==null&&name!=undefeind ? name : 'default name' }} 
+kona bn3ml check be el tre2a de 34an nt2kd en el variable m4 null or undefeiend fe v 12 3mlo sntax ashl be el shkl dh <mark>{{name ?? 'defalut name '}} </mark> kda lo el name null or undefiend hyst5dm el string ly mktop feh default name ht2oly mna momken ast5dm el or be el shkl dh {{age || 'defalut name'}} h2olk mnta momken el age ykon rage3 sfr we enta 3az t3rd el sfr kda el || m4 ht3rdlk el 0
+</p>
+<p>version 14 feha  <mark>typed forms </mark> wt2dr t7dd type le el form kolha ao t7dd type le kol form control</p>
+<p>we lo m3mlt4 type 5ales angular ht2dr t7dd el type pta3 el form zi pzpt lma t3ml x = 5 kda type script ht2dr t7dd en el x dh number</p>
+<div>
+   <img src="images/typedforms.PNG">
+</div>
+<div>
+  <img src="images/typedforms2.PNG">
+</div>
+<p>version 14 prdo nzl feh <mark>standalone components</mark> we fe 17 el standalone b2a defalut htla2y hna 4r7 kamel le el standalone components</p>
+<p>version 14 t2dr t7ot el title mopashrtan fe file el routes tt el path and component {path:"",component:'',title:'this is new property in v14}</p>
+<p>v15 image directive pdlan mn <mark>< img src=''</mark> htkon <mark>< img ngSrc=''</mark> faydtha ptsr3 zhor el image lesa feha 4r7 </p>
+<p>v15 <mark>esbuild</mark> estbdlo webpack be esbuild fa el build pytl3 m3ak asr3</p>
+<p>estpdlo el guard class we b2a function tawferan le el classes</p>
+<div>
+  <img src="images/g1.PNG" alt="">
+</div>
+<div>
+  <img src="images/g2.PNG" alt="">
+</div>
+<p>3mlo el import pta3 el lazy loading ashl kda</p>
+<div>
+  <img src="images/g3.PNG" alt="">
+</div>
+<div>
+  <img src="images/g4.PNG" alt="">
+</div>
+<p>v16 dafo el hydration to angular universal lesa hyt4r7 ps pshkl mpd2y pt2olk en fe angular universal l8ayt v15 kona bnady 3la el data mn el server el awel p3d kda nnady 3leha tany fe el browser fe v16 fe el hydration 3algo el no2ta de ptnady mn el server we p3d kda el browser pyhndl el dnia mn 8er ma ynady 3la el data tany</p>
+<p>v16 signals ai data htst5dmha fe el template 5znha fe signal el signal pt2ol le angular en fe change 7sl we be el taly angular ht3ml update fe el mnt2a de ps 3la 3ks el change detection strateg el 2dema kan kol t8eer py7sl angular ptrage3 3la el code kolo 34an t3ml update fe mkan wahed el awel angular lma kan pysl update mknt4 pt3rf el update 7sl fen fakanet ptst5dm mktpa esmha <mark>zonejs</mark> l 3n tre2ha ptrage3 el code kolo lkn zi ma 2olna el sginals pt2ol le angular 3la mkan el update</p>
+<p>v16 @input({required:true})title:string='' el input t2dr t5leh required </p>
+<p>v16 m4 m7tag el closing tag lma tstd3y el component selector </p>
+<p>v16 <mark>RxJS interoperability</mark> t2dr te convert signal to observale and observable to signal</p>
+<div>
+  <img src="images/rx1.PNG" alt="">
+</div>
+<div>
+  <img src="images/rx2.PNG" alt="">
+</div>
+<p>v17 we enta pt3ml project gded t2dr tst5dm ssr flag 34an ynzlk el ssr package <mark>ng new name--ssr</mark> m3rf4 el mfrod p3d klmet new tktp esm el project wlla l2</p>
+<p>lo mst5dmt4 el ssr flag t2dr tnzl el ssr package kda <mark>ng add @angular/ssr</mark></p>
+<p>v17 <mark>control flow</mark> ngif become @if , ngfor become @for ,,, ngswitch become @switch py2olk el spp fe dh en el syntax el gdeda asr3 pnspt 90 % we 34an tst5dm el syntax el gdeda  m4 m7tag t3ml import le ai 7aga</p>
+<p>v17 example o if conditions feha if and if else and else </p>
+<div>
+  <img src="images/controlflow1.PNG">
+</div>
+<p>v17 for loop example trac b2t required 34an t5ly el code asr3 m4 m7tag t3mlha function zi zman we kman faydtha edafet el 3onsor el gded pdon ezalet kol el 2dem we bna2o mn gded we kman 3ndk empty 34an lo el array fady</p>
+<div>
+  <img src="images/controlflow2.PNG">
+</div>
+<p>we dh el gded fe el switch </p>
+<div>
+  <img src="images/controlflow3.PNG">
+</div>
+<p>v17 @defer{} el page feha content kter t2dr t5tar goz2 mno myt7ml4 8er lma pa2y el content  pta3 el page yt7ml 34an el page tt7ml asr3 y3ny mslan sf7a 3ndk feha content kter we fe a5r el sf7a fe list of comments lo ht7ml el sf7a kolha 3la p3d hta5od w2t kper lkn lo 5let el list of comments yt7mlo p3d ma el sf7a kolha tt7ml el modo3 hyyb2a asr3 tp ezai n3ml dh ? be est5dam 7aga esmha defer t7ot el content ly 3ayzo yt7ml fe el a5r fe block of cove be el shkl dh @defer {any content lazy}</p>
+<p>defer de pta5od mgmo3a mn el options or condition btktp el option da5el cosen kda @defer (any option here) {lazy content here} </p>
+<p>v17 ai project ht3mlo hyb2a standalone by defalut no flags are needed ng new and ng g will build standalone components pipes and directives</p>
+<p>lo 3ayz t4t8l be el ngmodules hykon kda ng new name --standalone fasle</p>
+<p>v17 estpdlo webpack be vite for ng serve and esbuild for building</p>
 
 
 
