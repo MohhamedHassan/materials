@@ -640,7 +640,7 @@
   <mark>lazy loading</mark> kol module pytm t7melo lma tnady 3leh <mark>eager loading</mark> kol el modules ptt7ml mra wa7da mogrd ma el application ytft7
 </p>
 <p><mark>preLoading Strategy</mark></p>
-<p>dh ptst5dmo m3 el lazy loding ly pysl en el 7aga ly ptnady 3leha fe el app routing be el tre2a el 3adia mn 8er loadChildren y3ny htt7ml fe el bdaia p3d kda pa2y el lazy loading modules hyt7ml y3ny msla 3ndk tlala lazy module we 3ndk el home page fe el pdaia el home ps htt7ml p3d kda el tlala modules dh hyfedk en el start pta3tk tp2a sre3a we ptst5dm el klam dh lo enta mot2k en el user hyft7 mo3zm el sf7at kda lma tstd3y ai module m4 hy7sl http request 34an kolo et7ml </p>
+<p>dh ptst5dmo m3 el lazy loding ly py7sl en el 7aga ly ptnady 3leha fe el app routing be el tre2a el 3adia mn 8er loadChildren y3ny htt7ml fe el bdaia p3d kda pa2y el lazy loading modules hyt7ml y3ny msla 3ndk tlala lazy module we 3ndk el home page fe el pdaia el home ps htt7ml p3d kda el tlala modules dh hyfedk en el start pta3tk tp2a sre3a we ptst5dm el klam dh lo enta mot2k en el user hyft7 mo3zm el sf7at kda lma tstd3y ai module m4 hy7sl http request 34an kolo et7ml </p>
 <p>kol ly ht3ml enk tzod el property ly fe el sora ly gaia</p>
 <div>
   <img src="images/preloading.PNG" alt="">
@@ -1656,6 +1656,7 @@
 <p>34an tstd3y service fe component lazme ykon leha provide lo mlha4 provide hyzhrlk error no provide el provide dh momken ykon fe el app module fe array el providers lkn dlo2ty m4 m7tag t7oto fe el provider mogrd ma t3ml service be el cli hyktp fe el decorator ly esmo injectable ly ogod fe el service hyktplk eno fe el root fa kda m4 m7tag t7otha fe el providers ht3mlha import 3ltol</p>
 <p>fe el klam 3n el inject 2alk t2dr t3ml inject le el title we t8yr el title pta3 el sf7a we kman inject le el meta we teef meta tags we t4el meta tags</p>
 <h2 id="standalone"><mark>Standalone Components</mark></h2>
+<p>we dont need to make module every time we need to create component</p>
 <p>zhrt fe version 14 we mknt4 stable sa3tha ps dlo2ty p2t el defalut fe ai project gded</p>
 <p>el tre2a el 2dema fe angular hia tre2et el NGmodules we 2alk de momken tp2a s3pa shoia we feha code kter we modules kter ptnady 3la p3d 34an kda 3mlo standalone components 34an yshl el dnia</p>
 <p>el awel kona pn3ml shared module fe components we pips we directives kter we n3ml import le el shared fe ai module tany nftrd enta 3ayz component wahed fkt mn el shared fe module mo3yn ht3ml import le eshared kolo lkn fe el stanalone components ht3ml import le el component ly enta 3ayzo ps</p>
@@ -1681,30 +1682,40 @@
 <p>{path:'anypath',loadChildren:() => import('folderName/routerFileName').then(c => c.ConstantName) }</p>
 <p>we t3ml import le router module fe ai component pystdm routerLink directive fe 7alet ht3ml lazy loading le kaza component m3 p3d</p>
 <h2 id="signals"><mark>Signals</mark></h2>
-<p>zi mnta 3aref en fe 7aga esmha change detection strategy lma py7sl update fe el data el strategy de ptrage3 el code kolo 34an t3ml render le el update dh py7sl bst5dam zone.js library el library de pta5od msa6a + el performance m4 a7sn 7aga 34an kol mra pt3ml reveiw 3la el code kolo lkn m3 el signals htst8na 3n zone.js fa el bundles htp2a a2l we kman m4 htarge3 8er 3la el mkan ly 7sl feh update</p>
-<p>el tre2a el 2dema fe change detection kan el update pysl automatic lkn with signals enta ly ht2ol le angular t3ml update emta 3n tre2 el signals</p>
+<p>zi mnta 3aref en fe 7aga esmha change detection strategy lma py7sl update fe el data angular mptp2a4 3arfa el update 7sl fen pzpt , el strategy de ptrage3 el code kolo 34an t3ml render le el update dh py7sl bst5dam zone.js library el library de pta5od msa7a + el performance m4 a7sn 7aga 34an kol mra pt3ml reveiw 3la el code kolo lkn m3 el signals htst8na 3n zone.js fa el bundles htp2a a2l we kman m4 htarge3 8er 3la el mkan ly 7sl feh update</p>
+<p>el tre2a el 2dema fe change detection kan el update py7sl automatic lkn with signals enta ly ht2ol le angular t3ml update emta 3n tre2 el signals</p>
 <p>kda performance afdl bkter with signals</p>
-<p>ezai nst5dm el signals  ? awlan a3mlha import mn angular core sanian a3ml propert fe el component we el value pta3tha signal we lazem el signal ya5od initial value x = signal(0) kda angular ht3rf en fe update sl fe el signal de</p>
+<p>ezai nst5dm el signals  ? awlan a3mlha import mn angular core sanian a3ml propert fe el component we el value pta3tha signal we lazem el signal ya5od initial value x = signal(0) kda angular ht3rf en fe update 7sl fe el signal de</p>
 <p>tp ezai a3ml update le el value pta3et el signal  ? method esmha update pta5od arrow function el parameter pta3ha 3opara 3n el old value x.update(oldValue => oldValue++)</p>
 <p>ezai n3rd el value fe el template  ? ptnady 3la el property k2nha function kda {{x()}}</p>
 <p>lo 3ayz t3ml update le el signal value mn 8er ma tst5dm el old value est5dm el set 3ltol this.x.set(5)</p>
 <p>we t2dr kman tst5dm el value el 2dema m3 el set kda this.x.set(this,x() + 5) </p>
 <p>t2dr t3ml generic tyype for signals <mark>x = signal< strin[] >nameOfSignal([])</mark></p>
 <p>lo el signal py7twy 3la array we 3ayz t3ml push le el arra pykon kda this.x.update(old => [...old,newItem]) lkn mynf34 t3ml old.push() el klam dh fe 16 m3rf4 fe 17 ynf3 n3ml push wlla l2 lma a3ml update le 17 hgrp</p>
+<p><mark>computed</mark> prdo pyt3mlha import mn angular core</p>
+<p>compute pta5od arrow function without argument ptst5dmha 34an trg3 value gdeda mo3tmda 3la value 2dema we el value el 2dema rag3a mn another signal  example 3ndk signal feh array of users ,, users = signal([]) we enta 3ayz t3rd el length pta3 el array ly rage3 mn el signal hna htst5dm el computed example length = compouted(() => this.users().length) ao mslan 3ndk signal feha array of products we kol object feh price we enta 3ayz tsp el total price le kol el objects htst5dm el computed 34an t3ml el lojeck dh we 5ly palk el computed pttnfz kol ma y7sl update le el signal ly dakhel el computed  </p>
+<p><mark>we hna by2olk lma t3ml el signal and computed fe service el computed hy7s be el changes l pt7sl fe el signal aian kan mst5dmo fe anho component mn 8er el 7aga le est5dam observables or subjects</mark></p>
+<p><mark>effect</mark> prdo import mn angular core ptktpha fe el ngonint pta5od arrow function we el effect de pttnfz kol ma y7sl update le el signal ly htmrro fe el effect ngoninit() {effect(() => console.log(this.signalAbove()))}</p>
+
 
 
 <h2 id="universal"><mark>Angular Universal</mark></h2>
 <p>ly gai dh 4r7 maxmilian we py4r7 fe angular 16 </p>
-<p>py2olk mn 8er angular universal el seo pykon sy2 leh ? 34an lo 3mlt view page source htla2y mfe4 tags mfe4 8er tag app root tany moshkla en mn 8er angular universal momken ykon fe pot2 shoia fe el website we dh pspp en javascript lazem y7slha load el awel lkn m3 el universal el tags ptzhr we kman pykon fe 7agten 48alen m3 p3d client side and server side el server side py7mlk awel sf7a don el 7aga le entzar javascript loading p3d kda el client side y5ls pra7to t7mel el js we dh py5ly el dnia asr3 shoia</p>
+<p>lma ptft7 el website pybtdy el server ynady 3la filat el javascript lma el files de pynthy el load pta3ha bybtdy yslha compile we el content pta3 el website yzhr we dh esmo <mark>client side rendering</mark> ps hna p7sl moshklten 1- el browsers m4 htstna el js files y7slha load fa be el taly el browsers pt4of empty page m4 pt4of ai tags pt4of tag wahed ly hoa app-root 2- tany moshkla en el page htt25r shoia 3la ma tzhr leh htt25r ? 34an enta mstny el js files y7slha load el awel p3d kda el content yzhr fe el page</p>
+<p>angular universal 3mlt 7l kois we hoa enk m4 htstna el js files y7slha load l2 ht3ml render le el content mn el server ht3ml render le el page  el user hynady 3leha fe el bdaya ,, we el js y7slha load m3 nfsha kda estfdna en el pagae zhrt pshkl asr3 34an m4 mstneen el js files wa be el taly kman el browsers h4of el tags lkn el awel kan pyshof tag wahed l hoa app-root ,,  p3d ma el js files tt7ml hy7sl render tany le el content pta3 el website yrg3 tany y4t8l clien site rendering</p>
+<p>mo3zm el websites pt4t8l be el server side rendering zi mslan mok3 m3mol PHP mn 8er apis fe el 7ala de el server hoa ly b3ml render le el website</p>
+<p>py2olk faydet angular universal prdo en el meta tags ptzhr we dh mohm fe el seo we mohm lma t3ml share le page mn el web site pta3k 3la el social media zi facebook momken t7p tzhr sora mo3yna mn mok3k 3la facebook or title mo3yn kol dh pyzhr be el meta tags</p>
+<p>py2olk mo3zm el browsers dlo2ty pt2dr tstna el js files l8ayt ma tt7ml we pt2dr t4of el content pta3 el page 3ady p3d ma el content pyzhr y3ny mo3zm e lbrowsers p2t ptfhm el single page applications we mfesh moshkla m3 el SEO lkn faydet angular universal el asasya hia el sf7a el fadya ly ptzhr le el user fe el bdaya 3la ma el js tt7ml fa bnst5dm server side rendering 34an awel sf7a tzhrlo psor3a be el adafa ela fe p3d el a7yan pt7tag el meta tags tzhr </p>
 <p>typ 3ayzen ndef angular universal le el project ? lo enta angular 16 or lower tst5dm el command dh <mark
 >ng add @nguniversal/express-engine</mark></p>
 <p>el package htptdy tnzl we htla7z fe el app routing etdaf property esmha initial navigation lazem tedaf m3 angular universal 34an el routing y4t8l mzpot we htla2y prdo etdaf 3ndk app.server.module we main.server.ts we htla2y 7agat etdaft fe angular json we kman file gded etdaf ly hoa server.ts we mktop fe node js an expresjs </p>
 <p>py2olk server.ts dh ms2ol eno y3ml loading le filat el project we kman htla2y str 3n el bootstrap ly hoa el component ly yzhr fe pdayet el project htla2eh be el shkl dh bootstrap:appServerModule</p>
-<p>fe el 3ad yptrun el project kda lkn fe el universal kda <mark>npm run dev:ssr</mark> we htla2y el commands de fe file package.json lo 3mlt view page source tany htla2y el tags zhrt we lo ft7t el console htla2y en awel sf7a zhrt psor3a we fe el 5lfya pa2y el scripts pt7ml we de zi ma 2olna fe el pdaya mezet angular universal en awel sf7a ptzhr by server side bdon el 7aga le entza el js files enha tnzl mn el server</p>
+<p>fe el 3ady ptrun el project kda <mark>ng s -o</mark> lkn fe el universal kda <mark>npm run dev:ssr</mark> we htla2y el commands de fe file package.json lo 3mlt view page source tany htla2y el tags zhrt we lo ft7t el console htla2y en awel sf7a zhrt psor3a we fe el 5lfya pa2y el scripts pt7ml we de zi ma 2olna fe el pdaya mezet angular universal en awel sf7a ptzhr by server side bdon el 7aga le entza el js files enha tnzl mn el server</p>
 <p>2olna fe el pdaya ptzhr awel sf7a p3d kda pytm t7mel pa2y el sf7at,,, lma pt3ml build le el universal pykon 3ndk foldren browser and server folder el browser dh ly feh pa2y el sf7at  ,,, fe server.ts htla2y code ms2ol 3n t7mel pa2y el sf7at ly fe el browser folder ly hoa el str dh server.get*.* expres.static (distfolder) 7aga 4ph kda</p>
 <p>2olna fe el pdaya ptzhr awel sf7a p3d kda pytm t7mel pa2y el sf7at,,, ps awel s7fa de m4 4rt tp2a el home component mnta momken tft7 el website 3la el cart component mslan fe el 7ala de awel sf7a hytm t7melha psor3a hia el cart componet we hakaza m3 ai sf7a tft7ha el awel tp eh el code ly fe file el server.ts el ms2ol 3n kda ?  res.render(index.html) str 4ph kda</p>
 <p>py2olk fe el server.ts file t2dr tktp code backend we t3ml project full stack de meza ptofrhalk angular universal</p>
 <p>py2olk lma tege trf3 angular universal app lazem a hosting provider that support a server side rendring search for nodejs hosting providers htla2y kter,,, lma tegy trf3 htrf3 folder el dist and angular json and package json pa2y el files and folders m4 htrf3hom </p>
+<p>py2olk matst5dm4 ai code pytnfz fe el broswer zi mslan window.alert 34an el code hytnfz fe el server we el server m4 hyfhm el el window we el dnia pta3et el browser ps t2dr t3ml check en lo filat el js etmlt nst5dm el window we local storage we ai 7aga  </p>
 <p>we el sora ly gaya ptwd7 el updates fe angular universal fe angular 17</p>
 <div>
   <img src="images/171.jpg" alt="">
@@ -1712,6 +1723,32 @@
 <div>
   <img src="images/172.jpg" alt="">
 </div>
+<p><mark>SSR angular version 17</mark></p>
+<p>kol el commands el 5asa be el ssr htla2yha fe <mark>pacakge.json</mark> </p>
+<p>zi ma mktop fe el sora angular universal b2a esmha angular SSR we t2dr tnzl ssr we enta pt3ml project gded <mark>ng new app-name --ssr</mark> we lo nset --ssr hoa hys2lk 3ayz css or scss p3d kda hys2lk 3ayz ssr wlla l2 we lo dost l2 we 7pet tnzlha p3d kda dh el command pta3ha <mark>ng add @angular/ssr</mark></p>
+<p>p3d ma ptnzlha htla2y update 7sl fe package.json htla2y el commands el gdeda ly htst5dmha</p>
+<p>py2olk enta kda 3ndk etnen applications wahed pythndl mn el server we el tany mn el broswer we kol application leh file main.server.ts and main.ts main.server.ts dh nzl lma nzlt el ssr</p>
+<p>p3d ma 3mlt install le ssr htla2y fe el main.ts fe el providers provideClientHydration() we fe el main.server.ts htla2y prdo etdaf provideServerRendering</p>
+<p>py2olk 3ndk 2 moods fe el serve project production mood we development mood el dev mood dh el tpee3y ly pt4t8l peh we lo 7pet t3ml test 3la el production mood prdo mota7 el option dh</p>
+<p>dh el command pta3 el dev mood <mark>npm run dev:ssr</mark> lo 3ayz tgrp el production mood pt3ml build el awel p3d kda serve be el shkl dh  <mark>1- npm run build:ssr</mark> <mark>2- npm run serve:ssr</mark></p>
+<p><mark>Hdration</mark></p>
+<p>el tpe3y fe el ssr apl el hydration en el content p7slo render mn el server we lo dost 3la ai link hyro7 y3ml request 34an ygep el content pta3 el link ly enta dost 3leh kol dh p7sl l8aet ma el js files slha download awel ma el js files ynzlo py7sl render tan le el sf7a 3n tre2 el js files gt el hydration lt el moshkla de pdl ma n3ml render mrten l2 hyb2a fe comunication between server and client b7es ly et3mlo render myt3mlo4 render tany</p>
+<p>fe el main.ts  provideClientHydration() el method de hia ly ptf3l el hydration lo 4ltha htl8y el hydration 8alpan fe el versions ly gaia htp2a mogoda el method de by defalut lkn dlo2ty to7otha bnfsk</p>
+<p><mark>Pre Rendering</mark></p>
+<p>el tpe3y fe el ssr enk ptgep el content pta3 el page ly el user fat7ha ptgepha mn el server 3n tre2 <mark>node js</mark>  we lo el user das 3la ai link pta3 sf7a tania el hy7sl request tan le el server 34an ngep el sf7a ly el user das 3leha kol dh py7sl l8ayt ma el js files y7slha download p3d kda 5las m4 hn3ml requesat tany lma n7p nro7 le ai page hnrg3 single page application tany kol dh el behavior el tpe3y le el ssr typ eh hoa el prerender ? el prerender m4 hn7tag n3ml requestat 34an ngep pages l2 lma bn3mk build bytcret static folder le kol Route we kol ma tro7 le sf7a hynady 3la el static folders dol</p>
+<p>34an tst5dm el pre rendering awel 7aga trun el command dh <mark>npm run prerender</mark>  kda enta 3mlt buid btre2et el prerender b3d kda t3ml run <mark>npm run serve:ssr</mark> lo ft7t el dist  ,, fe folder el browser htla2y folder le kol ROUTE 3ndk kol folder feh index.html we t7t el foldrat de htla2y index.html tany dh 5as be el root y3ny lo el user ktp el url bta3 el moke3 mn 8er ai routes kda msln www.test.com mfe4 ai slash </p>
+<p>hoa daf command esmo <mark>npm run serve:prerender</mark> lo 3ayz tp2a t4ofo mn udemy</p>
+<p>emta ast5dm el prerender ??????????? https://blogs.halodoc.io/pre-rendering-in-angular-should-you-consider-it/</p>
+<p>================</p>
+<p>bybtdy ytklm 3n el meta tags and title of the page ht3ml inject fe el constructor le el title and meta 34an t3ml dynamic title and meta tags for each page py2olk zman el search engin pta3 kol browser kan py4of el title and meta tags ly fe index.html we m4 py4of el title we el meta tag ly enta [tdefhom be el constructor lkn dlo2ty mo3zm el browsers pt4of ly enta ptdefhom </p>
+<p>lma tdef meta tags we title fe el constructor hybano fe el console lkn m4 hybano fe view page source lkn lo ptst5dm el ssr hybano kman fe el view page source</p>
+<p>py2olk lma tegy tdef meta tag mslan description hytkrr m3ak kaza meta description el 7l enk t3ml update le el meta description lkn mt3ml4 ADD</p>
+
+
+
+
+
+
 <p><mark>Work space</mark></p>
 <p>lo 3ayz t2sm el project pta3k le kaza project we tetl3 build dist mo5tlf le kol project zi mslan prject feh user we admin ptst5dm 7aga esmha work space lma tege t3ml project gded pykon dh el command <mark>ng new projectname --create-application=false</mark>  el command dh m3nah eno m4 hykon application 3ady wa lkn work space pykon feha node modules wahda le kol el projects we package json wahda prdo le kol el projects</p>
 <p>fe angular json pykon feh object esmo projects pyt7t feh el projects pta3tk 34an t3ml project gded <mark>ng g application projectname</mark></p>
@@ -1720,7 +1757,7 @@
 <p>3ayz t3ml build ao t3ml component ao ai 7aga lazem fe a5r el command tktp esm el project --porject=projectname eexample <mark>ng g c compName --project=projectName</mark></p>
 <p id="aot"><mark>JIT vs AOT</mark></p>
 <p>mbd2yan el aot is the default from vesion 9 we t2dr tl8eh mn angular json mn object esmo development t7ot aot:false m4 ht7tag tp3an t3ml kda</p>
-<p>jit e5tsar just in time tp3an el browser m4 pyfhm el syntax pta3et angular wla pyfhm javascript fa el jit py3ml compile le kol dh fe el browser lkn AOT ly hia e5tsar le a head of time pysl compile le kol 7aga we ytp3t el js le el browser gahez kda el dnia asr3 34an m7tet4 compile fe el browser we kman 7gm el file a2l </p>
+<p>jit e5tsar just in time tp3an el browser m4 pyfhm el syntax pta3et angular wla pyfhm javascript fa el jit py3ml compile le kol dh fe el browser lkn AOT ly hia e5tsar le a head of time py7sl compile le kol 7aga we ytp3t el js le el browser gahez kda el dnia asr3 34an m7tet4 compile fe el browser we kman 7gm el file a2l </p>
 <p>tany myza en zi ma 2olna pt3ml compile apl ma tetl3 3la el browser fa dh y5lek tkt4f el error we enta ptktp el code y3ny lo ptnady 3la method m4 mogoda htla2y el termnal pyzhrlk el error lkn jit ptft7 el browser p3d kda yzhr el error fa aot wfr 3lek </p>
 <p id="updates"><mark>Updates</mark></p>
 <p>de el updates bshkl 3am ps htla2y section for each update</p>
@@ -1755,8 +1792,9 @@ kona bn3ml check be el tre2a de 34an nt2kd en el variable m4 null or undefeiend 
 <div>
   <img src="images/g4.PNG" alt="">
 </div>
+<p>v16 fe version 16 el ngmodules hia el default lkn lo 3ayz t3ml project gded be el standlone hykon kda <mark>ng new appname --standalone</mark></p>
 <p>v16 dafo el hydration to angular universal lesa hyt4r7 ps pshkl mpd2y pt2olk en fe angular universal l8ayt v15 kona bnady 3la el data mn el server el awel p3d kda nnady 3leha tany fe el browser fe v16 fe el hydration 3algo el no2ta de ptnady mn el server we p3d kda el browser pyhndl el dnia mn 8er ma ynady 3la el data tany</p>
-<p>v16 signals ai data htst5dmha fe el template 5znha fe signal el signal pt2ol le angular en fe change 7sl we be el taly angular ht3ml update fe el mnt2a de ps 3la 3ks el change detection strateg el 2dema kan kol t8eer py7sl angular ptrage3 3la el code kolo 34an t3ml update fe mkan wahed el awel angular lma kan pysl update mknt4 pt3rf el update 7sl fen fakanet ptst5dm mktpa esmha <mark>zonejs</mark> l 3n tre2ha ptrage3 el code kolo lkn zi ma 2olna el sginals pt2ol le angular 3la mkan el update</p>
+<p>v16 signals ai data htst5dmha fe el template 5znha fe signal el signal pt2ol le angular en fe change 7sl we be el taly angular ht3ml update fe el mnt2a de ps 3la 3ks el change detection strateg el 2dema kan kol t8eer py7sl angular ptrage3 3la el code kolo 34an t3ml update fe mkan wahed el awel angular lma kan py7sl update mknt4 pt3rf el update 7sl fen fakanet ptst5dm mktpa esmha <mark>zonejs</mark> l 3n tre2ha ptrage3 el code kolo lkn zi ma 2olna el sginals pt2ol le angular 3la mkan el update</p>
 <p>v16 @input({required:true})title:string='' el input t2dr t5leh required </p>
 <p>v16 m4 m7tag el closing tag lma tstd3y el component selector </p>
 <p>v16 <mark>RxJS interoperability</mark> t2dr te convert signal to observale and observable to signal</p>
@@ -1798,7 +1836,7 @@ kona bn3ml check be el tre2a de 34an nt2kd en el variable m4 null or undefeiend 
 </div>
 <p>@error lo 7sl error hzhr el content ly fe @error</p>
 <p>@loading{} t2dr t7ot feha spinner loading y5tfy awel ma el content pta3 deffer ywsl loading pt2pl 2 prameters <mark>minimum</mark> we de m3naha el spinner yfdl a2l 7aga zaher kam sania we <mark>after</mark> we dh m3nah el loading hzhr p3d kam sania</p>
-<p>ama el placeholder t2dr t7ot feh ai content , el content dh yfdl zaher le el user 3la ma el defer yege mn el server we t2dr tst5dm el after fe el @loading 34an el placeholder yzhr shoia p3d kda el loadining yzhr</p>
+<p>ama el placeholder t2dr t7ot feh ai content text image ai haga, el content dh yfdl zaher le el user 3la ma el defer yege mn el server we t2dr tst5dm el after fe el @loading 34an el placeholder yzhr shoia p3d kda el loadining yzhr</p>
 
 
 <p>v17 ai project ht3mlo hyb2a standalone by defalut no flags are needed ng new and ng g will build standalone components pipes and directives</p>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RXJS</title>
+  <style>
+    body {
+      background-color: #4fc7f5;
+      color: white;
+    }
+
+    * {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    p {
+      font-weight: bold;
+      font-size: 25px;
+    }
+  </style>
+</head>
+<body>
+    <h1 style="text-align:center;">RXJS (REactive Extension for javascript)</h1>
+    <p><mark>Angular Army</mark></p>
+    <p><mark>difference between observable and function</mark></p>
+   <p>hna angular army pytklm 3n el fr2 ben el function and observable</p>
+   <p>pybd2 ykaren ben el function el 3adia we el observable py2olk el etnen mot4aphen fe fkret el side effect y3ny momken ast2pl el data mn el observable 3n tre2 el subscribe a2dr a3ml subscribe aktr mn mra we kol mra p3ml feha subscribe a2dr ast5dm el data ly rag3a be el shkl ly ana 3ayzo a3ml feha side effect zi mna 3ayz  nfs el 7al  fe el function lo htst5dm method esmha call m3 el function lo 3mlt el call de kaza mra kol mra fehom t2dr t3ml side effect mo5tlf </p>
+   <p>tany 7aga py2olk el function mt2dr4 t3ml 8er return wahed lkn el observable bt2dr t3ml next kaza mra</p>
+   <p>py2olk kman en el function syncrouns stor el code pttnfz be el trtep ama el observable momken yb2a sync 3ady lkn lo est5dmt goa http request mslan or settimeout kda el observable dh hyb2a ASYNC</p>
+   <p>tp3an el syntax pta3et el observable enta 3arefha ps mfesh mane3 tktpha tany x$ = new observabl(observer => observer.next(any data)).subscribe(res => console.log(res))</p>
+   <p>py2olk m4 ht2dr t4of el data ly rag3a mn el observable ela lma t3ml subscribe</p>
+   <p>bganep el next t2dr kman tp3t error lo 7sl error m4 hynfz ai str t7t el error we t2dr t3ml complete lo 7sl complete el observable m4 hy2dr yb3t data tany example: x$ = new observabl(observer => observer.next(any data); observer.error(any error); observer.complete(); ).subscribe(res => console.log(res)) yb2a error and complete mfesh ai 7aga httnfz p3dhom we t2dr tstlm dh kolo fe el subscribe </p>
+  <p>obs$.subscribe((res)=>{},(err)=>{},(complete)=>{})</p>
+  <p>py2olk lo htst5dm obsrvable we 3mlt 3leh subscribe el subscribe dh hyfdl 4al we hy3ml bad performance yb2a lazem t3ml unsubsribe lma t5rog mn el component let x:subscribtion = http.get() ngOnDestroy(this.x.unsubcribe())</p>
+  <p><mark>subjects</mark></p>
+  <p>nftrd enta 3amel array fe servece fadia fe el bdaia we fe el app component btnady 3la api ptgep data we fe el products component ht3rd el data ly fe el service be el ngfor fe el bdaya htkon fadia 34an el request lesa m5ls4 lkn lo 3mlt el data behaviorsubject ht2dr t3ml 3leh subscribe 34an ystna el data lma tegy</p>
+  <p>py2olk el subjects observer and observable fe nfs el w2t y3ny t2dr t3ml next complete error we fe nfs el w2t t3ml 3leh subscribe</p>
+  <p>py2olk el obsrvables pt4t8l <mark>unicast</mark> lkn el subjects pt4t8l <mark>multi cast</mark></p>
+  <p>tp eh el fr2 ben el etnen el fr2 en el unicast lo 3mlt observable we 3mlt 3leh subscribe kaza mra el observable hytnfz p3dd mrat el subscribe el next hytnfz kaza mra el pipe line hytnfz kaza mra lkn el multi cast mo5tlf awel subscribe pyst2pl el data lkn tany subscribe 3la ma ybd2 y3ml listen 3la el data hyfkd value example lo p3ml next kol 34r swany awel subscribe hytp3 1 , 2 , 3 lkn tany subscribe 3la ma y4t8l momken yfkd awel kam value we ybd2 ytp3 mn 4  lkn stephen 2aaaal en el subjects lo es5dmt m3aha pipe line htt7wl mn multicast le unicast</p>
+  <p>nftrd 3ndk kaza component pyst5dm nfs el data fa pdl ma t3ml nfs el http request fe kol component a3ml el request mra wahda we 5zn el response fe behavior subject we kol el components tsubscribe 3la el behavior subject typ ht2oly a5zn el data fe array we 5las h2olk l2 faydet el behavior subject eno pyra2ep ai change 3n tre2 el subscribe y3ny fe el pdaya el array pyb2a fady 3la ma el request ytnfz htkon enta 5dt array fady lkn lo e3tmdt 3la behavior subject hyra2ep el request l8ayt ma ytnfz</p>
+  <p>py2olk mezet el subjects eny a2dr a3ml next mn pra el observable 3la 3ks el observable el 3ady lazem mn dakhel el observable</p>
+  <p>py2olk el subjects 3opara 3n oservable we observer fe nfs el w2t pt3ml next we kman subscribe</p>
+  <p>py2olk el subject hot by defalut bt emit values 7ta lo mfe4 7d 3amel 3leha subscribe hot kman m3naha en el next py7sl fawran we 3la ma el subscribe y7sl momkn yfoto el value ly gaia mn el next ,,,,,  we kman multicast by default btemit mra wahda we el pipe line py4t8l mra wahda</p>
+  <p>ps lo 3mlt pipe 3la el subjects htrg3 observable cold and unicast ,,, hna fe 7aga tania mohma lo 3mlt variable mn no3 subject we 3mlt pipe 3la el variable dh hydrp error 34an el pipe 3la el subjects pyolha observale 3ady fa ezay enta 3amel el type subject we hoa et7wel observable stephin 3ml 7l le el moshkla de fe el str ly gai</p>
+  <p>ht3ml variable nm no3 subject we variabe tany mn no3 observable kda one:Subject< number > ; two: Observable < any >; this.two= this.one.pipe();;; we kda 7let el moshkla </p>
+  <p>
+  <p>el plan subject mfho4 memory y3ny awel subscribe hyst2pl el data lkn lo 3mlt settimeout we et25rt shoia fe el subscribe el tany m4 hyst2pl 7aga lkn el behavior subject pyst2pl dayman a7ds value</p>
+    <mark>Async subject</mark>   <mark>behavior subject</mark>   <mark>replay subject</mark>
+  </p>
+  <p>el tlata zi el subject pzpt wa lkn kol wahed fehom 3ndo meza zyada</p>
+  <p>
+    py2olk el   <mark>Async subject</mark> m4 hay emit any value ela lma t3mlo complete we lo 3mlt next aktr mn mra hyst2pl a5r value fkt py2olk nadrn ma hatst5dm el async subject
+  </p>
+  <p>
+    <mark>behavior subject</mark> pyakhod intial value we pyst2pl a7ds value lma t3ml 3leh subscribe
+  </p>
+  <p>
+    <mark>replay subject</mark>  pyst2pl kol el values m4 el a7ds  lma t3ml 3leh subscribe
+  </p>
+
+
+
+<p><mark>Angular university</mark></p>
+<p>pybd2 ytklm 3n 7aga esmha <mark>stream</mark> b2olk lma t3ml event click we m3 kol click ttp3 7aga fe el console fa ly ptp3 fe el console dh m3 kol click esmo stream of data we drp example tany enk tst5dm setinterval we ttp3 kol sania 7aga mo3yna ly pytp3 dh prdo stream of data aw t3ml httpRequest we yrg3lk value wahda mn el backend fa dh prdo stream of data  by2olk fe 7agat be temit multeble values y3ny aktr mn value we m4 py7slha complete zi mslan setinterval we fe 7agat bt emet value wahda we py7slha complete zi el http request ly pyrg3lk respone</p>
+<p>pybtdy ydrp example 3n faydet el rxjs mslan 3ndk event click 3ayz enta gowa el event dh t3ml settimeout el settimeout de ptstna tlt swan we p3d el tlt swany ht3ml goa el settimeout setinterval fa by2olk kemet el nested callback de m4 a7sn 7aga we betosama CALLBACK HELL 34an kda el rxjs bthndl lena el example ly fat dh be shkl a7sn we hptdy y2ol ezay n3ml el example l fat be rxjs be tre2a afdl</p>
+<p>$ sign at the end of variable name it mean that this is variable is contain observable</p>
+<p>pybtdy y3ml example we hytklm be shkl 3shwa2y 3n kaza built in observable <p>
+<p> ebtda yst5dm built in observable esmo <mark>interval</mark> py3ml emit le numbers  bedaytn mn zero hy3ml emit p3d kol sanya ao 2 seconds ao 3 seconds 7sp ma enta t7dd example: interval(1000).subscribe(val => console.log(val)) tp3n el stream of data m4 hyzhr 8er lma t3ml subscribe</p>
+<p>fe observable tany esmo <mark>timer</mark>  zi el interval pzpt ps awel parameter pt2olo wait kam sania apl ma ybtdy ye emet numbers we tany parameter hayemet kol kam sanya example:  timer(3000,1000).subscribe(val => console.log(val)) kda hystna tlt swany b3d kda ye emet numbers kol sania</p>
+<p>fe observable tany esmo fromevent hyst5dmo fe el example pya5od 2 parameter el html element we el tany esm el event hna  hy3ml el event 3la el document kolo we t3ml subscribe 34an tnfz ly enta 3ayzo m3 kol click or any event ,,  fromEvent(document,click).subscribe(() => {})</p>
+<p>l8ayet dlo2ty hoa mst5dm el timer observable and formevent observale we py2ol en el etnen dol observable we kol obsrevable fehom bemet stream of data hn4of hykml el example ezay </p>
+<p>py2olk m3loma ganpya en el subscribe feh tlata arguments wahed when receve respone etnen when error acoured tlata when the observable is completed we ebtda ytklm 3n el unsubscribe el video ly gai hyptdy ytklm 3n how to build your own observable from scratch m4 built in</p>
+<p>3ml el observable from scratch bs be syntax mo5tlfa let x = Observable.create(observer => {
+ observer.next(data),
+ observer.error(error),
+ observer.complete()    
+})</p>
+<p><mark>RXJS Operators</mark></p>
+<p>ebtda ytklm 3n el pipeline we el operators </p>
+<p>awel operator hoa el <mark>map operator</mark> t2dr tst5dmo 34an t3ml t3del 3la el data l gaia nftrd rag3lk rkm 3ayz t3dl 3leh tst5dm el map operator 34an ai rkm ygelk tdrpo fe 10 mslan we t2dr kman tst5dmo le ektnas property mo3yna mn el object y3ny mslan rag3lk response kda {data:[]} we enta 3ayz el data ps t2dr tst5dm el map 34an tktns el data ps kda observable().pipe(map(res => res.data))</p>
+<p>py2olk el syntax el a7sn enk mt3ml subscribe we t5zn el data fe observable we t7ot el observable fe el template mopsharatn be est5dam el asyn pipe el asyn hy3ml subscribe and unsubscribe el tre2a de afdl mn enk t3ml subscribe fe el ts hta5od el data be el pipe</p>
+<p>pyy2olk el tre2a de afdl ma t3ml nested subscribe we el code yb2a mo3kd </p>
+<p>el example ly 4r7o kaeltaly 3ml service pt3ml el get request, fe el component fe el ngonint 3ml const http$ = service.gecourses()</p>
+<p>p3d kda 3ayz ya5od el array of data mn el response fa est5dm el map operator we 5zn el response fe const tany kda  ,, const courses$ = http$.pipe(map(res => res.data))</p>
+<p>p3da kda 3ayz ya5od mn el response el advanced courses lo7dhom we el bignner lo7dohom fa 3ml 2 variables fo2 5als pra el ngonint kol variable fehom 3opara 3n observable 34an zi ma 2olna el afdl t5zn el data fe observable beggnerCourse$:Observable< course[]>; advancedCourse$:Observable< course[]>; p3d kda fe el ngonint 3ml pipe 3la el courses 34an ya5od mnha el advanced we pipe tania 34an ya5od el bigner kol dh mn 8er subscribe 34an tp3d tmaman 3n el  callback hell we tp3d 3n el nested subscribe we zi ma 2olna t3d fe el templat be est5dam el asyyn pipe ps 7alian kol dh t estpdalo be el signals el msal awd7 fe el sora ly gaia</p>
+<div>
+   <img src="images/pipe24.PNG" alt="">
+</div>
+<p>fe el msal l fat hoa 7t el request fe const p3d kda 3ml const tany 34an yy3ml pipe we map 34an ya5od el arra ps pdon edafat kan momken yo2f l8at hna ps hoa 3ml etnen pipes tanyen 34an yfltr el advanced amd begenner yb2a el fekra be bsata enk mt3ml4 subscribe a7fz el observable kolo fe variable we a3rdo be el asyn we lo 7pet t3ml ai operator a3mlha ,,, kol dh apl el signals hn4of p3d el signals el wd3 hb2a ezai</p>
+<p>lma ptst5dm observable we t3ml 3leh pipe enta kda ptrg3 observable t2dr t3ml 3leh subscribe we ta5od mno el data ao t5zn el observable kolo fe variable we t7to fe el template we el sync pipe hy3ml subscribe</p>
+<p>typ enta dlo2ty 3ndk advanced we begener y3ny to observables mst5dmhm fe el template be est5dam el asyn pipe el moshkla ly ht7sl en kda el request hytnfz mrten m3 kol subscribe 34an ytnfz mra wahda m3 kol el subscribers est5dm el <mark>shareReplay() operator</mark></p>
+<p>kda hn3ml t3del pset 3la el example ly fat const courses$ = http$.pipe(,shareReplay())</p>
+<p>nftrd 3ndk kaza observable kol wahed pyrg3 data we enta 3ayz tgm3 el response pta3hom kolhom 2alk fe el 7ala de tst5dm el <mark>concat() operator</mark></p>
+<p>nftrd 3ndk tlata observable we htst5dm m3ahom concat hybtdy y7sl subscribe 3la el obs rkm 1 ya5od mno el data we awel ma 7slo complete y3ml subscribe 3la el tany we lma y7slo complete yd5ol 3la el talet we hakaza lo observable mnhom ma7slo4 complete m4 hyd5ol 3la ly p3do p3d ma est5dmt el concat operator mfe4 data htzhr ela lma t3ml subscribe el image ly gaia htwd7 aktr</p>
+<p>hna est5d el builtin of observable 34an yst5dmo as a observable we fe el sora ly gaia kan 7atet tlata of p3d kda 8yer el of el awlania be interval 34an ysptlk en lo el observable m7slo4 complete m4 hyd5ol 3la el observable ly p3do</p>
+<div>
+  <img src="images/concatoperator.PNG" alt="">
+</div>
+<p>alwayes avoid neted subscribe</p>
+<p>ebtda yst5dm operator gded <mark>filter operator</mark> hyrg3lk data mn el observable 3ayz tfltrha we ta5od mnha data bona2n 3la shrt mo3n yb2a tst5dm el filter operator observable.pipe(filter(x => x%2===2))</p>
+<p>hoa hna 3ml msal 3la el form.valueChanges().pipe(filter(() => this.form.valid)).subscribe() hoa 3ayz y3ml auto save fe el form y3ny mogrd ma el user y3ml ai change fe el form y7sl request le el backend mn 8er ma el user ydos save</p>
+<p>fa est5dm el filter operator 34an el subscribe myt4t8l4 ela lma el form tkon valid</p>
+<p>typ kda kol ma el user yktp fe el form hy7sl http request we kol request m4 hystna ly aplo y5ls l2 kolo htnfz m3 p3do 2alk lo 3ayz t3aleg el moshkla de est5dm el concatMap el user hyktp mslan tlt mrat el concatmap ht3ml awel request we lma y5ls t3ml el tany we lma y5ls t3ml el talet el sora el gaia htwrek example </p>
+<p>yb2a el concatMap pts5dmha lma kon fe observabe byb3t data we kol mra ptst2pl data ht3ml observable tany ly hoa el http request sa3tha afdl 7l hoa el concatmap 34an zi ma 2olna ystna el request p3d kda y3ml ly p3do</p>
+<p>ai observable lazem t3mlo subscribe 34an b3tlk data lkn el observable ly fe concat map m4 m7tag t3mlo subscribe hoa by3ml  subscribe m3 nfso</p>
+<div>
+  <img src="images/concatmap.PNG" alt="">
+</div>
+<p>p3d kda ebtda ytklm 3n mergemap py2olk lo enta pthtm en el request el tany ystna el awlany y5ls yb2a est5dm concatmap lkn lo 3ayz el requests tetm m3 p3d est5dm mergemap</p>
+<p>el button l py3ml submit le el form bynady 3la request lo el user fdl ydos kaza mra el request hy7sl kaza mra 2alk fe operator hy7l el moshkla de , ezai ? lo est5dmt el concatMap hystna el request  el awel y5ls we nfz el tany y3ny lo dost 3la el button tmn mrat el request hytnfz 8 mrat we e7na m4 3ayzen kol el requestat de t7sl 2alk fe operator esmo <mark>exhaustMap()</mark> dh py4t8l ka el taly observable pyemet data we observable tany pyst2pl el data de we y3mlha transform el exhaustmap tol ma el observable el tany lesa m7slo4 complete bytgahl ai data gaia mn el observable el awlany we dh hyfdna en el user lma ydos kaza mra hytgahl kol el clicks l8ayet ma el request y5ls el example ka el taly observable awlany ly hoa fromEvent ly bnst5dmo 34an n3ml event 3la html tag we tany observable hoa el http request ly hy7sl be est5dam exhauesmap</p>
+<div>
+  <img src="images/exhaustmap.PNG" alt="">
+</div>
+<p>py2olk lo pt3ml request le el backend m3 kol keyup fe el search input kda ht3ml requesta kter m3 kol keyup el 7l enk tst5dm operator p3ml delay we tdelo el time pta3 el delay we t7teh tst5dm operator tany ymn3 el dublicat p3d kda tst5dm el operator ly ht3ml beh el http request we htst5dm <mark>switchmap</mark> 34an lo 7sl aktr mn request y3ml cancel le el requestat kolha we ysep a5r wahed we tofr requestsa</p>
+<div>
+  <img src="images/dublicat.PNG" alt="">
+</div>
+<p>handle error using <mark>catchError</mark> operator el operator dh pyreturn observable fa momken tst5dm throwError built in observable observable.pipe(catchEror(() => throwError('any error')))</p>
+<p>finalize(() => {}) finalize operator pytnfz lma y7sl error or complete </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>
