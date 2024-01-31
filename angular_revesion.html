@@ -1073,7 +1073,7 @@
                  <p>lo fe module lazy loadin yb2a forChild</p>
                  <p>ht7tag te install loader be yload filat el translation </p>
                  <p><mark>npm i @ngx-translate/http-loader --save</mark></p>
-                 <p>fe el app component ht7dr function ly be tload filat el translation</p>
+                 <p>fe el app module ht7dr function ly be tload filat el translation</p>
                  <p>el function de ptakhod parameter httpclient 3a4an t3rf tlod filat el trgma</p>
                  <p>el fucntion de htreturn translatehttploader a3mlo import we ptmrrlha el http</p>
                 <p>fe el for root ly enta lessa 3amlo ht7dd el loader ly htst5dmo be el shkl dh</p>
@@ -1491,8 +1491,8 @@
   <mark>unicast is the default behavior for any observable we made it from scrach</mark>
 </p>
 <p>el ml7oza ly fo2 de 3ltol py2olk en el observable ly bn3mlo from scrach el behavior ptao unicast</p>
-<p><mark>hot observables</mark> 4ph el multcast ,,, el data pttp3t mn el observable mra wahda ,,, nftrd enk 3mlt next 5ms mrat el subscribe el awlany hyst2pl 1 p3d kda 2 p3d kda 3 kol dh el subscribe el tany mtft74 we m4af4 1 , 2 ,3 p3d kda el subscribe el tany hyft7 we hyptdy y4of mn awel 4 , 5 we el subscribe el awlany kda kda etft7 mn bdry we hy4of prdo 4 , 5</p>
-<p><mark>cold observables</mark> lkn el cold de 4ph el unicast py2olk en el next we el pipe line pytnzo m3 kol el subscribes 3ks el hot pytnfz mra wahda</p>
+<p><mark>hot observables</mark> pyst2pl data 7ta lo m3ml4 subscribe</p>
+<p><mark>cold observables</mark>  lazem t3ml suscribe 34an tst2pl el data</p>
 <p>
   py2olk t2dr t3ml generec type le el obesrvable new observable< Car > hysa3dk tkt4f ai error mn el editor mn 8er ma tdtr t4of mn el browser 
 </p>
@@ -1554,7 +1554,7 @@
 </p>
 <p>
   py2olk lma tege t3ml subscribe 3la el activated route we dakhel el subscribe t3ml subscribe tany 3a4an t3ml getById (nested subscribe ) py2olk en dh m4 afdl 7aga  3a4an nftrd enta 3mlt request we get fe nfs el l7za 3mlt request tany m4 hyl8y el awlany we el etnen requests hytnfzo lkn  el a7sn tst5dm el switchmap operator
-  el switch map dh htp3tlo id we fe el pipe ht3ml el request typ lo p3tlo id tany apl ma e lrequest e; awel y5ls sa3etha haycancel el request el awel we kda btwfr w2t we requestat
+  el switch map dh htp3tlo id we fe el pipe ht3ml el request typ lo p3tlo id tany apl ma e lrequest el awel y5ls sa3etha haycancel el request el awel we kda btwfr w2t we requestat
 </p>
 <img src="images/switchmap.PNG" alt="">
 <p>
@@ -1652,8 +1652,10 @@
 <p>ht3ml import le shared module fe el app module we kman lo 3amel lazy loading module we m7tag 7aga mn el shared module yb2a t3ml import le shared module fe el lazy loading module we lazem t3ml export le ai 7aga fe el shared 34an t2dr tst5dmha fe ai 7ta t3mlha export fe array el epxorts</p>
 <p id="DependencyInjection"><mark>Dependency Injection</mark></p>
 <p>el dependency dh class py3tmd 3la class tany</p>
+<p>typ el class rkm wahed p3tmd 3la class rkm 2 fa ha5od mno instans be el shkl dh le x = new Rkm2()</p>
+<p>2alk lo class rkm wahed e3tmd 3la class rkm etnen be el shkl dh hywaghk moshkla ly hia en ai t3del hy7sl 3la class rkm etnen ht7tag tzod el t3del dh fe el class rkm wahed kman we dh m4 tre2a 3mlya fa ansp 7l enk t3ml inject le el class rkm etnen fe el class rkm wahed we be el taly ai change h7sl fe etnen hysm3 fe wahed </p>
 <p>el decorator ly esmo injectable ly pykon fe el services dh m3nah en el service de a2dr a3mlha inject fe ai component</p>
-<p>34an tstd3y service fe component lazme ykon leha provide lo mlha4 provide hyzhrlk error no provide el provide dh momken ykon fe el app module fe array el providers lkn dlo2ty m4 m7tag t7oto fe el provider mogrd ma t3ml service be el cli hyktp fe el decorator ly esmo injectable ly ogod fe el service hyktplk eno fe el root fa kda m4 m7tag t7otha fe el providers ht3mlha import 3ltol</p>
+<p>34an tstd3y service fe component lazme ykon leha provide lo mlha4 provide hyzhrlk error no provide el provide dh momken ykon fe el app module fe array el providers lkn dlo2ty m4 m7tag t7oto fe el provider mogrd ma t3ml service be el cli hyktp fe el decorator ly esmo injectable ly mogod fe el service hyktplk eno fe el root fa kda m4 m7tag t7otha fe el providers ht3mlha import 3ltol</p>
 <p>fe el klam 3n el inject 2alk t2dr t3ml inject le el title we t8yr el title pta3 el sf7a we kman inject le el meta we teef meta tags we t4el meta tags</p>
 <h2 id="standalone"><mark>Standalone Components</mark></h2>
 <p>we dont need to make module every time we need to create component</p>
@@ -1693,9 +1695,45 @@
 <p>t2dr t3ml generic tyype for signals <mark>x = signal< strin[] >nameOfSignal([])</mark></p>
 <p>lo el signal py7twy 3la array we 3ayz t3ml push le el arra pykon kda this.x.update(old => [...old,newItem]) lkn mynf34 t3ml old.push() el klam dh fe 16 m3rf4 fe 17 ynf3 n3ml push wlla l2 lma a3ml update le 17 hgrp</p>
 <p><mark>computed</mark> prdo pyt3mlha import mn angular core</p>
-<p>compute pta5od arrow function without argument ptst5dmha 34an trg3 value gdeda mo3tmda 3la value 2dema we el value el 2dema rag3a mn another signal  example 3ndk signal feh array of users ,, users = signal([]) we enta 3ayz t3rd el length pta3 el array ly rage3 mn el signal hna htst5dm el computed example length = compouted(() => this.users().length) ao mslan 3ndk signal feha array of products we kol object feh price we enta 3ayz tsp el total price le kol el objects htst5dm el computed 34an t3ml el lojeck dh we 5ly palk el computed pttnfz kol ma y7sl update le el signal ly dakhel el computed  </p>
+<p>compute pta5od arrow function without argument ptst5dmha 34an trg3 value gdeda mo3tmda 3la value 2dema we el value el 2dema rag3a mn another signal, we kol ma y7sl change fe el signal el computed hy4t8l ,,   example 3ndk signal feh array of users ,, users = signal([]) we enta 3ayz t3rd el length pta3 el array ly rage3 mn el signal hna htst5dm el computed example length = compouted(() => this.users().length) ao mslan 3ndk signal feha array of products we kol object feh price we enta 3ayz tsp el total price le kol el objects htst5dm el computed 34an t3ml el lojeck dh we 5ly palk el computed pttnfz kol ma y7sl update le el signal ly dakhel el computed  </p>
 <p><mark>we hna by2olk lma t3ml el signal and computed fe service el computed hy7s be el changes l pt7sl fe el signal aian kan mst5dmo fe anho component mn 8er el 7aga le est5dam observables or subjects</mark></p>
+<p>computed is read only y3n m2dr4 a3mlha update or set</p>
 <p><mark>effect</mark> prdo import mn angular core ptktpha fe el ngonint pta5od arrow function we el effect de pttnfz kol ma y7sl update le el signal ly htmrro fe el effect ngoninit() {effect(() => console.log(this.signalAbove()))}</p>
+<p><mark>signals with RxJS</mark></p>
+<p>ptbtdy ttklm 3n example be el rxjs p3d kda ht3mlo be el signals</p>
+<p>fe side bar el data pta3to btegy mn el backend  fe el service 3mlt varibale pysway http get request listOfData$= http.get() </p>
+<p>we fe el component 3mlt variable mn no3 observable el value pt3to ptsaw el variable l fe el service data$=this.service.listOfData$</p>
+<p>we fe el html 3rdt 3n tre2 el asyn pipe ngFor="item of data | async"</p>
+<p>tp 3azen nst5dm el signal fe el example ly fat ? fe el service ht3ml variable gded tst5dm feh toSignal method de wzftha t7wel el observable to signal 34an t2dr tst5dmmo fe el template </p>
+<p>tosignal pta5od awel parameter el observable tan parameter pta5od object of options t2dr t7ot fe el object dh el initial value 34an lo m7tt4 htp2a el intial value undefeind we dh momkn ydrp error lo pt3ml ngfor 3la undefend </p>
+<p>dataSig = toSignal(this.listOfData$,{initialValue:[]})</p>
+<p>toSignal pt3ml subscribe 3la el observable we kol ma el observable e emet data el signal hy7slo update be el data </p>
+<p>hteg fe el component we pdl ma kont 3amel variable m7tot fe el listOfData$ l2 ht7ot feh el toSignal l 3mlnaha </p>
+<p>data=this.service.dataSig we fe el template t4el el async we t3rd kda ngfor='item of data()'</p>
+<p>tp el side bar l bn3rd fe el data dh lma t3ml click 3la ai wahda fehom pyzhrlk content 3la el ymen goz2 mn el content dh gai mn el sideBarItem ly enta dost 3leh dh kda m3aya m4 m7tag agepo mn el server y3n nfs el esm l fe el sidebar h3rdo fe el content ly 3la el ymenn fa lma el user ydos 3la ai item mn el sidebar h5zn ly das 3leh fe signal esmo selectedValue,,  we fe goz2 tany mn el content ly hyzhr ymen el sidebar pygy mn el backend ly hoa array of films fa hia kant pt5zn el selected value fe behaviorSubject we 3amla pipe 3la el behavior p7es m3 kol change ngep el array of films mn el server ps hia ms7t el behaviorsubject we ht5zn el selectedValue fe Signal</p>
+<p>yb2a e7na m7tagen kol ma y7sl change le el selectedValueSignal n3ml request dh py7sl 3n tre2 el toObservable() 5zno fe variable esmo films$ mslan,,  el toObservable() method  pta5od signal we a3ml 3leha pipe 34an tgep el array of films 3n tre2 el swetch map operator,, ra2e3 gdan 3ayz b2a a7wel el arrayOfFilms dh le signal 34an a3rd el signal fe el template h7welha le signal 3n tre2 el toSignal() we el t7wel dh bytm kol ma el fims$ 7slo change</p>
+<p>hl5slk ly fat dh fe 5twat</p>
+<p>1- variable contain http get request</p>
+<p>sideBarData$ = this.http.get('')</p>
+<p>2- hst5dm toSignal method 34an a7wel el observable ly rage3 mn el get request le signal</p>
+<p>sideBarDataSig = toSignal(this.sideBarData$ ,{intialValue:[]})</p>
+<p>3- htro7 fe el sideBarComponent t3rd el sideBarDataSig be el ngFor </p>
+<p>ngFor='item of service.sideBarDataSig()'</p>
+<p>4- kda 3rd el data pta3et el sidebar a3ml click event 3la el sidebar items 34an kol ma ydos 3la item hn3rd content 3la el ymen, el content ly 3la el ymen hykon Name we dh hn5zno fe signal el name dh ana 5dto mn el sideBarItem we m3 kol change py7sl 3la el signal dh hgep aray of films htt3rd 3la el ymen prdo pgep el films de bedlalet el name ly el user das 3leh</p>
+<p>5- fe el service variable 4al el selectedValue,, selectedValue = signal('')</p>
+<p>onSideBaritemClick(name) {this.service.selectedValue.set(name)}</p>
+<p>6- 3ayz ara2ep el change ly pt7sl 3la el selectedValue 34an agep el films</p>
+<p>fe el service films$ = toObservable(this.selectedValue).pipe(swetchmap => http.get())</p>
+<p>fe el service varibale pyra2ep el films$ 34an kol ma y7slha change a7welha le signal we a3rdha fe el template</p>
+<p>7- fe el service films = toSignal(this.films$,{intialValue:[]})</p>
+<p>faker el data pta3et el side bar kona bngbha eza ,, t2dr kman t3ml 7sap el error be el shkl dh</p>
+<div>
+  <img src="images/catchsignal.PNG">
+</div>
+<p><mark>el 5olasa </mark></p>
+<p>lo pt3ml http request est5dm toSignal 34an t7wel el http request le signal we t3rf t3rdha fe el template as a signal</p>
+<p>lo 3ndk signal 3ayz kol ma y7slo change t3ml request 34an tgep data mn el server by2a t3ml var gded t7wel feh el signal dh le observable 3n tre2 toObservable we t3ml var tany t7wel feh el observable le signal 34an t3rf t3rd el data de as a signal </p>
+<p>t2dr tstpdl el behavior subject be computed fe p3d el 7alat</p>
 
 
 
@@ -1757,7 +1795,7 @@
 <p>3ayz t3ml build ao t3ml component ao ai 7aga lazem fe a5r el command tktp esm el project --porject=projectname eexample <mark>ng g c compName --project=projectName</mark></p>
 <p id="aot"><mark>JIT vs AOT</mark></p>
 <p>mbd2yan el aot is the default from vesion 9 we t2dr tl8eh mn angular json mn object esmo development t7ot aot:false m4 ht7tag tp3an t3ml kda</p>
-<p>jit e5tsar just in time tp3an el browser m4 pyfhm el syntax pta3et angular wla pyfhm javascript fa el jit py3ml compile le kol dh fe el browser lkn AOT ly hia e5tsar le a head of time py7sl compile le kol 7aga we ytp3t el js le el browser gahez kda el dnia asr3 34an m7tet4 compile fe el browser we kman 7gm el file a2l </p>
+<p>jit e5tsar just in time tp3an el browser m4 pyfhm el syntax pta3et angular wla pyfhm typescript fa el jit py3ml compile le kol dh fe el browser lkn AOT ly hia e5tsar le a head of time py7sl compile le kol 7aga we ytp3t el js le el browser gahez kda el dnia asr3 34an m7tet4 compile fe el browser we kman 7gm el file a2l </p>
 <p>tany myza en zi ma 2olna pt3ml compile apl ma tetl3 3la el browser fa dh y5lek tkt4f el error we enta ptktp el code y3ny lo ptnady 3la method m4 mogoda htla2y el termnal pyzhrlk el error lkn jit ptft7 el browser p3d kda yzhr el error fa aot wfr 3lek </p>
 <p id="updates"><mark>Updates</mark></p>
 <p>de el updates bshkl 3am ps htla2y section for each update</p>

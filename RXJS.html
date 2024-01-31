@@ -36,7 +36,7 @@
   <p>obs$.subscribe((res)=>{},(err)=>{},(complete)=>{})</p>
   <p>py2olk lo htst5dm obsrvable we 3mlt 3leh subscribe el subscribe dh hyfdl 4al we hy3ml bad performance yb2a lazem t3ml unsubsribe lma t5rog mn el component let x:subscribtion = http.get() ngOnDestroy(this.x.unsubcribe())</p>
   <p><mark>subjects</mark></p>
-  <p>nftrd enta 3amel array fe servece fadia fe el bdaia we fe el app component btnady 3la api ptgep data we fe el products component ht3rd el data ly fe el service be el ngfor fe el bdaya htkon fadia 34an el request lesa m5ls4 lkn lo 3mlt el data behaviorsubject ht2dr t3ml 3leh subscribe 34an ystna el data lma tegy</p>
+  <p>nftrd enta 3amel array fe servece fadia fe el bdaia we fe el app component btnady 3la api ptgep data we fe el products component ht3rd el data ly fe el service be el ngfor fe el bdaya htkon fadia 34an el request lesa m5ls4 lkn lo 3mlt el data behaviorsubject ht2dr t3ml 3leh subscribe 34an ystna el data lma tegy 7ta lo el html h7s be el data lma tegy mn 8er behaviorsubject enta momken tb2a 3ayz tfltr el data apl ma t3rdha fa htstna el data ly gaia mn el behavior subject 34an t3ml el lojec pta3k</p>
   <p>py2olk el subjects observer and observable fe nfs el w2t y3ny t2dr t3ml next complete error we fe nfs el w2t t3ml 3leh subscribe</p>
   <p>py2olk el obsrvables pt4t8l <mark>unicast</mark> lkn el subjects pt4t8l <mark>multi cast</mark></p>
   <p>tp eh el fr2 ben el etnen el fr2 en el unicast lo 3mlt observable we 3mlt 3leh subscribe kaza mra el observable hytnfz p3dd mrat el subscribe el next hytnfz kaza mra el pipe line hytnfz kaza mra lkn el multi cast mo5tlf awel subscribe pyst2pl el data lkn tany subscribe 3la ma ybd2 y3ml listen 3la el data hyfkd value example lo p3ml next kol 34r swany awel subscribe hytp3 1 , 2 , 3 lkn tany subscribe 3la ma y4t8l momken yfkd awel kam value we ybd2 ytp3 mn 4  lkn stephen 2aaaal en el subjects lo es5dmt m3aha pipe line htt7wl mn multicast le unicast</p>
@@ -46,16 +46,22 @@
   <p>py2olk el subject hot by defalut bt emit values 7ta lo mfe4 7d 3amel 3leha subscribe hot kman m3naha en el next py7sl fawran we 3la ma el subscribe y7sl momkn yfoto el value ly gaia mn el next ,,,,,  we kman multicast by default btemit mra wahda we el pipe line py4t8l mra wahda</p>
   <p>ps lo 3mlt pipe 3la el subjects htrg3 observable cold and unicast ,,, hna fe 7aga tania mohma lo 3mlt variable mn no3 subject we 3mlt pipe 3la el variable dh hydrp error 34an el pipe 3la el subjects pyolha observale 3ady fa ezay enta 3amel el type subject we hoa et7wel observable stephin 3ml 7l le el moshkla de fe el str ly gai</p>
   <p>ht3ml variable nm no3 subject we variabe tany mn no3 observable kda one:Subject< number > ; two: Observable < any >; this.two= this.one.pipe();;; we kda 7let el moshkla </p>
+  <p><mark>plan subject</mark></p>
+  <p>plan subject ly hoa kda let x = new Subject()</p>
+  <p>py2olk el subjects pshkl 3am observer and observable fe nfs el w2t el subject t2dr t3ml mno next error complete mn bra el subject m4 mn goa zi el observer</p>
+  <p>el plan subject mfho4 memory y3ny awel subscribe hyst2pl el data lkn lo 3mlt settimeout we 7tet fe el settimeout dh el subscribe el tany we et25rt shoia fe el subscribe el tany m4 hyst2pl 7aga lkn el behavior subject pyst2pl dayman a7ds value</p>
+
   <p>
-  <p>el plan subject mfho4 memory y3ny awel subscribe hyst2pl el data lkn lo 3mlt settimeout we et25rt shoia fe el subscribe el tany m4 hyst2pl 7aga lkn el behavior subject pyst2pl dayman a7ds value</p>
+
     <mark>Async subject</mark>   <mark>behavior subject</mark>   <mark>replay subject</mark>
   </p>
   <p>el tlata zi el subject pzpt wa lkn kol wahed fehom 3ndo meza zyada</p>
   <p>
     py2olk el   <mark>Async subject</mark> m4 hay emit any value ela lma t3mlo complete we lo 3mlt next aktr mn mra hyst2pl a5r value fkt py2olk nadrn ma hatst5dm el async subject
   </p>
+  <p style="background:red"> important notice in the next line about getValue Method</p>
   <p>
-    <mark>behavior subject</mark> pyakhod intial value we pyst2pl a7ds value lma t3ml 3leh subscribe
+    <mark>behavior subject</mark> pyakhod intial value we pyst2pl a7ds value lma t3ml 3leh subscribe lo 3az ta5od a5r value fe el behavior subject 34an t3dl 3leha ast5dm <mark>getValue</mark> method x = newBehaviorSubject('') ; y = x.getValue() ; a3ml fe el y ai t3del enta 3ayzo p3d kda a3ml next ,,, x.next(y)
   </p>
   <p>
     <mark>replay subject</mark>  pyst2pl kol el values m4 el a7ds  lma t3ml 3leh subscribe
@@ -120,11 +126,12 @@
 </div>
 <p>handle error using <mark>catchError</mark> operator el operator dh pyreturn observable fa momken tst5dm throwError built in observable observable.pipe(catchEror(() => throwError('any error')))</p>
 <p>finalize(() => {}) finalize operator pytnfz lma y7sl error or complete </p>
-
-
-
-
-
+<p>ana fe el 3ad p3ml el request fe el service we a3ml 3leh subscribe fe el component ho py3ml el request fe el service lkn fe el component m4 p3ml subscribe el best practise enk t7ot el obserbale kolo fe variable 3ndk fe el component kda this.products = this.service.getProducts(); we t3rdo fe el template be el async pipe type lo 3ayz t3ml ai lojec 3la el data ly rag3a filter mslan a3mlo be el pipe  we el pipe hytnfz m3 kol next t7sl mn el service this.products.pipe() </p>
+<p>=================</p>
+<p><mark>retry()</mark></p>
+<p>ptst5dmo fe el pipe line pt2pl rkm lo edteo rkm 2 mslan yb2a kda pt2olo a3ml retry mrten lo edtelo 3 yb2a 3 we hakaza tp3an htnfz lma ysl error k2nk pt2olo nfz el observable mra tania example obs.pipe(map(() => throw new error('')),retry(2))</p>
+<p><mark>Hot and Cold</mark></p>
+<p>cold observable lazem subscibe 34an tgep el data el hot pp3t data mn 8er subscribe y3ny lo et25rt fe el subsribe be el settimeout hfotk data</p>
 
 
 
