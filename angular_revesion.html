@@ -19,6 +19,9 @@
   img {
     max-width: 100%;
   }
+  a {
+    color:white
+  }
   .nav a {
     background: white;
     color: #4a7db1;
@@ -185,10 +188,13 @@
           kol component pykon leh <mark>sellector</mark> mslan esmo < home> we m4 hy4t8l el component dh ela lma tstd3y
             el sellector dh <br>
             lma std3y el elsellector hytshal we yt7t mkano code el html,css,ts<br></li>
+          <li>
+            lo 48al <mark>standalone</mark> we htnady 3la selector pta3 component yb2a lazem t3ml import le el child component fe array el imports ly mogod fe ts el parent component
+          </li>
         <li> fe 7aga mohma awi esmha <mark> root component</mark> dh el ap pta3 kol el components ly mogoden<br>
           component el root pykon leh mlf html,css,ts prdo >>>> mlf el html pta3 elroot ptstd3y fe kol el sellectors
           pto3 el compoenet el tanyen<br>
-          component el root pykon leh sellector prdo esmo<br> <mark>app-root</mark><br></li>
+          component el root pykon leh sellector prdo esmo <mark>app-root</mark><br></li>
         <li>gowa folder el <mark>src</mark> pykon fe folder esmo <mark>app</mark> >>> app dh gowa kol el components</li>
         <li>htla2y component el root esmo <mark>app.component.html</mark> we hakaza le ts we html<br></li>
         <li>fe mlf esmo <mark>index.html</mark> gwa el src dh mpyt7tsh feh 8er el root sellector<br>
@@ -209,7 +215,7 @@
           components kolha
           we asamy el pipe we el directives
           <br></li>
-        <li>tany array esmo <mark>imports</mark> pt7ot feh kol el 7agat ly enta 3mltlha import</li>
+        <li>tany array esmo <mark>imports</mark> ptimport feh ai module tany</li>
         <li>array el <mark>proveders</mark> ms2ol 3n el serves ly el project pt3mlha</li>
         <li>y3ne eh servise ??
           el service de 7aga p7otha fe array el providers 3a4an kol el component y3rfo yt3amlo m3aha zi mlf el json kda
@@ -281,6 +287,7 @@
         lo 3ayez a3rd value el variable fe sf7et el html p3ml kda < h1> {{esm elvariable}} < /h1> ao tst3y function ao tgm3 rkmen<br>
         we dh esmo <mark>interpolation</mark>
       </p>
+      <p>fe directive esmo <mark>ngNonBindable</mark> lo et7t fe html tag el binding m4 hytnfz we hy7ot esm el variable mkan el interbolation example &lt;p ngNonBindable&gt;{ { varableName } }&lt;/p&gt;</p>
           <p>t2dr kman t7ot method btreturn value {{ getValue() }}</p>
           <p><maark>safe navigation operator</maark> ly hia el 3lama de ? faydtha enha ptt4ek el null and undefeiend y3ny lo 3ndk object esmy parent we get tst5dm parent.name lo mfesh name hydrp error t2dr tst5dm parent?.name 34an lo m4 mogod mydrp4</p>
           <p>lo 3ayz tst5dm type any fe el html nftrd 3ndk property fe el ts emsha item {{$any(item).name}}</p>
@@ -366,6 +373,7 @@
           <p>asamy el Structural Directives be tbd2 be <mark>*ng</mark></p>
           <p>el ngma de * syntax sugar y3ny pdl ma tktp code kper el angular a5tsrtholk fe ngma *</p>
           <p>you can not use more than one directive with * in the same tag</p>
+          <p>lo 48al standalone we htst5dm ngif lazem t3ml import leha fe el component pt3ml import le NGIF</p>
           <p> <mark>*ngIf</mark> de lo rg3t true pt3ml display block le el element lo rg3t false ht3ml display none<br>
             pttktp ezai >>> < h1 *ngIf="varName">
               < /h1> </p> <p>we a2dr ast5dm not ly hya de ! < h1 *ngIf="!varName">
@@ -384,7 +392,8 @@
                 el *ngFor esmha index we de ptgplk el index pta3 el array ptt3ml kda</p>
           <p>*ngFor="let cors of corses;let k = index"</p>
           <p>3ndk 8er el index , first,last,even,odd y3ny el index frdy wlla zogy</p>
-          <p>nftrd enta pt3ml ngfor 3la array we htdef item gded le el array angular fe el 7ala de pthd el dom kollo we tpneh mn gded type e7na 3ayzen angular tbny el item el gded ps yb2a tst5dm 7aga esmha trackby bt3ml  method fe el component trackMethod(index,student){return student.id} < p *ngFor="student of students;let i = index;trackBy:trackMethod "> t2dr t3ml track be el index ao be el item id </p>
+          <p>nftrd enta pt3ml ngfor 3la array we htdef item gded le el array angular fe el 7ala de pthd el dom kollo we tpneh mn gded type e7na 3ayzen angular tbny el item el gded ps yb2a tst5dm 7aga esmha trackby bt3ml  method fe el component trackMethod(index,student){return student.id} < p *ngFor="student of students;let i = index;trackBy:trackMethod "> t2dr t3ml track be el index ao be el item id mogrd ma tktp esm el method fe el html mn 8er akwas aktp esmha fe el ts tlak2y hykon feha 2 parameters el index and el item trackMethod(index,item) {}</p>
+          <p>fe v17 mst5dmt4 trackby we 3ady py3ml render le el item el gded ps ,, m4 pyhd we ybny</p>
           <mark>Attribute Directives :</mark>
           <mark>style directive or ngStyle</mark>
           <p>kona pnst5dm style binding 3a4an lo el shrt et722 ndef style mo3yn</p>
@@ -421,7 +430,7 @@
             y7s be el t8er a3ml function set zi el sora we a3ml button by8er kemet el mot8er 3a4an tt2kd en set
             bt5ly el directive y7s beel t8er</p>
           <img src="images/set.PNG" alt="">
-          <p>fe directive esmo <mark>ngNonBindable</mark> lo et7t fe html tag el binding m4 hytnfz we hy7ot esm el variable mkan el interbolation example &lt;p ngNonBindable&gt;{ { varableName } }&lt;/p&gt;</p>
+         
           <p id="host"><mark>Host Listener</mark></p>
           <p>nftrd enta 3ayz t3ml event click mslan ao ai event 3la el html tag ly htstd3y feh el directive ptst5dm 7aga esmha hostlistner ptst5dmha goa el directive</p>
           <p>dh event py7sl lma te click 3la el component ao el directive pt7dd esm el event we esm el function we bt3ml import
@@ -629,6 +638,12 @@
 <p>we dh msal 3la el rsolver we ezai trpto be array el routing</p>
 <img src="images/resolver1.PNG"  alt=""> <br>
 <img src="images/resolver.PNG"  alt=""> <br>
+<p>
+  ly et8yer fe version 17  en el resolver b2t function t2dr t3ml inject le service 3n tre2 inject method
+</p>
+<p>
+  <a href="#resolver2">Resolver Example</a>
+</p>
 <p><mark>LazyLoading</mark></p>
 <p>lma el site pytft7 pytm t7mel kol el application a7na hn2sm el app modules p7es lma ytft7 el site componenets mo3yna hya ly tt7ml we pa2y el modules tt7ml lma el user ynady 3leha</p>
 <p>htptdy t3ml module we ykon m3ah el routing el 5as beh</p>
@@ -639,6 +654,7 @@
 <p>
   <mark>lazy loading</mark> kol module pytm t7melo lma tnady 3leh <mark>eager loading</mark> kol el modules ptt7ml mra wa7da mogrd ma el application ytft7
 </p>
+<p><a href="#lazyinstandalone"><mark>Lazy loading in standalone</mark></a></p>
 <p><mark>preLoading Strategy</mark></p>
 <p>dh ptst5dmo m3 el lazy loding ly py7sl en el 7aga ly ptnady 3leha fe el app routing be el tre2a el 3adia mn 8er loadChildren y3ny htt7ml fe el bdaia p3d kda pa2y el lazy loading modules hyt7ml y3ny msla 3ndk tlala lazy module we 3ndk el home page fe el pdaia el home ps htt7ml p3d kda el tlala modules dh hyfedk en el start pta3tk tp2a sre3a we ptst5dm el klam dh lo enta mot2k en el user hyft7 mo3zm el sf7at kda lma tstd3y ai module m4 hy7sl http request 34an kolo et7ml </p>
 <p>kol ly ht3ml enk tzod el property ly fe el sora ly gaia</p>
@@ -723,6 +739,9 @@
                 <p>fe pipe gahez we pipe enta pt3mlo</p>
                 <p>t2dr tktp el pipe goa interpoation {{}}</p>
                 <p>you can use pipes anywhere in template t2dr tst5dm el pips fe ai mkan fe al html fe ngif fe ngfor , directives wa ela a5ro</p>
+                <p>
+                  fe el standalone ai built in pipe lazem t3mlha import fe el component
+                </p>
                 <p>fe uppercase we lowercase we dol m3rof mohmthom fe kman titlecase we de mohmtha capitalaize < p>
                     {{variable | titlecase }} < /p> </p> <p>fe pipe esmo slice pyakhod etnen parameter py2t3 el string
                       mn el pdaya we el nhaia ly enta pt7ddha </p>
@@ -754,6 +773,7 @@
                   <img src="images/asyncpipe.PNG" alt="">
                 </div>
                 <h1><mark>custom pipe</mark></h1>
+                <p>fe el standalone a3ml import le el pipe fe el component</p>
                 <p>ezai p2a a3ml pip be edy <mark>ng g p --skipTests</mark></p>
                 <p>lo ast5dmt el pipe 3la array ao object we 7sl t8er fe el array ao el object <br>
                   el pipe m4 hy7s b el t8yer a5leh y7s ezai fe mlf el pipe t7t el name ht3ml kda <br>
@@ -820,6 +840,7 @@
                 <mark>formControlName="esm el property ly fe el object"</mark><br>
                 fe event khas be el form esmo <mark>(ngsubmit)="funname()"</mark> y3ny lma ados submit nfz el function
                 de<br>
+                nusubmit dh output decorator <br/>
                 fe 7aga fe el form esmha <mark>controls</mark> de pt4el el inputs pta3et el form<br>
                 <mark>console.log(esm el form.controls.inputName.value)</mark> kda enta ptgep el value<br>
                 fe tre2a tania 3a4an a3rd el inputs<br>
@@ -828,7 +849,7 @@
                 validators.required ,,,  validators.email ,,,  validators.min() <br>
                 lo aktr mn validators 7otohom fe arrray <br>
                 lo 3ayez t3ml validation le el form lazem te import class dh validators fe el ts pta3 component el form
-                <mark>Validators</mark><br>
+                <mark>Validators</mark>
                 gmp el form group we el form controls<br>
                 pt3ml goa el alert *ngIf 3a4an lo fe error el alert yzhr\<br>
                 touched y3ny el input etlms wla l2<br>
@@ -1047,6 +1068,25 @@
                   <p>we tege fe el service ly pt3ml httpRequest tptdy t catch el error zi el sora yb2a kda m3 kol request lo 7sl error hthndlo</p>
                   <img src="images/errorHandling.PNG"  alt=""> <br>
                   <img src="images/errorHand.PNG"  alt=""> <br>
+                  <p>
+                    <mark>http requests in angular 17</mark>
+                  </p>
+                  <p>mp2a4 fe t3amol m3 el httpclient module zi el awel</p>
+                  <p>
+                    fe el app.config.ts ht7ot dh fe le providers <mark>provideHttpClient()</mark> we lo 48al be el modules t2dr t7ot dh prdo provideHttpClient(), fe el app module fe array el providers
+                  </p>
+                  <p>py2olk p3d kda a3ml import le httpClient fe ai service or component</p>
+                  <p>provideHttpClient() pt2pl mgmo3a mn el options</p>
+                  <p>awel option :</p>
+                  <div>
+                    <img src="images/withfetch.PNG">
+                  </div>
+                  <p>
+                     tany option <mark> withInterceptors([array of interceptors])</mark> p5lek tt3amel m3 el interceptors
+                  </p>
+                  <p>pt3ml ng g interceptors test we tpaseha le el array fe el str ly fo2 dh 3ltol</p>
+                  <p>p3d kda e3ml el token and error interceptors be nfs el tre2a el 2dema 3ady</p>
+                  <p><mark>DI-based interceptors</mark> de el interceptors be el tre2a el 2dema ly hia el interceptor ykon class we angular dev ptrecommend DI-based interceptors afdl mn  de withInterceptors([array of interceptors])</p>
                   <h1 id="interc"><mark>interceptors</mark></h1>
                   <p>tany parameter fe function el get t2dr tp3t ai 7aga fe el header pta3 el api be el shkl dh </p>
                   <img src="images/header.PNG"><br>
@@ -1557,7 +1597,7 @@
   el switch map dh htp3tlo id we fe el pipe ht3ml el request typ lo p3tlo id tany apl ma e lrequest el awel y5ls sa3etha haycancel el request el awel we kda btwfr w2t we requestat
 </p>
 <img src="images/switchmap.PNG" alt="">
-<p>
+<p id="resolver2">
   hytklm 3n el resolver we enha pt5ly el page mttft74 ela lma el data tegy mn el server
 </p>
 <p>
@@ -1675,7 +1715,7 @@
 <p>py2olk t2dr t7ot el services fe el decorator pta3 ai component fe property esmha providers ps kda kol component hyp2a 3ndo nos5 mo5tlfa mn nfs el service we el tre2a de mn import el service 2dema aslan , typ lo 3ayz kol el components t4of nfs el instance mn el service  ? yb2a tktp fe el service provide in root ao t7ot el service fe el providers fe al pp modules  ,type m3 el standalone components mfe4 app modules yb2a t7ot el services fe file el main js kda bootstrapApplicaton(AppComponent,{providers:[serviceName]}) ps enta m4 ht3ml kda fe el standalone components htktfy be el provide in root </p>
 <p>el routing fe el standalone project </p>
 <p>p3d ma ms7t el app module lazem angular tp2a 3arfa 3n el routing fa ht3ml import le el routermodule fe el app component we el main js file we kol dh hyt3ml lo7do fe version 17</p>
-<p>lazyloading in standalone components</p>
+<p id="lazyinstandalone"><mark>lazyloading in standalone components</mark></p>
 <p>kona el awel pn3ml lazyloading le modules t2dr dlo2ty t3ml lazyloading le components kda</p>
 <p>{path:'anypath',loadComponent:() => import('./about/about.componnent').then(c => c.aboutComponent) }</p>
 <p>tp kda 3mlna lazyloading le component wahed lo 3ayzen p2a lazyloading le kaza component m3 p3d ? m4 mtagen nothom fe module zi zman hn3ml eh ? htg3m el cmponents fe folder we tzod m3ahom file le el routing 8alpan el file dh hyt3ml lew7do be el cli aw ab2a 4of maxmilian 3mlo ezai </p>
@@ -1688,7 +1728,7 @@
 <p>el tre2a el 2dema fe change detection kan el update py7sl automatic lkn with signals enta ly ht2ol le angular t3ml update emta 3n tre2 el signals</p>
 <p>kda performance afdl bkter with signals</p>
 <p>ezai nst5dm el signals  ? awlan a3mlha import mn angular core sanian a3ml propert fe el component we el value pta3tha signal we lazem el signal ya5od initial value x = signal(0) kda angular ht3rf en fe update 7sl fe el signal de</p>
-<p>tp ezai a3ml update le el value pta3et el signal  ? method esmha update pta5od arrow function el parameter pta3ha 3opara 3n el old value x.update(oldValue => oldValue++)</p>
+<p>tp ezai a3ml update le el value pta3et el signal bona2n 3la el old value  ? method esmha update pta5od arrow function el parameter pta3ha 3opara 3n el old value x.update(oldValue => oldValue++)</p>
 <p>ezai n3rd el value fe el template  ? ptnady 3la el property k2nha function kda {{x()}}</p>
 <p>lo 3ayz t3ml update le el signal value mn 8er ma tst5dm el old value est5dm el set 3ltol this.x.set(5)</p>
 <p>we t2dr kman tst5dm el value el 2dema m3 el set kda this.x.set(this,x() + 5) </p>
@@ -1754,6 +1794,27 @@
 <p>py2olk fe el server.ts file t2dr tktp code backend we t3ml project full stack de meza ptofrhalk angular universal</p>
 <p>py2olk lma tege trf3 angular universal app lazem a hosting provider that support a server side rendring search for nodejs hosting providers htla2y kter,,, lma tegy trf3 htrf3 folder el dist and angular json and package json pa2y el files and folders m4 htrf3hom </p>
 <p>py2olk matst5dm4 ai code pytnfz fe el broswer zi mslan window.alert 34an el code hytnfz fe el server we el server m4 hyfhm el el window we el dnia pta3et el browser ps t2dr t3ml check en lo filat el js etmlt nst5dm el window we local storage we ai 7aga  </p>
+<p>localstorage and window and document dol py4t8lo 3la el browser flma tnad 3lehom 3la el server lma t4t8l ssr hydrp error m3ak fe  tre2ten le 7l el errors de enk t3ml if condition pttnfz fe 7alet enk fe el browser ps ,, 34an mydrp4 error m3ak zi el sora el gaia</p>
+<div>
+  <img src="images/platform.PNG" alt="">
+</div>
+<p>ya ema thndl el 7agat ly leha 3laka be el broser fe file el server.ts  kda hy8neek 3n enk kol shoia t3ml if condition</p>
+<p>34an thndl el local storage ptnzl pacakge el awel <mark>npm i localstorage-polyfill --save</mark></p>
+<p>we htnzl package tania thndl el window and document <mark>npm i domino --save</mark></p>
+<p>htro7 le file el server.ts tdef el code dh </p>
+<p>import 'localstorage-polyfill';</p>
+<p>  // add window to node
+  const domino = require('domino');
+  const win = domino.createWindow(indexHtml);
+  // mock
+  global.window = win;
+  global.document = win.document;
+  global.navigator = win.navigator;
+
+  global.localStorage = localStorage;</p>
+ <p>htla2 el code mktop hna https://github.com/MohhamedHassan/eltimes/blob/main/server.ts</p>
+ <p>universal with translate</p>
+ <p>hyzhrlk error empty selector el 7l pta3o fe file server.ts tdef dh inlineCriticalCss: false, t7t dh  bootstrap: AppServerModule,</p>
 <p>we el sora ly gaya ptwd7 el updates fe angular universal fe angular 17</p>
 <div>
   <img src="images/171.jpg" alt="">
@@ -1761,6 +1822,7 @@
 <div>
   <img src="images/172.jpg" alt="">
 </div>
+
 <p><mark>SSR angular version 17</mark></p>
 <p>kol el commands el 5asa be el ssr htla2yha fe <mark>pacakge.json</mark> </p>
 <p>zi ma mktop fe el sora angular universal b2a esmha angular SSR we t2dr tnzl ssr we enta pt3ml project gded <mark>ng new app-name --ssr</mark> we lo nset --ssr hoa hys2lk 3ayz css or scss p3d kda hys2lk 3ayz ssr wlla l2 we lo dost l2 we 7pet tnzlha p3d kda dh el command pta3ha <mark>ng add @angular/ssr</mark></p>
@@ -1769,9 +1831,14 @@
 <p>p3d ma 3mlt install le ssr htla2y fe el main.ts fe el providers provideClientHydration() we fe el main.server.ts htla2y prdo etdaf provideServerRendering</p>
 <p>py2olk 3ndk 2 moods fe el serve project production mood we development mood el dev mood dh el tpee3y ly pt4t8l peh we lo 7pet t3ml test 3la el production mood prdo mota7 el option dh</p>
 <p>dh el command pta3 el dev mood <mark>npm run dev:ssr</mark> lo 3ayz tgrp el production mood pt3ml build el awel p3d kda serve be el shkl dh  <mark>1- npm run build:ssr</mark> <mark>2- npm run serve:ssr</mark></p>
-<p><mark>Hdration</mark></p>
+<p>
+   fe angular 17 lma tegy trun project ssr m4 m7tag 8er el command dh ng s -o lkn older than 17 command mo5tlf ptgepo mn package . json 
+</p>
+<p><mark>Hydration</mark></p>
 <p>el tpe3y fe el ssr apl el hydration en el content p7slo render mn el server we lo dost 3la ai link hyro7 y3ml request 34an ygep el content pta3 el link ly enta dost 3leh kol dh p7sl l8aet ma el js files slha download awel ma el js files ynzlo py7sl render tan le el sf7a 3n tre2 el js files gt el hydration lt el moshkla de pdl ma n3ml render mrten l2 hyb2a fe comunication between server and client b7es ly et3mlo render myt3mlo4 render tany</p>
 <p>fe el main.ts  provideClientHydration() el method de hia ly ptf3l el hydration lo 4ltha htl8y el hydration 8alpan fe el versions ly gaia htp2a mogoda el method de by defalut lkn dlo2ty to7otha bnfsk</p>
+<p>lo 7zft el option dh el ssr hyfdl 48al 3ady provideClientHydration() </p>
+<p>fe 7aga fe el hydration esmha skiphydration t2dr t3mlha fe ai component faydtha en lo enta mst5dm dom methods fe component mo3yn hydrp error lkn lma t3ml skiphydration m4 hydrp</p>
 <p><mark>Pre Rendering</mark></p>
 <p>el tpe3y fe el ssr enk ptgep el content pta3 el page ly el user fat7ha ptgepha mn el server 3n tre2 <mark>node js</mark>  we lo el user das 3la ai link pta3 sf7a tania el hy7sl request tan le el server 34an ngep el sf7a ly el user das 3leha kol dh py7sl l8ayt ma el js files y7slha download p3d kda 5las m4 hn3ml requesat tany lma n7p nro7 le ai page hnrg3 single page application tany kol dh el behavior el tpe3y le el ssr typ eh hoa el prerender ? el prerender m4 hn7tag n3ml requestat 34an ngep pages l2 lma bn3mk build bytcret static folder le kol Route we kol ma tro7 le sf7a hynady 3la el static folders dol</p>
 <p>34an tst5dm el pre rendering awel 7aga trun el command dh <mark>npm run prerender</mark>  kda enta 3mlt buid btre2et el prerender b3d kda t3ml run <mark>npm run serve:ssr</mark> lo ft7t el dist  ,, fe folder el browser htla2y folder le kol ROUTE 3ndk kol folder feh index.html we t7t el foldrat de htla2y index.html tany dh 5as be el root y3ny lo el user ktp el url bta3 el moke3 mn 8er ai routes kda msln www.test.com mfe4 ai slash </p>
@@ -1781,10 +1848,14 @@
 <p>bybtdy ytklm 3n el meta tags and title of the page ht3ml inject fe el constructor le el title and meta 34an t3ml dynamic title and meta tags for each page py2olk zman el search engin pta3 kol browser kan py4of el title and meta tags ly fe index.html we m4 py4of el title we el meta tag ly enta [tdefhom be el constructor lkn dlo2ty mo3zm el browsers pt4of ly enta ptdefhom </p>
 <p>lma tdef meta tags we title fe el constructor hybano fe el console lkn m4 hybano fe view page source lkn lo ptst5dm el ssr hybano kman fe el view page source</p>
 <p>py2olk lma tegy tdef meta tag mslan description hytkrr m3ak kaza meta description el 7l enk t3ml update le el meta description lkn mt3ml4 ADD</p>
-
-
-
-
+<p><mark>video py4r7 el fr2 ben ssr , csr , ssg</mark></p>
+<p>ssr => server side rendering</p>
+<p>pykon fe data base feha data el backend pynady 3la el data we y7otha fe file html y7ot el data fe el html tags we lma el user yft7 el browser hy7sl request el response pta3o 3opara 3n html file we feh el data gahza</p>
+<p>cls => client side rendering </p>
+<p>lkn el client side rendering pyrg3lk html file we lma el html file ywsl le el browser rl front py3ml http requests 34an yfetch el data mn el database</p>
+<p>py2olk lo fe data kter yofdl tst5dm ssr 34an mat7tag4 t3ml http requests kter</p>
+<p>ssg => static side generation </p>
+<p>we de ptkon mgmo3et pages static feha shwet images and text sapten we khlas</p>
 
 
 <p><mark>Work space</mark></p>

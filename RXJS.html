@@ -35,6 +35,14 @@
    <p>bganep el next t2dr kman tp3t error lo 7sl error m4 hynfz ai str t7t el error we t2dr t3ml complete lo 7sl complete el observable m4 hy2dr yb3t data tany example: x$ = new observabl(observer => observer.next(any data); observer.error(any error); observer.complete(); ).subscribe(res => console.log(res)) yb2a error and complete mfesh ai 7aga httnfz p3dhom we t2dr tstlm dh kolo fe el subscribe </p>
   <p>obs$.subscribe((res)=>{},(err)=>{},(complete)=>{})</p>
   <p>py2olk lo htst5dm obsrvable we 3mlt 3leh subscribe el subscribe dh hyfdl 4al we hy3ml bad performance yb2a lazem t3ml unsubsribe lma t5rog mn el component let x:subscribtion = http.get() ngOnDestroy(this.x.unsubcribe())</p>
+  <p>
+    Observables can be created with new Observable. Most commonly, observables are created using creation functions, like of, from, interval, etc.
+  </p>
+  <p>observable.subscribe() kda enta 3mlt subscribe using subscribe function omal eh hoa el observer el three functions ly ptmrrhom le el subscribe function hoa dh el observabe </p>
+  <p>observable.subscribe(res=>{},err=>{},complete())</p>
+  <div>
+     <img src="images/observer1.PNG" alt="">
+  </div>
   <p><mark>subjects</mark></p>
   <p>nftrd enta 3amel array fe servece fadia fe el bdaia we fe el app component btnady 3la api ptgep data we fe el products component ht3rd el data ly fe el service be el ngfor fe el bdaya htkon fadia 34an el request lesa m5ls4 lkn lo 3mlt el data behaviorsubject ht2dr t3ml 3leh subscribe 34an ystna el data lma tegy 7ta lo el html h7s be el data lma tegy mn 8er behaviorsubject enta momken tb2a 3ayz tfltr el data apl ma t3rdha fa htstna el data ly gaia mn el behavior subject 34an t3ml el lojec pta3k</p>
   <p>py2olk el subjects observer and observable fe nfs el w2t y3ny t2dr t3ml next complete error we fe nfs el w2t t3ml 3leh subscribe</p>
@@ -68,14 +76,191 @@
   </p>
 
 
+  <p><mark>start RXJS operators from docs</mark></p>
+<p>py2olk fe no3en mn el operators <mark>pipeable operators</mark> and <mark>creation operators</mark></p>
+<p>el pipebable operators dol ly enta ptst5dmhom fe el pipe line zi map we filter ama el creation operators dol 3opara 3n operators btreturn observables we be temet data zi <mark>of(1,2,3)</mark> 3la spel el mesal</p>
+<p>Categories of operators : https://rxjs.dev/guide/operators#categories-of-operators</p>
+<p><mark>Creation Operators</mark></p>
+<p>awel category of operators hia el creation operators a3rf kol wahed fehom be el tfsel mn el link l fe el str l fo2 dh 3ltol</p>
+<div>
+   <img src="images/creationoperators.PNG" alt="">
+</div>
+<p><mark>ajax</mark> ajax('url').subscribe() ajax dh breturn observable t2dr t3ml beh http request for more details check the link</p>
+<p><mark>from</mark> htreturn observable pta5od awel parameter lo p3tlha array ht3ml spread lo string ht3ml spread prdo kda from([1,2,3]).subscribe http3 ,,,, 1 , 2 , 3</p>
+<p><mark>fromevent</mark> fromEvent(htmlTag,'eventName'),, example fromEvent(document,'click').subscribe() from event btreturn observable pta5od html tag and event name  </p>
+<p><mark>interval</mark>  example interval(1000).subscribe()  btreturn observable pta5od 3dd swany nftrd sania wahda yb2a kol sania btbd2 mn zero htreturn 0 p3d kda 2 3 , 4 we hakaza ela ma la nehaia l8ayt ma t3ml unsubscribe </p>
+<p><mark>timer</mark>  fe observable tany esmo timer zi el interval pzpt ps awel parameter pt2olo wait kam sania apl ma ybtdy ye emet numbers we tany parameter hayemet kol kam sanya example:  timer(3000,1000).subscribe(val => console.log(val)) kda hystna tlt swany b3d kda ye emet numbers kol sania</p>
+<p><mark>of</mark>  example of(2,3,4).subscribe()  btreturn observable pta5od values we el of hy3ml next le kol value be el trtep </p>
+<p><mark>range</mark>  range(startNumber,endNumber).subscribe() ,,, example range(1,10).subscribe()  btreturn observable pta5od bdaa we nhaia 1,10 3ny http3 mn 1 to 10 </p>
+<p><mark>throwError</mark>  example throwError('error').subscribe()  btreturn observable of error </p>
+<p>===============</p>
+<p><mark>Join Creation Operators</mark></p>
+<p>
+  These are Observable creation operators that also have join functionality -- emitting values of multiple source Observables.
+</p>
+<p>observable pya5od aktr mn observable we yrg3lk observable wahed</p>
+<div>
+  <img src="images/joincreation.PNG" alt="">
+</div>
+<p><mark>combineLatest</mark></p>
+<p>dh pya5od aktr mn observables we ydmglk el values ly rag3a mn kol observable ydmghom fe array we kol ma observable yb3t data gdeda el array yt7ds</p>
+<p>m3loma el combineLatest m4 ht4t8 8er lma el etnen observables 4t8lo y3ny lo el awlan e4t8 we el tany lessa el combinelatest m4 ht4t8l example interval(1000) intervale(3000) dol 2 observables wahed py48l p3d sania we el tany p3d tlt swany el combineLatest m4 ht4t8l 8er lma ly p3d tlt swany y4t8l ps awel observable p3t data fa kda el combineLatestlma ybd2 4t8l hyfkd data mn el observable el awlany</p>
+<p>combineLatest().subscribe(complete()=>{}) el complete pt3ha pytnfz lma y7sl el complete pta3 kol el inside observables pto3ha </p>
+<div>
+  <img src="images/combinlatest.PNG" alt="">
+</div>
+<p><mark>concat</mark></p>
+<p>nftrd 3ndk kaza observable kol wahed pyrg3 data we enta 3ayz tgm3 el response pta3hom kolhom 2alk fe el 7ala de tst5dm el <mark>concat() operator</mark></p>
+<p>nftrd 3ndk tlata observable we htst5dm m3ahom concat hybtdy y7sl subscribe 3la el obs rkm 1 ya5od mno el data we awel ma 7slo complete y3ml subscribe 3la el tany we lma y7slo complete yd5ol 3la el talet we hakaza lo observable mnhom ma7slo4 complete m4 hyd5ol 3la ly p3do p3d ma est5dmt el concat operator mfe4 data htzhr ela lma t3ml subscribe el image ly gaia htwd7 aktr</p>
+<p>hna est5dm el builtin of observable 34an yst5dmo as a observable we fe el sora ly gaia kan 7atet tlata of p3d kda 8yer el of el awlania be interval 34an ysptlk en lo el observable m7slo4 complete m4 hyd5ol 3la el observable ly p3do</p>
+<div>
+  <img src="images/concatoperator.PNG" alt="">
+</div>
+<p><mark>forkjoin</mark></p>
+<p>zi concat bzbt wa lkn ptrg3lk a5r 7aga mn kol observable 3n mslan awel observable bb3t 1,2,3 we tan observable pyp3 4,5,6 el fork join hta5od a5r value mn awel observable l hia 3 we a5r value mn tan observable ly hoa 6 we trg3homlk fe array</p>
+<div>
+  <img src="images/forkjoin.PNG" alt="">
+</div>
+<p><mark>merge</mark></p>
+<p>pta5od prdo mgmo3a mn el observables ps ai data ptrg3 mn ai observable pt3rdha 3ltol m4 ptstna kol el observables y5lso </p>
+<div>
+  <img src="images/merge.PNG" alt="">
+</div>
+<p>==============</p>
+<p><mark>Transformation Operators</mark></p>
+<p>awel wahed fe el transformation operators hoa ly gai</p>
+<p><mark>concatMap</mark></p>
+<p>nftrd 3ndk form we enta 3amel subscribe 3la el value changes pta3tha , typ kda kol ma el user yktp fe el form hy7sl http request we kol request m4 hystna ly aplo y5ls l2 kolo htnfz m3 p3do 2alk lo 3ayz t3aleg el moshkla de est5dm el concatMap el user hyktp mslan tlt mrat el concatmap ht3ml awel request we lma y5ls t3ml el tany we lma y5ls t3ml el talet el sora el gaia htwrek example </p>
+<p>yb2a el concatMap pts5dmha lma kon fe observabe byb3t data we kol mra ptst2pl data ht3ml observable tany ly hoa el http request sa3tha afdl 7l hoa el concatmap 34an zi ma 2olna ystna el request p3d kda y3ml ly p3do</p>
+<p>ai observable lazem t3mlo subscribe 34an b3tlk data lkn el observable ly fe concat map m4 m7tag t3mlo subscribe hoa by3ml  subscribe m3 nfso</p>
+<div>
+  <img src="images/concatmap.PNG" alt="">
+</div>
+<p><mark>exhaustMap</mark></p>
+<p>el button ly py3ml submit le el form bynady 3la request lo el user fdl ydos kaza mra el request hy7sl kaza mra 2alk fe operator hy7l el moshkla de , ezai ?  el modo3 pykon outer observable we inner observable nftrd el outer observable hyykon el fromEvent 3la el submit button we el inner observable hykon el request ly py7sl m3 kol submit typ ana m4 3az el inner observable ytnfz ela lma el request y7slo complete el awel yb2a nst5dm exhaustMap zi el sora ly gaia ,,, yb2a kda mhma el user ydos 3la el submit button kaza mra el exhausmap hhtgahl kol el clicks de l8ayt ma el inner observable y7slo complete p3d kda ybd2 yra2ep el clicks tany</p>
+<div>
+  <img src="images/exhaustmap.PNG" alt="">
+</div>
+<p><mark>groupBy</mark></p>
+<p>3ndk observable pyrg3lk data 3az enta t2sm el response dh le groups ht7ddlo enta y2sm el groups bona2n 3la eh y3n fe el example ly gai 3ndk array of courses kol object feh id fa enta ht2olo el idehat el mot4aph gm3haly fe group ,,, kol group hoa pyrg3o fe observable fa enta 3ayz t7olo array fa htst5dm el mergemap and reduce el etnen lessa ht4r7o ps 3ndk example fe el sora ly gaia </p>
+<div>
+  <img src="images/groupb.PNG" alt="">
+</div>
+<p><mark>Map</mark></p>
+<p>pt3mlk transform 3la el data tdeha data bshkl mo3yn we t5rgha beshkl tany enta t7ddo we momken kman tst5dmha enk tdeha object kper ta5od mno property wahda ps 34an enta m4 3az el object kolo</p>
+<p>of(1,2,3).pipe(map(i=>i*i))</p>
+<p><mark>mergeMAp</mark></p>
+<p>ptreturn observable lo ptreturn http request ht3ml kol el requestsat fe nfs el w2t 3la 3ks concatmap ptstna el request el 2dem ynthy we 3la 3ks switchmap ly ptcancel ai request 2dem apl ma t3ml el gded dh rkm wahed</p>
+<p>rkm etnen lo fe  outer observable est5dmt feh inneral observable be el merege map kol value gaia mn el outer observable htstna l8ayet ma y7sl loop 3la kol el values ly rag3a mn el inner observable p3d kda yd5ol 3la tany value gaia mn el outer we hakaza </p>
+<div>
+  <img src="images/mergemap2.PNG" alt="">
+</div>
+<p><mark>switchMap</mark></p>
+<p>switchmap ptreturn observable</p>
+<p>pta5od a7ds observable we t3ml unsubscribe 3la el adem</p>
+<p>lo 3amel pipe 3la observable we goa el pipe pt3ml switchmap 34an treturn http request el switchmap ptcancel ai requestat 2dema 34an t3ml el request el gded </p>
+<p>example tany fromevent document click kol click hareturn observable interval(1000) m3 kol click hyreturn interval gded lkn lo est5dmt switchmap hcancel el interval el 2dem we yrg3 el gded</p>
+<p><mark>scan</mark></p>
+<p>observable be emit data lo est5dmt m3ah scan ht2dr enk t7sp value gdeda bona2n 3la el value el 2dema we t2dr kman tdelo intial value 3amla zi el reduce 3la el array el example ly gai hst5dm interval we kol mra hgm3 el value el 2dema 3la el gdeda we hdelo intial value 5</p>
+<div>
+  <img src="images/scan.PNG" alt="">
+</div>
+<p><mark>mergeScan</mark></p>
+<p>nfs el ly fat pzp el e5tlaf enk lo ptretun observable el mergescan ht3ml conver le el observable le value 3adia 34an t2dr tst5dm el value de</p>
+<div>
+  <img src="images/mergescan.PNG" alt="">
+</div>
+<p><mark>Filtering  Operators</mark></p>
+<p><mark> audit - throttle - debounce</mark></p>
+<p>
+   lo pt3ml fromevent 3la el document we m3 kol click ptgep data mn el server audit pysepk tclick l8aaaayet ma tw2f clicks we m3 a5r click byd2 ygep el data mn el server am throttle el 3ks pya5od awel click we y3ml ignore le el ba2y we lma tbd2 tclicktany ya5od awel click we yignor el pa2 we hakaza ama debounce deobounce b2a tol ma fe click 48al hoa py3mlk ignor we awel ma to2f ygep data mn el server tp3an el click hna m3naha en observable bypush data
+</p>
+<div>
+  <img src="images/audit.PNG" alt="">
+</div>
+<p><mark> auditTime - throttleTime - debounceTime</mark></p>
+<p> 
+    lo 3amel pipe line 3la fromEvent 3la input field ,el pipe line 3ndk feh mgmo3a mn el operators  lo ktpt aplohom audtitTime(1000) we edetha timer 1000 kda hysepk tktp we awel ma tw2f ktapa hystna sanya 34an enta katep 1000 p3d kda ybd2 ynfz pa2y el operators typ lo est5dmt throlttleTime(1000) awel ma tktp awel 7rf ystna sanya we ybd2 ynfz pa2y el operators y3ny audittime pta5od a5r 7aga throttletime pta5od awel 7aga lkn debounce time ptsepk tktp 5ales p3d kda tpd2 tnfz pa2y el operators
+</p>
+<div>
+  <img src="images/audittime.PNG" alt="">
+</div>
+<p><mark> elementAt - filter - ignoreElements</mark></p>
+<p>of('mo','ali','ahmed').pipe(elementAt(2)).subscribe(console.log) ,,, hna hytp3 ahmed 34an hia index 2 zi mnta m7dd lo ktpt 0 hytp3lk mo we hakaza ,,, we tp3an ai 7aga 8er index 2 hytgahlha y3n el pipe line m4 htnfz ela lo index ly gai mn OF pysawy 2</p>
+<p>of(0,1,2,3,4,5).pipe(filter(val => val%2===0)).subscribe(console.log) ,,, hna el filter pyrg3 data bona2n 3la 4rt mo3yn lo el 4rt etnfz hyp3tlk el data le el operator ly p3do mtnfz4 m4 hyp3t data </p>
+<p>of('mo','ali','ahmed').pipe(ignoreElements()).subscribe(()=>{},()=>{console.log('complete')},()=>{console.log('error')}) ,,,hna enta m4 mohtm be el data l rag3a enta 3ayz t3rf 7sl complete or error emta fa el ignoreelements ptnfz lma y7sl complete or error </p>
+<p><mark> first - last </mark></p>
+<p>first ptrg3lk awel data gaia mn el observable 3amtan or awel data bt722 4rt mo3yn </p>
+<p>of(1,2,3,4).pipe(first()).subscribe(console.log) hytp3lk 1</p>
+<p>of(1,2,3,4).pipe(first(val=>val>1)).subscribe(console.log) hytp3lk 2 hna enta pt2olo awel rkm akpr mn wahed at3holy we hakaza last</p>
+<p><mark> single </mark></p>
+<p>lo el observabel pyrg3 one item el succ= method fe el subscribe ht4t8l lkn lo pyrg3 aktr mn value el err method hia ly t4t8l , we momken el observable ykon pyrg3 aktr mn value we fe el single a2olo hl fe single value pt722 4rt mo3yn lo fe single value pt722 el 4rt el sub ttnfz lo aktr mn val pt722 el 4rt el err t4t8l </p>
+<p>of(1,2,3).pipe(single()) or of(1,2,3).pipe(single(val=>val==2))</p>
+<p><mark> skip , skipLast , skipUntil , skipWhile </mark></p>
+<p>of(1,2,3,4,5).pipe(skip(2)) hy3ml skip le 1,2 we 3rd 3,4,5</p>
+<p>of(1,2,3,4,5).pipe(skipLast(2)) hy3ml skip le 4,5 we 3rd 1,2,3</p>
+<p>let obs1 = fromEvent(document,'click'),interval(1000).pipe(skipUntil(obs1)) skipUntil pta5od observable we htfdl 3amla skip le el data ly gaia mn el outerObservable l8ayet ma el inner observable dh ye emet data</p>
+<p>of(1,2,3).pipe(skipWhile(val=>val==2)) ht3ml emet le data 3ady lkn lo el 4rt et722 m4 htemet data</p>
+<p><mark> take , takeLast , takeUntil , takeWhile </mark></p>
+<p>of(1,2,3,4,5).pipe(take(2)) ta5od awel 2 value</p>
+<p>of(1,2,3,4,5).pipe(takeLast(2)) hat5od a5r 2 values</p>
+<p>let obs1 = fromEvent(document,'click'); interval(1000).pipe(takeUntil(obs1)) takeUntil pta5od observable we htfdl tp3t data mogrd ma el inner observable b4t8l el takeuntil htfsl</p>
+<p>of(1,2,3).pipe(takeWhile(val=>val<=2)) htp3t data lma el 4rt yt722</p>
+<p><mark>Multicasting Operators</mark></p>
+<p><mark>share , shareReply</mark></p>
+<p>lo etnen subscribe 3la http.get kda el request hytnfz mrteen lo 3ayz ytnfz mra wahda est5dm shareOperator lma kol el subscribers y3mlo unsubscribe share operator hy3ml unsubscribe hoa kman ,, shareReplay nfs el 7war el fr2 en sharerepla py7tfz be a7ds value 34an yb3tha le el new subscribers</p>
+<p><mark>Error Handling Operators</mark></p>
+<p><mark>catchError</mark></p>
+<p>catch error momken trg3 observable or throw new error</p>
+<p>pt3ml pipe 3la el observable we pt3ml condition t2olo lo 7sl 7aga mo3yna throw new error kda </p>
+<p>interval(1000).pipe(map(val=> if(val==2) throw new Error('any text error') else return val))</p>
+<p>kda enta 3mlt return le error mn 8er catch error 3ady ps fe p3d el a7ian ht3ml http request we momken yrg3 error mn el request fe el 7ala de m4 ht3rf t3ml throw error el afdl tmsk el error be el catch error </p>
+<p>
+  interval(1000).pipe(map(val=> if(val==2) throw new Error('any text error') else return val),catchError(err=>trow new Error(err)))
+</p>
+<p>catchError momkent trg3 observable of('an error text') ao lo m4 3ayz trg3 7aga 5ales est5dm EMPTY operator hy5l el subscribe ynfz method el complete mn 8er ma y3dy 3la el error</p>
+<p>fa catchError t2dr tst5dmha 34an t3ml throw le el error ao lo 3ayz t3ml ai lojeck fe 7alet el error t3ml mslan routing le el login page 34an el user ylogin zi el error interceptor</p>
+<p><mark>retry</mark></p>
+<p>pta5od 3dd mrat el mo7awlat y3ny lo edetha 2 we 7sl error ht7awel mrten kman  lo el error 7sl prdo el error method httnfz fe el subscribe</p>
+<p>
+  interval(1000).pipe(map(val=> if(val==2) throw new Error('any text error') else return val),retry(2))
+</p>
+<p><mark>retryWhen</mark></p>
+<p>hfdl y3ml retry ps pshrt mo3yn lo e7tgtha 4oflha video</p>
+<p><mark>Utility Operators</mark></p>
+<p><mark>tap</mark> 8alpan ptst5dmha le el debug ,, m4 pt2sr 3la el data fe el pipe line </p>
+<p><mark>delay</mark> pt3ml t25er le ersal el data mn el observable pta5od time or date</p>
+<p>example of(1).pipe(delay(2000)).subscribe(console.log)</p>
+<p><mark>delaywhen</mark> zi dela ps pta5od observable m4 time awel ma el observable dh 3ml awel emet ybd2 el parent observable b3t data </p>
+<p>example of(1).pipe(delayWhen(intervale(1000))).subscribe(console.log) kda p3d sania yb3t data t2dr tpasyy parameter kman dh p5ly el subscribe nfso yt25r</p>
+<p>example of(1).pipe(delayWhen(intervale(1000),interval(2000))).subscribe(console.log) kda el observable yt25r sania 34an y3ml emet we el subscribe yt25r sanyten 34an yst2pl data </p>
+<p><mark>toArray</mark> lma el observable y3ml complete toarray htgm3lk kol el response fe array ps toarray m4 ht4t8l ela lma el obbservable y3ml complete 34an kda hnst5dm take fe el example ly gai</p>
+<p>example interval(1000).pipe(take(5),toArray()).subscribe(console.log)</p>
+<p><mark>Conditional and Boolean Operators</mark></p>
+<p><mark>every()</mark> ptt4ek lo kol el data pt722 4rt mo3yn we ptrg3 true or false </p>
+<p>example: of(1,2,3).pipe(every(item=>item< 100)).subscribe(console.log)</p>
+<p><mark>find()</mark> ptrg3lk awel item py722 el 4rt </p>
+<p>example: of(1,2,3).pipe(find(item=>item< 100)).subscribe(console.log)</p>
+<p><mark>findIndex()</mark> zi find ps ptrg3 index </p>
+<p>example: of(1,2,3).pipe(findIndex(item=>item< 100)).subscribe(console.log)</p>
 
+
+
+
+
+
+
+
+
+
+
+<p><mark>end RXJS operators from docs</mark></p>
 <p><mark>Angular university</mark></p>
 <p>pybd2 ytklm 3n 7aga esmha <mark>stream</mark> b2olk lma t3ml event click we m3 kol click ttp3 7aga fe el console fa ly ptp3 fe el console dh m3 kol click esmo stream of data we drp example tany enk tst5dm setinterval we ttp3 kol sania 7aga mo3yna ly pytp3 dh prdo stream of data aw t3ml httpRequest we yrg3lk value wahda mn el backend fa dh prdo stream of data  by2olk fe 7agat be temit multeble values y3ny aktr mn value we m4 py7slha complete zi mslan setinterval we fe 7agat bt emet value wahda we py7slha complete zi el http request ly pyrg3lk respone</p>
 <p>pybtdy ydrp example 3n faydet el rxjs mslan 3ndk event click 3ayz enta gowa el event dh t3ml settimeout el settimeout de ptstna tlt swan we p3d el tlt swany ht3ml goa el settimeout setinterval fa by2olk kemet el nested callback de m4 a7sn 7aga we betosama CALLBACK HELL 34an kda el rxjs bthndl lena el example ly fat dh be shkl a7sn we hptdy y2ol ezay n3ml el example l fat be rxjs be tre2a afdl</p>
 <p>$ sign at the end of variable name it mean that this is variable is contain observable</p>
 <p>pybtdy y3ml example we hytklm be shkl 3shwa2y 3n kaza built in observable <p>
-<p> ebtda yst5dm built in observable esmo <mark>interval</mark> py3ml emit le numbers  bedaytn mn zero hy3ml emit p3d kol sanya ao 2 seconds ao 3 seconds 7sp ma enta t7dd example: interval(1000).subscribe(val => console.log(val)) tp3n el stream of data m4 hyzhr 8er lma t3ml subscribe</p>
-<p>fe observable tany esmo <mark>timer</mark>  zi el interval pzpt ps awel parameter pt2olo wait kam sania apl ma ybtdy ye emet numbers we tany parameter hayemet kol kam sanya example:  timer(3000,1000).subscribe(val => console.log(val)) kda hystna tlt swany b3d kda ye emet numbers kol sania</p>
+
 <p>fe observable tany esmo fromevent hyst5dmo fe el example pya5od 2 parameter el html element we el tany esm el event hna  hy3ml el event 3la el document kolo we t3ml subscribe 34an tnfz ly enta 3ayzo m3 kol click or any event ,,  fromEvent(document,click).subscribe(() => {})</p>
 <p>l8ayet dlo2ty hoa mst5dm el timer observable and formevent observale we py2ol en el etnen dol observable we kol obsrevable fehom bemet stream of data hn4of hykml el example ezay </p>
 <p>py2olk m3loma ganpya en el subscribe feh tlata arguments wahed when receve respone etnen when error acoured tlata when the observable is completed we ebtda ytklm 3n el unsubscribe el video ly gai hyptdy ytklm 3n how to build your own observable from scratch m4 built in</p>
@@ -85,6 +270,7 @@
  observer.complete()    
 })</p>
 <p><mark>RXJS Operators</mark></p>
+
 <p>ebtda ytklm 3n el pipeline we el operators </p>
 <p>awel operator hoa el <mark>map operator</mark> t2dr tst5dmo 34an t3ml t3del 3la el data l gaia nftrd rag3lk rkm 3ayz t3dl 3leh tst5dm el map operator 34an ai rkm ygelk tdrpo fe 10 mslan we t2dr kman tst5dmo le ektnas property mo3yna mn el object y3ny mslan rag3lk response kda {data:[]} we enta 3ayz el data ps t2dr tst5dm el map 34an tktns el data ps kda observable().pipe(map(res => res.data))</p>
 <p>py2olk el syntax el a7sn enk mt3ml subscribe we t5zn el data fe observable we t7ot el observable fe el template mopsharatn be est5dam el asyn pipe el asyn hy3ml subscribe and unsubscribe el tre2a de afdl mn enk t3ml subscribe fe el ts hta5od el data be el pipe</p>
@@ -105,7 +291,7 @@
 <div>
   <img src="images/concatoperator.PNG" alt="">
 </div>
-<p>alwayes avoid neted subscribe</p>
+<p>alwayes avoid nested subscribe</p>
 <p>ebtda yst5dm operator gded <mark>filter operator</mark> hyrg3lk data mn el observable 3ayz tfltrha we ta5od mnha data bona2n 3la shrt mo3n yb2a tst5dm el filter operator observable.pipe(filter(x => x%2===2))</p>
 <p>hoa hna 3ml msal 3la el form.valueChanges().pipe(filter(() => this.form.valid)).subscribe() hoa 3ayz y3ml auto save fe el form y3ny mogrd ma el user y3ml ai change fe el form y7sl request le el backend mn 8er ma el user ydos save</p>
 <p>fa est5dm el filter operator 34an el subscribe myt4t8l4 ela lma el form tkon valid</p>
