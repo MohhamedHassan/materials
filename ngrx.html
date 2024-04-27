@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+    integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+  <title>advanced</title>
+
+
+</head>
+ <style>
+  html {
+    scroll-behavior: smooth;
+  }
+  li {
+    margin-bottom: 10px
+  }
+  img {
+    max-width: 100%;
+  }
+  a {
+    color:white
+  }
+
+
+  body {
+    background: #4a7db1;
+    color: white;
+    font-family: arial;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 55px;
+    word-break: break-word
+  }
+
+
+</style>  
+
+<body>
+    <h1 style="text-align: center;">NGRX</h1>
+    <p>
+        py2olk ai application pytkon mn components we sa3at el components de kolha pt7tag t4of nfs el data ffa 2alk fe 7lol kter zi enk tst5dm service or localstorage or input/output decorators ao mslan lo ray7 le sf7et el details tgep el data mn el server 2alk  ao tst5dm el rxjs observables kol dh monasep le el applications el small lkn m3 project akpr el multible services l htst5dmha ht5ly el code mo3kd shoia we mn hna gt fkret est5dam el state management libraries zi ngrx , ngxs
+    </p>
+    <p><mark>NGRX </mark>==> NG for angular ,,, RX for RXJS</p>
+    <p><mark>rxjs</mark> de reactive progrmaing y3ny pt3amel m3 el async events be est5dam el observables ,, ama ngrx ptt3amel m3 el data be one direction lesa hy4r7 y3ny eh one direction</p>
+    <p><mark>NGRX</mark> mgmo3et libraries pthndl el state , el data 3n ly el component kolha pt7tgha</p>
+    <p>ngrx ptst5dm el redux pattern we el reducx pattern dh pytkon mn 3 main concepts</p>
+    <p>tp eh hoa el reducx aslan apl ma ytklm 3n el 3 main concepts ? </p>
+    <p><mark> reducx</mark> dh library pt3ml manage and update el application state using events called actions</p>
+    <p>pywsflk el ngrx pt4t8l ezay awel 7aga enta wa2ef fe el component we el user das 3la button 34an y3ml ai 7aga add delete an thing yb2a hna ngrx ht3ml <mark>dispatch</mark> ersal da lma y7sl dispatch ybd2 ytnfz 7aga de ngrx esmha <mark>action</mark> lma el action y7sl pyro7 yklm 7aga esmha <mark>reducer</mark> el reducer de hia ly pta5od el data tdefha le el <mark>store</mark> ao tms7 data mn  el store , lkn hna py2ol m3loma mohma en <mark>en el reducer m4 pt8er direct fe el state wa lkn pt3ml new instatn mnha</mark> ,, p3d kda el store tro7 tp3t el updated data le el component 3n tre2 7aga esmha <mark>selector</mark></p>
+    <p>twde7 aktr le el three main concepts</p>
+    <p>1- <mark>store</mark> a central store that holds all application <mark>state</mark></p>
+    <p>2- <mark>actions</mark> describe all the changes of the applicaton</p>
+    <p>3- <mark>reducer</mark> pya5od el action we yro7 y3dl fe el state</p>
+    <p>4- <mark>selector</mark> ptsa3dk teselect goz2 mo3yn mn el state l2n not all components need all state</p>
+    <p>5- <mark>Effects</mark> kol ly fat dh components ptklm p3dha be local data tp lo 3ayz agep data mn el server hna pygy dor el effects ,, the effects for any external apis ,,, el awel kona pn3ml service feha el http requests we nnady 3leha mn el component , lkn fe ngrx el component pyklm el effects we el effects ptklm el service we el http request y7sl p3d kda  el data ly rag3a tt5zn fe el store 3n tre2 el action and reducer</p>
+    <p>py2olk mogrd ma t3ml refresh le el page el data kolha htt4al mn el store hege hna faydet local storage t5zn feha el data 34an lma t3ml refresh trg3 t5zn el data fe el store</p>
+    <p>hypd2 y3ml project we py2olk en el structure pykon zi el sore ly gaia</p>
+    <div>
+       <img src="images/ngrx-structure.PNG" alt="">
+    </div>
+    <p>m7tag tnzl el ngrx <mark>ng add @ngrx/store</mark> faydet enk tst5dm ng add m4 npm install en ng add ptnzl el package ly monspa m3 el angular cli pta3k</p>
+    <p>el project ly hy3mlo 3opara 3n inputs ptktp feha data we tdos add fa ydef customer gded we t3rd kol el customers dol fe ul li</p>
+    <p>fa awel 7aga htklm 3nha hia el actions hyb2a fe 2 actions wahed le el add customer we el tany le el delete customer</p>
+    <p>34an  t3ml action gded pts5dm method esmha <mark>createAction</mark> pt3mlha import el create action pta5od 7agten awel 7aga wsf el action we dh pykon leh pattern kda pytktp peh kda '[action name] action' ,, zi ma ht4of fe el sora tany 7aga el action pta5odha el props pt3mlha import we de 3opara 3n data ptp3tha le el reducer we reducer ya5od el data de ya2ma ydefha fe el store y2ma ymsha mn el store</p>
+    <p>action example</p>
+    <p>5ly palk en esm el property ly ptktpo fe el props hts5dm nfs el esm dh fe el reducer</p>
+    <div>
+      <img src="images/actions.PNG" alt="">
+   </div>
+   <p>2olna en el action ptklm el reducer fa hy4r7 el reducer ,, htla2y fe el sora ly gaia t7t 5ales py3ml export le function el function de ptreturn function tania el function el tania de hia ly ht3ml create le el reducer 3n tre2 method esmha createReducer pt3mlha import</p>
+   <p>createReducer de awel 7aga pta5odha el state ly htro7 t7fzha fe el store fa enta pt3ml variable t7fz fe el state ly hoa esmo fe el sora initialState tany 7aga pta5odha el createReducer hia el actions fa enta ptolo <mark>on</mark> add customer a3ml kaza <mark>on</mark> delete customer a3ml kaza</p>
+   <p>5ly palk en esm el action p3mlo import mn el action file</p>
+   <div>
+    <img src="images/reducers.PNG" alt="">
+ </div>
+ <p>pt3ml import fe el app modules lo 48al ngmodules ao import fe el app config lo 48al standalone pt3ml import le el reduces and store,,, 7aga mohma el project dh e7na pndef customers we n3rd customer typ lma a7p anady 3la el customers dol 34an a3rdhom hnady 3lehom be esm mo3n y3ny h2ol le el store hately el customers mslan el esm customers dh hktpo fen 34an anady 3leh p3d kda ? pytktp fe el app module or app config zi el sora ly gaia</p>
+ <p>lo mst5dm lazyloading modules pt3ml import le el store fe el module wa lkn pt2ol for feature m4 for root we lma ptegy t3ml selector fe lazyloading module pt2ol createFeatureSelector m4 createSelector</p> 
+ <div>
+  <img src="images/importstore.PNG" alt="">
+</div>
+<p>enta dlo2ty wa2ef fe el add customer component we 3ayz tdef customer gded yb2a htnady 3la el action ly enta 3mlto ly fe el actions file , ptnady 3la el action 3n tre2 el dispatch we 34an tst5dm el dispatch m7tag te inject el store fe el component</p>
+we enta ptnady 3la action ptmrr le el action dh el data ly hoa 3ayza we lazem esm el propert ly ptktpo we enta ptnady 3la el action ykon nfs el esm ly fe el action file
+<div>
+  <img src="images/dispatch.PNG" alt="">
+</div>
+<p>3ayz t3rd b2a el customers dol yb2a fe el viewCustomer component ht3ml variable mn no3 observable esmo customers mslan , typ leh mn no3 observables ? 34an ai data htgpha mn el ngrx store ptrg3 3la hy2et observable t3ml inject le el store fe el component p3d kda customer.select zi el sora ly gaia kda enta gpt el customers mn el store we 3rdtohm</p>
+<div>
+  <img src="images/selectstore.PNG" alt="">
+</div>
+<p>typ 3ayz ams7 customer  ? lma enta 3rdt el customers fe el html gmp kol customer pt3ml button delete el button dh hy3ml dispatch le action el delete we action el delete hynay 3la el reducer we el reducer y3ml update le el store ,, we kda kda enta 3amel subscribe 3la el store fe el viewCustomerComponent fa ai t3del hy7sl hysm3</p>
+<div>
+  <img src="images/deletestore.PNG" alt="">
+</div>
+<p>tp nftrd enta 3ayz teselect goz2 mo3yn mn el state , customer details mslam , yb2a tst5dm el selectors t3ml file customer selector , t3ml variable 4ayl el customers kolohm p3d kda t3ml create selector we treturn el goz2 ly enta 3ayzo mn el customers</p>
+<div>
+    <img src="images/selectors.PNG" alt="">
+</div>
+<p>3mlt el selector ezai tst5dmo ? lo ptnady 3la el customers kolhom kona pn2ol store.select('customers') type lo hst5dm el selector ht2ol store(selectorName) zi el mesal ly gai</p>
+<div>
+  <img src="images/deletestore.PNG" alt="">
+</div>
+<p>2olna apl kda lo htt3amel m3 ai external api yb2a lazem  tst5dm el effects ,, fe el awel kan el component pyt3amel direct m3 el service lkn fe ngrx el component pyt3amel m3 el effect we el effect hoa ly pyt3amel m3 el service</p>
+<p>34an tst5dm el effects lazem t3mlha instaal <mark>ng add @ngrx/effects</mark> we t3mlha import fe el app module or app config 7sp modules or standalone</p>
+<p>hyptde yst5dm jsonplaceholder 34an yst5dm ai external api hn3rd gallare of images</p>
+<p>awel 7aga 3ml service feha get request pygep el data mn el server</p>
+<p>tany 7aga 3ml gallary actions feha 2 actions awel action pygep el data mn el server tany action py3rd el data ly gt mn el server</p>
+<div>
+  <img src="images/gallareyactions.PNG" alt="">
+</div>
+<p>
+    p3d kda 3ml el effect ly yhygep el data mn el server ,, pt3ml effect be est5dam create effect method , p3d kda pt2olo lo el action oftype(actionName) mn no3 action mo3yn  yb2a nady el httprequest , we lma el request yy7slo success tnady 3la el action el tany l hyp3t el data le el reducer , yb2a fe el effect pnady 3la el action ly py3ml el request we fe el response pnady 3la el action el tany ly pyp3t el data ly el reducecr 
+</p>
+<div>
+  <img src="images/effects.PNG" alt="">
+</div>
+<p>mtnsa4 t3ml import le el effects and gallary reducer fe el app module htla2y tre2et import el effect fo2 shoia fe el sor ly fo2</p>
+<p>p3d kda t3ml el gallarey reducer ly pt3rd el data mn el store</p>
+<div>
+  <img src="images/gallareyreducer.PNG" alt="">
+</div>
+<p>
+  htegy fe el component ly ht3rd feh el gallarey t3ml subscribe 3la el store we tselect el gallare mnha we tnad 3la el action ly py call el api 
+</p>
+<div>
+  <img src="images/gallareyview.PNG" alt="">
+</div>
+</body>
+</html>

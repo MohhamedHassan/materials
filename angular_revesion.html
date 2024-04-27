@@ -523,6 +523,14 @@
           <p>2alk b2a fe 5twa t2dr twfrha we hia two way data binding between components m4 m7tag tst2pl el output ly gai mn el child be el trea2 el tklidia <mark>fe 7alet en el value ly ptp3tha e el child hia nfsha ly htst2pl feha el vlaue ly gaia mn el child</mark> t2dr tst2plo kda zi el str ly t7t dh 3ltol</p>
           <p> &lt;chlidComponent [(inputName)] ='valueInPaernt'&gt;&lt;/chlidComponent&gt;</p>
           <p>kda ai data gaia mn el child htsm3 3ndk fe el parent we ai data mn el parent htsm3 fe el child ps lazem esm el output ykon nfs esm el input we zyada 3leh klmet Change c kapital example @Input() title @output() titleChange lo 8yrt el asamy 3n kda el two way binding between components m4 hy4t8l 8alpan lazem el input we eloutput esmhom ykon mortpt be p3d 3a4an enta momken tkon 3amel aktr mn output fa el parent hy3rf mnen enta t2sod anho output fehom el parent hy3rf enk t2sod el output ly esmo mortpt be el input ly fe el two way data binding 34an kda el input bykon esmo name we el output nameChange </p>
+          <p><mark>input signal, output signal</mark></p>
+          <p>el input decorator pywd7lk el 3oyop pta3to rkm wahed p2olk lo 3mlt input mn 8er ma tdelo default value hy7sl error we 34an el error yro7 pt7ot defalut value kda @input() anyName:number = 5 py2olk ps enta momken mtp2a4 3ayz t7ot defalut value fa pt7ot 3lamet t3gop kda @input() anyName!:number = 5 ,,, py2olk ps dh m4 a7sn 7aga </p>
+          <p>tany 7aga py2olk lo enta 3ayz tnfz 7aga mo3yna m3 kol t8eer y7sl le el input decorator pt3ml kda fe el ngonchanges we prdo dh m4 a7sn 7aga </p>
+          <p>2alk el signal input 7let el mshakel de pt3ml import le el input el i  small we lo 3ayz t5ly el input required pykon kda variableName = input.required<number>() lo m4 3ayz required 4el klmet required ,, t2dr t3ml update le el signal inputs 3ady y3ny m4 readonly  </p>
+          <p>pdl ma tst5dm el ngonchanges htst5dm el computed 34an lo 7sl ai change fe el input signal el computed ttnfz we t3ml fe el computed ai lojec enta 3ayzo</p>
+          <p>el output kol el t8er ly hy7sl feh eno pdl ma kan kda =>  @Output() name = new EventEmitter<number>() hykon kda pshkl apst bkter,, name = output<number>() we el emit p7sl pnfs el tre2a mfe4 fr2 ,,, name.emit(value)</p>
+          <p>fe 7aga gdeda lo 3ndk output we observable fe el child component we 3az kol ma el observable dh y2met data el output 2met nfs el data dh pytm 3n tre2 el method de <mark>outputFromObservaable()</mark> we tpasy leha el observale example  obs$ = of(1,2,3); testOutPut = outputFromObservaable(this.obs$) ps kda we fe el selector pta3 el child tnady 3la el output 3ad < app-child-selector (testOutPut)="method in parent($event)"  /> kda kol ma el observable emit data el output ha emit data</p>
+          <p>tp lo 3ayz el 3ks kol ma el output signal yemit data el observable ly fe el child yemit nfs el data hb2a kda => testOutput = Output(); obs$ = outputToObservable(this.testOutput) ps kda ro7 a3ml subscribe 3la el obs$ htla2y en kol ma el output yemit data el obs$ beemit nfs el data</p>
           <h1><mark id="nine">routing</mark></h1>
           <p>el tpe3y fe el moake3 ly m4 spa enk kol ma tdos 3la link fe elmoke3 el url fo2 pyt8er 3a4an enta ro7t 3la
             path gded</p>
@@ -1729,6 +1737,7 @@
 <p>kda performance afdl bkter with signals</p>
 <p>ezai nst5dm el signals  ? awlan a3mlha import mn angular core sanian a3ml propert fe el component we el value pta3tha signal we lazem el signal ya5od initial value x = signal(0) kda angular ht3rf en fe update 7sl fe el signal de</p>
 <p>tp ezai a3ml update le el value pta3et el signal bona2n 3la el old value  ? method esmha update pta5od arrow function el parameter pta3ha 3opara 3n el old value x.update(oldValue => oldValue++)</p>
+<p>lo ht3ml update le array of objects swa2 ht7zf object ao ht3dl 3la object est5dm el update method a3ml el update ly enta 3ayzo be filter method or map method p3d kda rg3 el array el gded example data.update(old => old.filter(i=>conditionhere)) we nfs el example m3 el map</p>
 <p>ezai n3rd el value fe el template  ? ptnady 3la el property k2nha function kda {{x()}}</p>
 <p>lo 3ayz t3ml update le el signal value mn 8er ma tst5dm el old value est5dm el set 3ltol this.x.set(5)</p>
 <p>we t2dr kman tst5dm el value el 2dema m3 el set kda this.x.set(this,x() + 5) </p>
@@ -1745,9 +1754,12 @@
 <p>we fe el component 3mlt variable mn no3 observable el value pt3to ptsaw el variable l fe el service data$=this.service.listOfData$</p>
 <p>we fe el html 3rdt 3n tre2 el asyn pipe ngFor="item of data | async"</p>
 <p>tp 3azen nst5dm el signal fe el example ly fat ? fe el service ht3ml variable gded tst5dm feh toSignal method de wzftha t7wel el observable to signal 34an t2dr tst5dmmo fe el template </p>
-<p>tosignal pta5od awel parameter el observable tan parameter pta5od object of options t2dr t7ot fe el object dh el initial value 34an lo m7tt4 htp2a el intial value undefeind we dh momkn ydrp error lo pt3ml ngfor 3la undefend </p>
+<p>tosignal pta5od awel parameter el observable tany parameter pta5od object of options t2dr t7ot fe el object dh el initial value 34an lo m7tt4 htp2a el intial value undefeind we dh momkn ydrp error lo pt3ml ngfor 3la undefend ,,, tosignal is read only y3ny mt2dr4 t8er feha , flo enta m7tag signal t2dr t3ml feh update est5dm signal 3ady m4 tosignal we lma el response yrg3 a3ml signal.set(response) we hts5dm to signal prdo 34an t3ml subscribe and unsubscribe lo mst5dmt4 tosignal m4 hy7sl subscribe we el data m4 htt3rd ,, example fe el sora ly gaia ptst5dm el tosignal 34an 3ml subscribe we ptst5dm signal 3ady 34an t2dr t3ml 3leh update </p>
+<div>
+   <img src="images/signalred.PNG">
+</div>
 <p>dataSig = toSignal(this.listOfData$,{initialValue:[]})</p>
-<p>toSignal pt3ml subscribe 3la el observable we kol ma el observable e emet data el signal hy7slo update be el data </p>
+<p>toSignal pt3ml subscribe 3la el observable we kol ma el observable e emet data el signal hy7slo update be el data y3ny mogrd ma tst5dm toSignal fe el component.ts el requests hytnfz</p>
 <p>hteg fe el component we pdl ma kont 3amel variable m7tot fe el listOfData$ l2 ht7ot feh el toSignal l 3mlnaha </p>
 <p>data=this.service.dataSig we fe el template t4el el async we t3rd kda ngfor='item of data()'</p>
 <p>tp el side bar l bn3rd fe el data dh lma t3ml click 3la ai wahda fehom pyzhrlk content 3la el ymen goz2 mn el content dh gai mn el sideBarItem ly enta dost 3leh dh kda m3aya m4 m7tag agepo mn el server y3n nfs el esm l fe el sidebar h3rdo fe el content ly 3la el ymenn fa lma el user ydos 3la ai item mn el sidebar h5zn ly das 3leh fe signal esmo selectedValue,,  we fe goz2 tany mn el content ly hyzhr ymen el sidebar pygy mn el backend ly hoa array of films fa hia kant pt5zn el selected value fe behaviorSubject we 3amla pipe 3la el behavior p7es m3 kol change ngep el array of films mn el server ps hia ms7t el behaviorsubject we ht5zn el selectedValue fe Signal</p>
