@@ -5,9 +5,7 @@
   <meta charset="utf-8">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
     integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
-  <title>advanced</title>
-
-
+  <title>NGRX</title>
 </head>
  <style>
   html {
@@ -33,18 +31,17 @@
     line-height: 55px;
     word-break: break-word
   }
-
-
 </style>  
 
 <body>
     <h1 style="text-align: center;">NGRX</h1>
+    <p><mark>T5aref moprmg</mark></p>
     <p>
         py2olk ai application pytkon mn components we sa3at el components de kolha pt7tag t4of nfs el data ffa 2alk fe 7lol kter zi enk tst5dm service or localstorage or input/output decorators ao mslan lo ray7 le sf7et el details tgep el data mn el server 2alk  ao tst5dm el rxjs observables kol dh monasep le el applications el small lkn m3 project akpr el multible services l htst5dmha ht5ly el code mo3kd shoia we mn hna gt fkret est5dam el state management libraries zi ngrx , ngxs
     </p>
     <p><mark>NGRX </mark>==> NG for angular ,,, RX for RXJS</p>
     <p><mark>rxjs</mark> de reactive progrmaing y3ny pt3amel m3 el async events be est5dam el observables ,, ama ngrx ptt3amel m3 el data be one direction lesa hy4r7 y3ny eh one direction</p>
-    <p><mark>NGRX</mark> mgmo3et libraries pthndl el state , el data 3n ly el component kolha pt7tgha</p>
+    <p><mark>NGRX</mark> mgmo3et libraries pthndl el state , el data y3ny ly el component kolha pt7tgha</p>
     <p>ngrx ptst5dm el redux pattern we el reducx pattern dh pytkon mn 3 main concepts</p>
     <p>tp eh hoa el reducx aslan apl ma ytklm 3n el 3 main concepts ? </p>
     <p><mark> reducx</mark> dh library pt3ml manage and update el application state using events called actions</p>
@@ -60,18 +57,23 @@
     <div>
        <img src="images/ngrx-structure.PNG" alt="">
     </div>
-    <p>m7tag tnzl el ngrx <mark>ng add @ngrx/store</mark> faydet enk tst5dm ng add m4 npm install en ng add ptnzl el package ly monspa m3 el angular cli pta3k</p>
+    <p>m7tag tnzl el ngrx <mark>ng add @ngrx/store --minimal false</mark> faydet enk tst5dm ng add m4 npm install en ng add ptnzl el package ly monspa m3 el angular cli pta3k ,,, --minimal false dh faydto y3mlk reducersfolder fe el project we y3mlo import fe el app module</p>
     <p>el project ly hy3mlo 3opara 3n inputs ptktp feha data we tdos add fa ydef customer gded we t3rd kol el customers dol fe ul li</p>
+    <p>lo m7tag t3ml reducer folder fe module mo3yn we kman t3ml import fe el module dh ptst5dm el command dh</p>
+    <p><mark>ng generate store moduleFolderName/anyNameYouWant --module moduleName.module.ts</mark></p>
     <p>fa awel 7aga htklm 3nha hia el actions hyb2a fe 2 actions wahed le el add customer we el tany le el delete customer</p>
-    <p>34an  t3ml action gded pts5dm method esmha <mark>createAction</mark> pt3mlha import el create action pta5od 7agten awel 7aga wsf el action we dh pykon leh pattern kda pytktp peh kda '[action name] action' ,, zi ma ht4of fe el sora tany 7aga el action pta5odha el props pt3mlha import we de 3opara 3n data ptp3tha le el reducer we reducer ya5od el data de ya2ma ydefha fe el store y2ma ymsha mn el store</p>
-    <p>action example</p>
+    <p>34an  t3ml action gded pts5dm method esmha <mark>createAction</mark> pt3mlha import el create action pta5od 7agten awel 7aga wsf el action we dh pykon leh pattern kda pytktp peh kda '[action place like navbar or login page] action' ,, zi ma ht4of fe el sora tany 7aga el action pta5odha el props pt3mlha import we de 3opara 3n data ptp3tha le el reducer we reducer ya5od el data de ya2ma ydefha fe el store y2ma ymsha mn el store</p>
+    <p>py2olk el action type pykon string 3ady ps el mohm mytkrr4 fe aktr mn action we 34an tdmn 3dm el tkrar ptktpo be el tre2a de '[action place] describe the action'</p>
     <p>5ly palk en esm el property ly ptktpo fe el props hts5dm nfs el esm dh fe el reducer</p>
+    <p>action example</p>
+
     <div>
       <img src="images/actions.PNG" alt="">
    </div>
    <p>2olna en el action ptklm el reducer fa hy4r7 el reducer ,, htla2y fe el sora ly gaia t7t 5ales py3ml export le function el function de ptreturn function tania el function el tania de hia ly ht3ml create le el reducer 3n tre2 method esmha createReducer pt3mlha import</p>
-   <p>createReducer de awel 7aga pta5odha el state ly htro7 t7fzha fe el store fa enta pt3ml variable t7fz fe el state ly hoa esmo fe el sora initialState tany 7aga pta5odha el createReducer hia el actions fa enta ptolo <mark>on</mark> add customer a3ml kaza <mark>on</mark> delete customer a3ml kaza</p>
+   <p>createReducer de awel 7aga pta5odha el state ly htro7 t7fzha fe el store fa enta pt3ml variable t7fz fe el state ly hoa esmo fe el sora initialState tany 7aga pta5odha el createReducer hia el actions fa enta ptolo <mark>on</mark> add customer a3ml kaza <mark>on</mark> delete customer a3ml kaza ,, tany parameter 3opara 3n function ptreturn el data , py2olk el function ly hia second parameter de m4 pt8er fe el data el aslyia lkn pt3ml copy mnha</p>
    <p>5ly palk en esm el action p3mlo import mn el action file</p>
+   <p>el reducer ptreturn state gdeda m4 pt3dl fe el 2dema</p>
    <div>
     <img src="images/reducers.PNG" alt="">
  </div>
@@ -126,5 +128,191 @@ we enta ptnady 3la action ptmrr le el action dh el data ly hoa 3ayza we lazem es
 <div>
   <img src="images/gallareyview.PNG" alt="">
 </div>
+<h2><mark>Angular University Notes</mark></h2>
+<p>
+  fe file el app module 3amel kda fe el imports <mark>StroeModule.forRoot(reducers)</mark> reduces dh file 3amel feh reducers we dh structure mokhtlf shoia 3n t5aref moprmg channel lessa hypd2 ytklm 3n el reducers file
+</p>
+<p>
+   ebtda y3ml import le el storemodule fe el auth module bs forFeature m4 for root talma module fr3y yb2a nst5dm for feature StoreModule.forFeature()
+</p>
+<p>
+  hoa est5dm el command dh 34an y3ml filat el reducer automaticly momkn tb2a tgrpo 
+  <mark>ng generate store auth/Auth --module auth.moducle.ts</mark>
+</p>
+<p>
+  3ml folder fe el auth module esmo reducers goah index.ts lessa hytklm 3no
+</p>
+<p>
+  dlo2ty hoa wa2ef fe el login component we 3ayz ya5od el response pta3 el login y7fzo fe el store fa hy3ml kda ezai awel 7aga hy3ml inject le el store fe el constructor pta3 login component we hydeha data type kda store:Store< authState >
+</p>
+<p>tp el auth state interface dh mogod fen fe file in index ly fe folder el reducers ly fe el auth module we dh nfs el folder ly m3mol leh import fe el app module</p>
+<p>py2olk p3d ma 3mlt inject le el stroe fe el constructor el store dh dlo2ty observable t2dr t3ml 3leh subscribe and pipe</p>
+<p>pn3ml pipe or subscribe 3la el store lma n7p ne read data from the store lkn lma n7p n3ml modefy 3la el store y3ny ndef nms7 n3dl pnst5dm el dispatch  method </p>
+<p>tp3an el dispatch dh pynady 3la action fa hoa 3ml file for actions fe el auth folder => auth.actions.ts</p>
+<p>hyptdy y3ml el action 3l 5as be 7fz el login response fe el store</p>
+<p>we el action pykon kda</p>
+<p>export const login  = createAction({ <br>
+ type:'[login page] user login', <br>
+ props<{user:User}>()  <br>
+})</p>
+<p>
+  py2olk el action awel 7aga pya5od type we dh pykon string pyptdy el string dh be el cosen pto3 el array we yofdl tktp ben el cosen el action dh htnady 3leh fe anho page , we pa2y el string 3opara 3n wsf 3ady le el action ,, tany property pta5odha el create action hia props we de m4 pta5od ai arguments wa lkn ptpasy leha data type we dh 3opara 3n object with one value
+</p>
+<p>we fe el login component fe el response pta3 el login t3ml dispatch le el action dh this.stroe.dispatch(login({user:res.user}))</p>
+<p>3ml el auth reducer 3ady gdan zi t5aref moprmg we 3ml import le el authReducer fe el auth module StoreModule.forFeature(user:authReducer)</p>
+
+<p>hoa dlo2ty 3ayz yzhr ao y5fy el login and logout buttons bona2n 3la hoa login wlla l2 fa ehna dlo2ty 3ndna fe el store property esmha user lo hia undefiend yb2a hoa m4 login lo feha data yb2a hoa login hnt4k dh ezai , fe el component ly feh el buttons 3ml  inject le el store fe el constructor we 3ml variable mn no3 observable of boolean esmo islogin we fe el ngonint 3ml pipe 3la el stroe 34an kol ma 7alet el user tt8er el variable kman yt8er be el shkl dh </p>
+<p>
+  this.islogin = this.store.pipe(map(user => !!user.auth.user)) we fe el html *ngif="islogin | async"
+</p>
+<p>enta kda 3amel pipe 3la el store kolha fa ai action hy7sl fe el store el islogin kymtha htt8yr y3ny mslan ptgep products mn el server el islogin htt8er ptms7 data mn el server el islogin htt8er ai data mlha4 3laka be el login ht5ly el observable pta3 islogin yt8er we dh leh ? 34an enta 3amel pipe 3la el store kolhaaaa fa 34an ntgnp dh pnst5dm el NGRX Selectors hypd2 ytklm 3n el selectors</p>
+<p>3ml file fe el auth module le el auth selector</p>
+<p>3ml selector 3ady pyrg3 el user we fe el component ly feh el buttons est5dm el selector kda</p>
+<p>
+  this.islogin = this.store.pipe(select(isloginSelector)) we fe el html *ngif="islogin | async"
+</p>
+<p>py2olk kman t2dr t3tmd 3la selector fe selector tania be el shkl dh</p>
+<p>el selector ly esmha islogedout mo3tmda 3la el selector ly fo2eha </p>
+<div>
+  <img src="images/selctor.jpeg" alt="">
+</div>
+
+<p>fe el sora ly fo2 el str dh py2ol state['auth'] typ 3ayzen n3ml data type 34an lma a2ol state dot yb2a 3aref el type pta3 el state fa 2al est5dm 7aga esmha createFeatutreSelector 34an t3ml data type zi el sora elgaia</p>
+
+<div>
+  <img src="images/createfetaure.jpeg" alt="">
+</div>
+
+<p>
+  pybtdy y3ml action pta3 el logout el action ka el 3ada hynady 3la el reducer el reducer kol ly hy3mlo fe el logout eno y5ly el user = undefiend lkn fe el login el reducer py5ly el user pysawy el response
+</p>
+
+<p>hyptdy ytklm 3n ezai t3ml guard tt4ek lo login yd5ol el sf7a lo l2 myd5ol4 </p>
+<div>
+   <img src="images/storeguard.jpeg" alt="">
+</div>
+<p>
+  ebta ytklm 3n el effects we prdo py2ol lo ht3ml import le el effects fe el app module yb2a forRoot we lo ht3ml import fe module yb2a forFeature
+</p>
+
+<p>py2olk lo ht3ml effect we el effect dh m4 hy3ml emit le action gded yb2a el creatEffect edeha argument tany kda </p>
+<p>createEffect(() => {} , {dispatch:false}) 34an my7sl4 nifinte loop</p>
+<p><mark>You have to review ngrx dev tools and meta reducers</mark></p>
+<p>hoa 3amel page for all courses fa ebtda y3ml two actions wahed y3ml el http request we el tany y3rd el response ly hyrg3 zi t5aref moprmg bzpt</p>
+<p>how py3ml 7aga fe el actions esmha actions types lo enta 3amel actions file for courses we el file dh feh actions kteer lma tegy tst5dm el actions de fe ai coponent ht3mlha import ,, hoa b2a 3ml file tany esmo action types 34an yshl 3lek el el actions import</p>
+<p>py3ml ezay el actions types dh ? nftrd enta fe el courses module we 3amel file courses.actions.ts a3ml file tany esmo fe el module dh esmo actions.types</p>
+<p>ht3ml feh import be el shkl dh </p>
+<p>
+  <mark>import * as coursesActions from './courses.actions'</mark>
+</p>
+<p>we fe el str ly t7to</p>
+<p><mark>export {coursesActions}</mark></p>
+<p>htegy fe ai component 3ayz tst5dm feh el actions ht3ml import le el actions type bshola we t2ol coursesActions.actionName kol dh 34an t3ml import bshola</p>
+<p>hoa 3ayz ybd2 yfetch el all courses be est5dam ngrx fa 3ml 2 actions wahed yfetch el data we action tany y3rd el respons </p>
+<p>p3d kda 3ml resolver pynady feh 3la el action ly pygep el data mn el server </p>
+<p>we talama external api yb2a hy3ml effect yb2a lma el action y7sl el effect ytnfz</p>
+<p>fe el effect pygep el all courses we fe el response pynady 3la el action ly py3rd we el action ly  py3rd hynady 3la el reducer we el reducer ht7fz el response fe el store zi t5areef moprmg pzpt</p>
+
+
+
+
+
+<h2><mark>Udemy Ngrx Project</mark></h2>
+<p>el source code mogod fe udemy course</p>
+<p>awel 7aga pytklm 3n el structure pykon fe folder le el features goah folders kol folder feh components services routes we el gded kman folder le el store 34am t3ml feh el actions reducers and effect el 5asa be el fetaure de</p>
+<p>we el sora ly gaia htwd7 aktr</p>
+<div>
+  <img src="images/structure.png" alt="">
+</div>
+<p>ml7oza mohma hoa hy4t8l standalone components</p>
+<h3><mark>Auth Feature</mark></h3>
+<p>zi ma 2olna fe folder shayl kol el features esmo features</p>
+<p>3ml goah folder esmo auth goah 3ml folder for components hyb2a feh signup and signin component t7t folder el components hyb2a fe file le el routes   </p>
+<p>ebta y3ml el html , ts pto3 el sign up we 3ml el form we rptha be form group</p>
+<p>fe folder el auth feature 3ml folder el store we fe el store 3ml actions.ts file</p>
+<p>ebtda y3ml action for testing be el shkl da export const register = createAction('[Auth] regester')
+  action 3ady 5ales
+</p>
+<p>p2olk tp hnady ezay 3la el action dh ? fa ft7 el regester component we 3ml inject fe ek constructor le el store we fe method el sign up byndh 3la el action kda this.store.dispatch(ActionName())</p>
+<p>we hna py2olk mtnsa4 t3ml import le el store swa2 fe el app module or main ts 7sp enta 48al modules or standalone </p>
+<p>hyptdy yp3t props le el action fa py3ml datatype le el body pta3 request el sign up fe folder el auth 3ml folder el types</p>
+<p>export const register = createAction('[Auth] regester',props<{reactivequest:RequestType>()</p>
+<p>this.store.dispatch(ActionName({request:body}))</p>
+<p>hyptdy ynzl ngrx devtools ptsa3dk t3ml test 3la ngrx htla2y 4r7ha fo2</p>
+<p>fe folder el auth => folder el types 3ml authStateInterface we fe folder el store 3ml reducers.ts</p>
+<p>3ml el reducer btre2a mokhtlfa shoia est5dm createFeature method pta5od esm el object ly hykon fe el state ma el state dh properties kteeer kol property 4ayla data zi mslan products students we hakaza </p>
+<p>fa create feature pta5od esm el property we tany 7aga pta5od el reducer nfso zi el sora el gaia</p>
+<div>
+    <img src="images/createfeaturee.png" alt="">
+</div>
+<p>typ 34an a2dr a3ml import le reducer dh fe el main ts pagy fe file el reducer we a3ml export le const ly 4ayl el create feature we el main ts ht2ol provideState(name , reducer) klmet name we reducer gaeen mn klmet name we reducer ly 3lehom shm a7mr fe el sora ly apl el str dh 3ltool , ps ly py4r7 py2ol en klmet name we reducer m4 mo3preen bshkl kois 3n el auth fa e7na n2dr nenady 3l el prperty ly esmha name be esm tany 5ales we dh bn3mlo 3n tre2 7aga fe javascript esmha Destructuring le el object lo 7app t4of example aft7 javascript notes pta3tk we search be <mark>Destructuring le el object ::</mark>  </p>
+<p>fa hoa 3ml t8eer le klmet name we 5laha esm mo3pr akt 5laha authFeatureKey we 8er esm reducer we 5laha esm mo3pr aktr prdo smaha authReducer</p>
+<p>we fe el main ts 3ml import le el reducer be el shkl dh fe array el providers fe el main ts provideState(authFeatureKey, authReducer) lkn lo m3ml4 Destructuring kan hyp2a kda be asma2 m4 mo3pra provideState(name, Reducer) </p>
+<p>we 5ly palk enta fe el main ts ht3ml import le reducers kter lo kol wahda yb2a esmha name we reducer m4 htp2a asma mo3pra 5ales</p>
+<p>hoa hna py3ml el reducer be est5dam createFeature method fe el standalone m3rf4 create feature htnf3 fe el modules wlla l2 ab2a grpha lo mnf3t4 est5dm tre2et t5aref moprmg m4ro7a fo2</p>
+<div>
+   <img src="images/des.png" alt="">
+</div>
+<p>
+  hoa mst5dm property esmha isSubmiting 34an y3rf el user 3ml submit wlla l2
+</p>
+<p>3ml selector 34an y3rf hl el user submeted or not ,, auth => store => selectors.ts </p>
+<div>
+   <img src="images/selec.png" alt="">
+</div>
+<p>fe folder el types ly mogod fe folder el auth mtnsa4 t3ml type le el auth ly htst5dmo fe el store </p>
+<p>pynady 3la el isSubmeted fe el sign up store be el shkl dh ,,, isSubmeted$ = this.store.select(selectorName) </p>
+<p>fe el html hoa 3ayz y3ml el button disabled lo issubmeted be true [disabled]="isSubmeted$ | async"</p>
+<p>py2olk fe tre2a ashl mn de bkter we enta pt3ml selector  , lma ptst5dm createFeature we enta pt3ml reducer dh py5lek pshola t3ml selector be el shkl dh ly ana 3amel 3leh shm a7mr we kol ly t7thom dol kda selectors py3mlo select le kol el properties ly fe el auth satat we fe el component ht2ol this.store.select(ly3lehShmA7mr)</p>
+<p>createFeature method ptdef klmet "select" le kol property fe el state , we kda hia 3mltlk selector Gahez bdon ma enta t3mlo mn el awel </p>
+<div>
+   <img src="images/easysele.png" alt="">
+</div>
+<p>dlo2ty 3ayzen n3ml el signup http request we zi ma 2olna apl kda ai external api bnst5dm el effect</p>
+<p>pn3ml service 3adia feha el http request</p>
+<p>we ht3ml t3del 3la el actions hykon fe action pynady 3la el signup request we action fe 7alet el success we action fe 7alet el error</p>
+<p>2alk a7sn ma t3ml copy paste le el createAction method tlt mrat est5dm createActionGroup a7sn </p>
+<p>kona pnktp el action kda '[auth] register' 2alk m3 el createActionGroup el wd3 mo5tlf klmet auth ly pen [] pttktp fe property esmha source we klmet register ptkon esm el property ly p3dha we el value pta3tha hia el props we lo mfe4 props el value ptkon emptyProps zi el sora ly gaia</p>
+
+<div>
+  <img src="images/actiongroup.png" alt="">
+</div>
+
+<p>ebtda y3ml el effect we bma eno 48al standalone fa hy3ml el effect as a function not a class 34an kda el createEffect hta5od second parameter functional:true</p>
+<p>el effect 3opara 3n check lo el action of type kaza nady 3la el api we fe 7alet el success nady 3la action mo3yn we fe 7alet el failur nady 3la action tany</p>
+<div>
+   <img src="images/Screenshot 2024-09-13 215145.png" alt="">
+</div>
+<p>swa2 htst5dm reducers or effects lazem yt3mlha import ema fe app module or feature module or main ts lo enta standalone</p>
+<p>el effect ptrg3 actions yb2a lazem t3ml reducers for this actions htla2y el auth reducersa fe el code pta3 el project we fe el reducers prdo zod el selectors be el shkl el gded ly et4r7</p>
+<p>el selctors de 3opara 3n select el errors select el user select el isSubmeted kol dol observables we fe el template htst5dmhom be el async pipe 2al fe 7l a7sn enk tgm3 kol el observables dol fe observable wahed</p>
+<p>ai select pt3mlo mn el stroe dh 3opara 3n observable for example this.store.select('auth') we lma ptst5dmo fe el template ptst5dm kaza asyn pipe tp lo enta 3amel select kter kda ht3ml async kter 2alk fe 7l a7sn mn kda</p>
+<p>htst5dm el combineLaste we de ptgm3 kol el values ly rag3a mn kaza observable be el shkl dh </p>
+<div>
+    <img src="images/Screenshot 2024-09-13 225525.png" alt="">
+</div>
+  <p> we fe el template ht7ot el html pta3k kolo fe ngContainer we t7ot el condition dh fe el ngContainer kda *ngIf="data$ | async as data" ps el data de feha kol el values ly rag3a mn kol el observables ly fe combineLaste we m4 ht7tag tst5dm el async pipe 8er mra wahda  </p>
+<div>
+   <img src="images/Screenshot 2024-09-13 225706.png" alt="">
+</div>
+<p>p3d ma 3mlt signup 3mlt action ly pynady 3la el effect we el effect pynady 3la action el success we action el success pynady 3la el reducer we el reducer py7fz el user fe el store tp fe so2al mohm 3ayz a7fz el token fe local storage a3ml dh fen  ? 2alk mt3ml4 dh fe el reducer , el reducer just for modify the store omal t3ml dh fen  ? fe el effect we hoa py2ol en el get we el set fe local storage dh pytkrr fe amaken kter fa 3mlha fe service we ystd3eha e ai mkan y7tag localStorage</p>
+<p>
+  ebtda ytklm 3n el login nfs kol 7aga fe el regester awel 7aga 3ml data type le el login request body p3d kda 3ml el method el request fe el service p3d kda 3ml action we reducer we effect we hynady 3la el action fe el login component
+</p>
+<p>
+   hoa py7fz el error ly rage3 mn el login or register fe property wahda fe el store fa dh momkn y3ml moshkla zi lma y7sl error fe el login we tro7 sf7et el signup htla2y error el login mogod fe el signup fa 2alk hn7l el moshkla de be el ngrx router be kol basata ht2ol en m3 kol routing y7sl 5ly el property ly 4ayla el error tb2a null htla2y dh fe el auth reducers
+</p>
+<p>ezay tst5dm ngrx router , awel 7aga t3ml install le el package htla2y el command fe el docs  tany 7aga t3mlha import fe el main ts zi ma hoa 3amel fe code el project p3d kda tst5dmha fe el reducer</p>
+<p>ebtda ytklm 3n el navbar ebtda y3ml select le el current user we ytcheck hl hoa mogod wlla l2 34an lo mogod y3rd kaza m4 mogod y3rd kaza check the topbar component in project source code</p>
+<p>lma pt3ml login or signup pyrg3lk el user fe el response lkn lo 3mlt refresh el user hyter fa enta htt4ek lo fe token fe localstorage ht3ml api call 34an tgep el current user fa hoa hy3ml el api call fe el auth service we y3ml el action ly hynady 3la el effect we el effect tnady 3la action tany we el action el tany ynady 3la reducer we el reducer t7fz el user fe el store ,,, hn3ml dispatch le el action fe el app component</p>
+<p>3ml token interceptor 34an yb3t el token fe kol request</p>
+<p>el effect ly pygep el current user pytcheck el awel lo fe token y3ml el request ly pygep el user mfesh token pynady 3la el error action ly py5ly el current user = null 3n tre2 el reducer</p>
+<p>ebtda yd5ol fe module gded fe el project ly hoa el feed dh 7aga zi facebook posts kda</p>
+<p>mfesh gded 3ml el interfaces 3ml el service we 3ml feha el method ly ptfetch el feed 3ml action effect reducer lkn fe el reducer est5dm el ngrx router 34an m3 el router navigation y3ml reset le el data</p>
+<p>fe el project ly hoa py3mlo fe 7aga esmha article details el effect we el reducers pto3ha py3mlhom provide fe file el routing leh ? 34an el article details m4 sharable lkn ai 7aga sharable pt3mlha provide fe el main ts folder el article ht4of ezai 3ml provide fe el route ts</p>
+
+
+
+
 </body>
 </html>

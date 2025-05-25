@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content</title>
+</head>
+<body>
+        <h1>Content</h1>
+        <ul id="ul"></ul>
+
+        <script>
+            let lis = [
+                {link:'angular_revesion.html',title:'Angular'},
+                {link:'command_line.html',title:'Command Line'},
+                {link:'css_revesion.html',title:'CSS'},
+                {link:'datastructure_algorithms_js.html',title:'datastructure_algorithms_js'},
+                {link:'github_revesion.html',title:'github'},
+                {link:'js_revesion.html',title:'Javascript'},
+                {link:'ngrx.html',title:'NGRX'},
+                {link:'RXJS.html',title:'RXJS'},
+                {link:'scss_revesion.html',title:'SCSS'},
+                {link:'seo_toturoal.html',title:'SEO'},
+                {link:'typesecript_revesion.html',title:'Typescript'},
+            ]
+            let ul = document.getElementById('ul')
+            let content = '';
+            lis.forEach(i => {
+                content+=`<li><a href="${i.link}" target="_blank">${i.title}</a></li>`
+            })
+            ul.innerHTML=content
+        </script>
+</body>
+</html>
