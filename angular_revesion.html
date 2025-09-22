@@ -118,9 +118,29 @@
       >ai topik mtkrr fe mnate2 mokhtlfa 7ottoh fe el section pta3o y3ny lo katep 3n el forms fe aktr mn mkan gm3hom kolhom fe mkan wahed</p>
     <div>
 
+	<div style="text-align: center">
+			<img src="images/ng1.png" alt="" />
+		</div>
+		<p>why to use angular not vanilla javascript ?</p>
+		<p>
+			34an angular htsa3dk fe el complex projects we apst kter mn js t2dr t3ml
+			access le el html code bshola 3la 3ks js we kman t2dr tkt logic fe el html
+			direct kol dh angular ptshlo 3lek , we kman pnstdm typescript fe angular
+			we de miza koisa enk tstfad beha
+		</p>
+    <p>py2olk index.html m4 m3mol feh ai js imports le tag el script y3ny lkn lo ft7t el browser we 3mlt view page source htla2y file js fe el index.html dh pyt3mlo import lma bt3ml build and serve le el project</p>
+    <p>py2olk el main.js file py3ml 7aga mohma pynady 3la el method ly esmha bootstrapApplication we de btpasy leha el root component pta3k zi el app component mslan esm el method de htla2eha fe el versions el gdeda bdaytn mn 17 , el method de pt3ml replace le el root tag ly fe index.html be el ts code 34an y7sl render le el project 3la el browser ab2a shof el code pta3 main.js swa2 fe project version gded or 2dem </p>
 
+	<div style="text-align: center">
+			<img src="images/ng2.jpeg" alt="" />
+		</div>
+    <p>el mfrod ptla2y el assets folder m3mol leh import fe angular.json fe el build property lo ml2tosh fe el versions el hdesa t2dr tdefo bnfsk</p>
+ <p>zi el sora ly gaia de mkn4 m3mol import le assets we max 3ml import le assets</p>
+	<div style="text-align: center">
+			<img src="images/ngassets.png" alt="" />
+		</div>
 
-
+<p>fe el versions el gdeda fe folder esmo public lo 7tet fe sora t2dr tstd3eha mn 8er esm el folder kda y3ny src="image-name.png" m4 lazem t3ml kda src="public/image-name.png"</p>
         <p>Angular ptsa3dk t3ml single page application y3ny ptgep file html wahed fkt we file javascript wahed fkt we el entkal ben el sf7at bytm btre2a mo3yna fe javascript bdon reload</p>
         <p>awel version ef angular kan esmo angularjs p3d kda angular kolha etktpt mn awel we gded bdaytn mn angular 2 we be el monsapa max py2ol en version 3 7slo skip ps m2alsh leh </p>
         <!-- ------------------------------ -->
@@ -163,6 +183,8 @@
         <li>t2dr prdo trun el project be <mark>npm start</mark> mmfe4 ai fr2 ben npm start we ng s ,,, npm start 5lf el kwalis ptnady 3la ng s </li>
         <li>lo pt48l aktr mn application mynf34 kolhom 3la nfs el port ptft7 el project fe port gded kda <br><mark>ng s --port 2154 -o</mark>
           ai arp3 arkam</li>
+        <li><mark>Angular project structure</mark></li>
+        <li>py2olk 3ndk files 5asa be el TS zi mslan tsconfig.app.json el files de bt77km fe el ts py7slo compile ezay , we files 5asa be el packagees zi package.json we de feha el packages pta3tk , we kman angular.json file fe global configiration</li>
         <li>fe folder esmo <mark>e2e</mark> dh khas b el testing</li>
         <li> fe folder esmo <mark>node-modules</mark> dh feh kol el mktbat pta3et angular</li>
         <li> fe file esmo <mark>editor.config</mark> dh configration le el editor 34an lo kaza 7d 48al 3la el project yb2a fe tre2a wa7da kolhom ma4yen 3leha nfs el mo7aza mslan we hakaza</li>
@@ -210,6 +232,13 @@
           masa7a 3al el fady t2dr tktp code html , css be el tre2a ly fe el sora de we prdo pnstkhdmha le el test</li>
         <img src="images/kmr1.PNG">
         <img src="images/kmr2.PNG">
+        <li><mark>Attribute selector</mark></li>
+        <li>attribute selector 3opara 3n component 3ady gdan ps el selector pta3o mo5tlf lo 7tet el selector dh fe ai html tag as directive or as attribute el content ly fe el template pta3 el attribute selector component hyt7t fe el html tag dh y3ny nftrd 3mlt component we fe el selector pta3o 5leto kda [appButton] kda lo 7tet el attribute dh fe ai html tag kol el content pta3o hyt7t fe el tag </li>
+        <li>for example : selector:button[appButton] dh el selector ly fe el component we tegy fe ai tag t7t el attribute dh < button appButton >  < /button> kda kol mo7twa el component hyt7t fe el button</li>
+        <li>leh pn3ml kol dh 34an lo fe mo7twa pytkrr fe amaken kter we enta m4 3ayz tkrro kol shoia ,,, ht2ol ma n3ml shared component we nstd3eh y3ny mslan n3ml app-button we nstd3eh fe ai 7ta hna maximilian 2al el dom hyb2a 3amel kda app-component we goawh button 2alk kda app-button dh zyada momken nst8na 3no be el tre2a pta3et attribute selector ,,, m3loma mohma lazaem tkon 3amel import le el component ly wa5ed attribute selector fe el mkan ly htst5dmo lo enta standalone ,, m3rf4 el attribute selector pynf3 fe el modules wlla l2</li>
+        <li>t2dr tktp multiple selectors we tfsl ben kol wahed be comma kda selector:"button[appButton] a[appButton] " m3naha ai a tag or button tag wa5ed el directive dh appButton</li>
+        <li>fe property esmha host pt2pl object t2dr mn 5lalha tt7km fe el host ly hoa el parent tdeflo class or click event , lo fe el child fe ng-content el style ly fe el child m4 hytnfz 3la el tags ly gaia be el ng-content 34an enta fe el css mslan 3amel kda .parent .child {color:red} we mfe4 parent class in your child component fe 7len enk tro7 t7ot parent class in the parent component fe el child selectpr ly fe el parent ps momkn tnsa t3ml kda  we el 7l el tany enk tdef parent class le el parent 3n tre2 host property el class ly htdefo be el host property hytdaf le el selector fe ai mkan tstd3y feh el selector dh ps pshrt enk t3mll viewencapolation :none inside your child component or use ngdeep inisde your css child component</li>
+        <li>el host property in comonent decorator hwa hwa el hostbinding and hostListiner</li>
         <li><mark>app.module</mark></li>
         <li>app.module dh ly pyder el project kolo awel array esmo <mark>declarations</mark> dh pyt7t feh asamy el
           components kolha
@@ -341,16 +370,17 @@
           </p>
 
 
-
-          fe 7aga esmha <mark>two way data binding</mark> y3ny lo ms7t 7aga mn el variable ysm3 fe el moke3 lo ms7t 7aga
-          mn el mok3 ysm3 fe el variable<br>
+          <p id="six"></p>
+          fe 7aga esmha <mark>two way data binding</mark> y3ny lo 3mlt change fe el ts ysm3 fe el template lo 3mlt change fe el template ysm3 fe el ts<br>
           msal y3ny lo fe mot8er wa5ed kyma esmha ahmed we ana p3rd klmet ahmed 3aez lo ktpt fe input y8rly klmet ahmed
           <br>
           pyt3ml ezai el tow way data binding be 7aga esmha banan in a box<br>
           <mark> [(ngModel)]="esm el variable"</mark> pst5dmha fe el form<br>
           lazm t3mlha import fe app.module 3a4an t3rf tst5dmha <br>
-          <mark id="six">import {FormsModule} from "@angular/forms"</mark><br>
+          <mark >import {FormsModule} from "@angular/forms"</mark><br>
           we tnzl t7otha fe array el import<br>
+          <p><mark>Signals with two way data binding :</mark> nfs kol 7aga apl kda el fr2 en el variable hykon signal example: </p>
+          <p>x = signal('') < input [(ngModel)]="x" >  m4 ht2ol x() fe el ngModel l2 x ps lo 3mlt x() hydrp</p>
           <p>ezai a7ot fe tag el html variable amsk peh eltag el7war dh esmo <mark>template variable</mark> aw template reference</p>
           <p>
             < input type="text" #userName (keyup.enter)="clickMe(userName)">
@@ -451,6 +481,10 @@
           <p>
             < ng-content select="h1"> </ ng-content>
           </p>
+             <p>
+              t2dr tselect aktr mn 7aga we tfsl benhom be comma <br>
+            < ng-content select="h1,p"> </ ng-content>
+          </p>
           <p>ng-content htt4al we yt7t mkanha ai 7aga gaia mn el selector ps lo 7tet select attribute fe el ng-content tag kda m4 htstd3y 8er ly enta 3amlo select we hyfks le el pa2y</p>
           <p id="contentChild"><mark>ml7oza mohma</mark> kona pn3ml template variable fe el tag kda #Name we lma agy astlmo kont pstlmo be @viewChild typ el tag ly lessa kona pntklm 3no ly hoa ptktpo we enta ptstd3y el selector pta3 ng-content dh lo 7ttlo template variable m4 hynf3 tktnso be @viewChild fe 7aga tania esmha @ContentChild("varNam") anyName we grp a3rdha fe el console we yofdl t3rdha fe ngAfterContentInit 3a4an tdmn n kol el tags ly gaia be el ng-content tkon et3rdt </p>
           <p>typ lo aktr mn ng-content we est5dmt @ContentChild hy3rd awel wa7ed ps 3ayzhom kolhom tst5dm
@@ -466,8 +500,11 @@
           </p>
           <p>lo 3mlt fe css el home component h1{color red } ai h1 fe el component hy7s be el style ly fe el home css lkn lo fe h1 gailk be el ng-content m4 hy7s be el style</p>
           <p>fe 7l t2dr t3mlo 34an ai tag gai be el ng content y7s be el style ly fe el component el decorator ly fo2 esm el class 3ltol tzod feh property esmha encapsoluation:ViewEncapsolution.none kda y7s be ai t8eer el default ViewEncapsolution.Emulated we la yofdl enk t5leha none a4t8l be el defalut afdl</p>
+
           <p><mark>ViewEncapsolution</mark></p>
           <p>angular ptdef le kol tag attriputes faydedt el attributes de en kol component ykon leh style 5as beh we el style pta3 component mo3yn m2sr4 3la component tany hoa dh el ViewEncapsolution t2dr fe el decorator pta3 el component t5leh none zi a mktop fo2 we be el shkl dh ai style htktpo fe el component hytnfz 3la el project kolo</p>
+          <p><mark>If you use multiple < ng-content > tags without the select attribute in an Angular component, only the first <ng-content> will be used to project the entire content passed from the parent component — the rest will be ignored.
+</mark></p>
           <p>============</p>
           <p id="view">p3d ma 7tet #anyname fe el tag a2dr a3rfo fe mlf el ts 3n tre2 <mark>@viewChild</mark> zi el
             sorten</p>
@@ -481,6 +518,14 @@
           </div>
           <img src="images/vchild.PNG">
           <img src="images/vichild.PNG">
+          <p><mark>Signal viewChild</mark></p>
+          <p>pt3ml import le viewChild from angualr core v small</p>
+          <p>example : form = viewChild< ElementRef< HTMLFormElement >  >('form') t2dr tpasy le viewChild template valriable ly hoa pykon kda fe el template #form we t2dr kman tpasy childComponent</p>
+          <p>ptnady 3leha 3ady zi el viewChild decorator this.form().nativeElement.reset() lkn hna hyzhrlk error en el object momkn yb2a undefiend 34an momkn el template mykon4 feha template variable esmo form fa el 7l tst5dm ? kda this.form()?.nativeElement.reset() or tst5dm .required we enta pt3rf el signal view child 34qn t3rf el ts en el html element dh mogod we m4 momkn ykon undefiend</p>
+          <p>form = viewChild.required< ElementRef< HTMLFormElement >  >('form')</p>
+          <p>nfs kol 7aga m3 viewChildren signal we nfs el klam m3 contentChild signa and contentChildren signal</p>
+          <p>Works only inside standalone components, signals-based setup, or inside component inputs/constructors.</p>
+          <img src="images/Screenshot 2025-07-24 192002.png">
           <p><mark>@viewChildren()</mark></p>
           <p>lo 3ndk aktr mn tag wa5ed #name lo get t3rdhom be el viewChild hy3rdlk awel wa7ed ps lo 3ayz t3rdhom kolhm ptst5dm @viewChildren(nameontag) anyname:QueryList< ElementRef > t2dr t7welha le Array we tloop 3leeha this.anyname.toArray()</p>
           <p>view child m4 pt4of 8er el direct element fe el component y3ny m4 ht4of el ng-content</p>
@@ -526,11 +571,16 @@
           <div>
              <img src="images/2ay.png">
           </div>
-          <p><mark>input signal, output signal</mark></p>
+          <p>tp t3ml dh ezai be el signals ? be est5dam 7aga esmha <mark>model</mark> pt3mlha import from angular core fe component el child</p>
+          <p>el child selector in parent component htpaselo el input name 3ady < childcomponent  [(size)]="parentSizeProperty"> </p>
+          <p>we goa el child component htktp esm el input kda ===> size = model<any>()</p>
+          <p>we lma t7tag t8yr kemet el size hykon kda size.set(value) we fe el child templae < input [(ngModel)]='size()'  kda ai t8eer mn el parent ysm3 fe el child we el 3ks</p>
+          <p><mark>input signal, output</mark></p>
           <p>el input decorator pywd7lk el 3oyop pta3to rkm wahed p2olk lo 3mlt input mn 8er ma tdelo default value hy7sl error we 34an el error yro7 pt7ot defalut value kda @input() anyName:number = 5 py2olk ps enta momken mtp2a4 3ayz t7ot defalut value fa pt7ot 3lamet t3gop kda @input() anyName!:number = 5 ,,, py2olk ps dh m4 a7sn 7aga </p>
           <p>tany 7aga py2olk lo enta 3ayz tnfz 7aga mo3yna m3 kol t8eer y7sl le el input decorator pt3ml kda fe el ngonchanges we prdo dh m4 a7sn 7aga </p>
-          <p>2alk el signal input 7let el mshakel de pt3ml import le el input el i  small we lo 3ayz t5ly el input required pykon kda variableName = input.required<number>() lo m4 3ayz required 4el klmet required ,, t2dr t3ml update le el signal inputs 3ady y3ny m4 readonly  </p>
+          <p>2alk el signal input 7let el mshakel de pt3ml import le el input el i  small we lo 3ayz t5ly el input required pykon kda variableName = input.required<number>() lo m4 3ayz required 4el klmet required ,, t2dr t3ml update le el signal inputs ps mn el parent 3ady y3ny m4 readonly lkn mt2dr4 t3ml update le el input signal mn el child  </p>
           <p>pdl ma tst5dm el ngonchanges htst5dm el computed 34an lo 7sl ai change fe el input signal el computed ttnfz we t3ml fe el computed ai lojec enta 3ayzo</p>
+          <p>el output function is not a signal</p>
           <p>el output kol el t8er ly hy7sl feh eno pdl ma kan kda =>  @Output() name = new EventEmitter<number>() hykon kda pshkl apst bkter,, name = output<number>() we el emit p7sl pnfs el tre2a mfe4 fr2 ,,, name.emit(value)</p>
           <p>fe 7aga gdeda lo 3ndk output we observable fe el child component we 3az kol ma el observable dh y2met data el output 2met nfs el data dh pytm 3n tre2 el method de <mark>outputFromObservaable()</mark> we tpasy leha el observale example  obs$ = of(1,2,3); testOutPut = outputFromObservaable(this.obs$) ps kda we fe el selector pta3 el child tnady 3la el output 3ad < app-child-selector (testOutPut)="method in parent($event)"  /> kda kol ma el observable emit data el output ha emit data</p>
           <p>tp lo 3ayz el 3ks kol ma el output signal yemit data el observable ly fe el child yemit nfs el data hb2a kda => testOutput = Output(); obs$ = outputToObservable(this.testOutput) ps kda ro7 a3ml subscribe 3la el obs$ htla2y en kol ma el output yemit data el obs$ beemit nfs el data</p>
@@ -732,13 +782,24 @@
                   pttnfz m3 kol change detection y7sl y3ny kol t8eer 7sl fe el html we ykon el html kolo et7ml we py7sl update le el value pta3et viewChild & viewChildren
             </p>
                 <p><mark>ngOnDestroy</mark> de pttnfz p3d ma t2fl el sf7a</p>
+              <p><mark>DestroyRef</mark> zhrt fe version 16 faydtha eh enk tsdr tstd3eha inside a function mn 8er ma t7tag t3ml global variable 34an t3ml unsubscribe le observable mslan</p>
+              <p>for example kona bn3ml variable pra 5ales fe el class y3ny m4 goa ai method we p3d kda el method ly ptgep el data n7otha fe el variable dh 34an n3ml unsibscribe fe el ngOndestroy fa kda etret t3ml global variabel lkn destroyRef t2dr tst5dmha inside the method we htwfr 3lek</p>
+              <p>example:: </p>
+              <div>
+                <img src="images/destroyref.png" alt="">
+              </div>
+              <p>fe el life cycle hooks lessa m7tag tfhmha aktr p3d ma tfhm viewchild ciewchildreen we hakaza </p>
 
-                <p>fe el life cycle hooks lessa m7tag tfhmha aktr p3d ma tfhm viewchild ciewchildreen we hakaza </p>
 
 
 
-
-
+              <p><mark>afterEveryRender() afterNextRender()</mark></p>
+              <p>pt3mlhom import fe angular core m4 global methods zi ai method fe el life cycle hooks lkn ptnady 3lehom inside another method</p>
+              <p>kol wahda fehom pta5od call back function as an argument</p>
+              <p>el etnen pytnfzo p3d ma el dom ykon gahez we pytnfzo fe lma y7sl change inside the component ly enta mst5dmhom fe el fr2 en afterEveryRender pttnfz m3 kol change lkn afterNextRender execute once</p>
+              <p>afterEveryREnder 7slha rename y3ny el awel kan esmha afterRender dlo2ty esmha afterEveryREnder</p>
+              <p>ab2a et2kd pytnfzo lo 7sl change fe nfs el component ly mst5dmhom feh wlla lo 7sl change in any component</p>
+              <img src="images/81770299-6058-465f-a226-bb7b823ef31c.jfif">
                 <h1><mark id="pipe">Pipe</mark></h1>
                 <h1><mark>built in pipe</mark></h1>
                 <p>
@@ -791,6 +852,7 @@
                   <mark>pure:false</mark>
 
                 </p>
+                <p>by default pure be true we dh 34an m4 m3 kol change fe el template el pipe ttnfz py7awlo ymn3o enha ttnfz kol shoia lkn lo enta fe case mo3yna m7tag el pipe tra2ep el changes pt5ly pure:false</p>
 <p>dh msal 3la pipe ptakhod array we trg3  el rkm el zogy ps</p>
 <img src="images/evenPipe.PNG" alt="">
 <img src="images/evenPipe2.PNG" alt="">
@@ -1005,6 +1067,7 @@
                 <p>
                    zman kona pnrpot el service be el app module 3n tre2 enna n7otha fe arra el providers lkn dlo2ty dh py7sl be tre2a tania enk fe el service tst5dm decorator esmo injectable we goah t2ol providein:'root'
                 </p>
+                <p><mark>providein:'root'</mark> m3naha en el service de a2dr a3mlha inject fe ai component ao ai class fe el project</p>
                 ezai arpot kol component be el service awel 7aga p3ml
                 <mark>imoprt {nameService} from "../name.service"</mark>
                 <br>
@@ -1688,7 +1751,7 @@
 
 <p id="ChangeDetectionStrategy"><mark>Change Detection Strategy</mark></p>
 <p>lma ptdef data le array mslan we el html y7slo update be el data el gdeda dh kda esmo change detectef</p>
-<p>el change detecteve py7sl fe tlt 7alat events zi click submit we hakaza .. etnen el fetch data mn el server talata el 7agat ly mortpta be w2t zi set time out set interval </p>
+<p>el change detecteve py7sl fe tlt 7alat events zi click submit we hakaza .. etnen el fetch data mn el server talata el 7agat ly mortpta be w2t zi set time out set interval ,, el change detection hytnfz fe el tlt 7alat dol 7ta lo m7sl4 t8er fe el data </p>
 <p>kol component 3ndo change detection pta3o ai t8yeer hy7sl fe ai component Angular ptlf 3la el components kolha 34an t3ml update le el t8eer ly 7sl dh pt3ml update fe el components tree from top to bottom</p>
 <p>py2olk momken fe components enta mot2kd en mfesh t8eer hy7sl feha fa m4 m7tag m3 kol change detection y7sl check fe el component dh t2dr tw2f el check change detection fe el components ly enta m7tagha 34an twfr chekat t3ml kda 3n tre2 el decorator ly fo2 esm el class tzod property changeDetection:changeDetectionStrategy.onPush kda enta w2ft el check fe el component dh we ai t8eer hy7sl angular htt4ek 3la el project kolo ma3ada el component dh</p>
 <p>typ el component y enta w2ft feh el check kda lo 7sl feh t8eer m4 hysm3 y3ny lo array pt3rdo we 3mlt push le item gded m4 hyt4af 2alk angular ptpos 3la el reference el 2dem we el update m4 hytnfz ella m3 reference gded 3ayz el update y7sl a3ml reference gded kol ma tpush le el array t3ml reference gded kda arra=[...arra,newItem] </p>
@@ -1698,6 +1761,20 @@
 <p>el 5olasa lo fe component enta mot2kd eno m4 hy7sl fe changes yb2a fe el decrator pta3o emn3 el check 34an m4 kol shoia y7sl check fe el component dh</p>
 <p>sa3at pygelk error Expression has changed after it was checked el error dh pydrp fe 7alet en p3d ma angular 3mlt check enta 8yrt el value tany </p>
 <p>exmaple msla variable loading = true we lma el data tege mn el server = false lo 3mlt loading=false fe el ngAfterViewInit hydrp el error leh ? 34an ngAfterViewInt pttnfz p3d el angular check lkn el ngonint pttnfz apl el angular check lo 5let loading = false fe el ngonint el error m4 hydrp 34an ai t8eer p3d el angular check hydrp error</p>
+<p><mark>Change detection MAximilian Notes</mark></p>
+<p>ezai change detection py7sl fe angular py7sl 3n tre2 zone.js library ai change py7sl 34an yzhr fe el browser angular bt3ml check 3la kol el components fe el project kolo l8ayt ma twsl le el change dh we tzhro fe el brwoser</p>
+<p>py2olk fe el development mode angular pt3ml check mrten lkn fe el development mra wahda , tp leh mrten fe el development mrten ? l2n enta momken tkon 3amel logec pyrg3 valye we enta faker el logec dh hytnfz mra wahda lkn fe el 72e2a hoa pytnfz aktr mn mra m3 kol change detection we be el taly momkn yrg3lk value 8lt fa el check awel mra pyla2y el value fe tany check lo shaf en el value et8yrt pyrg3lk error ynbhk en m4 tpe3y el value tt8yr tany , value changed after checked</p>
+<p>py2olk avoid el methods inside el interpoltion l2nha httnfz aktr mn mra we lo htst5dm get prdo tkon simple l2nha httnfz m3 kol CD we dh hy2sr 3la el ada2</p>
+<p>angular m4 ptnfz el change detection lma el data ly fe el template tt8er ps kda l2 kman lo fe 7aga leha timer zi http request or settimeout 7ta lo m3mlo4 ai t8eer fe el templat prdo el change detection hytnfz tp lo fe p3d el a7ian 3ayz tnfz code mn 8er ma y7sl p3do change detection pt3ml import le ngzone fe el constctor</p>
+<p>p3d kda this.ngzone.runOutsideAngular(() => settimeout =>console.log('')) kda el code dh lma ytnfz m4 hy7sl change detection </p>
+<p><mark>onpush startigy</mark></p>
+<p>lo 5let fe el decorator pta3 el component .onpush kda fe kol change detection m4 hy7sl check 3la el component dh ela lo el @input pta3o et8yr el reference pta3o y3ny logoz2 mn array et8er m4 hy7sl check lazem el reference kolo yt8yer ao 7sl event fe el component ao lo enta 3mlt cd.detectChanges bshkl ydwy</p>
+<p>dh hyfedk fe eh htwfr checks mlhash lzma we el performance ykon afdl</p>
+<p>py2olk lo enta ptpasy data le component we ptst2plha 3n tres2 @input we el component dh onpush kol ma y7sl t8eer fe el input reference el change detection hy4t8l ps lo est5dmt service not @input y3n el component pyst2pl el data mn el service m3=4 mn @input kda dlo2ty mfe4 input aslan 34an lo 7slo change el changedetection y4t8l tp eh ly hy7sl ? lo enta mst5dm signal fe el service kol 7aga ht4t8l tpe3y el change detection fe el onpush component hy4t8l kol ma el signal y7slo change lkn lo array 3ady m4 signal mfesh ai t8eer hy7sl lo el array dh 7slo change ,,, y3ny lo onpush component we py3rd list fe el template el template de gaia mn service we feha array m4 signal m4 hy7sl ai t8eer lo 3mlt push le item gded fe el array n7lha ezai ?? </p>
+<p>2alk ppsata ht3ml change detection manualy using cd.markForCheck() fe el case ly hoa shr7ha el service feha behavior subject el component bysubscribe 3leh we fe el subscribe cd.markForCheck() de m3naha fe el change detection ly gaia a3ml change detection hna  ,, we kda estfdna be el onpush eno my3mlsh check kol shoia we kman 3mlan check m3 kol data btegey fe el subcribe on behaviorsubject</p>
+<p>py2olk fe el 7ala de enta p3ml subscribe 3la el behavoirsubject we kman markforcheck we kman unsubscribe lkn ASYNC PIPE ht3mlk kol dh lo est5dmtha fe el case de</p>
+<p><mark>ZONELESS</mark></p>
+<p>kol ly et7ka fe el change detection dh pytm tnfezo 3n tre2 zone.js py2olk tp lo enta mst5dm signals enta kda m4 m7tag zone.js l2n el signa by3ml check lma y7sl change ,, elawel zone.js kant pt2ol le angular hna 7sl change lkn lo estpdltha be elsignals el signal ht2ol le angular en hna 7sl change ao lo m4 ptst5dm signal lazem t3ml cd.detectChnages or cd.markForCheck</p>
 <p id="sharedmodule"><mark>Shared Module</mark></p>
 <p>aga pttkrr m3ka fe kol el project component mslan directive pipe ai aga b2a yofdl t3ml shared component tgm3 feh el 7agat ly pttkrr</p>
 <p>ht3ml import le shared module fe el app module we kman lo 3amel lazy loading module we m7tag 7aga mn el shared module yb2a t3ml import le shared module fe el lazy loading module we lazem t3ml export le ai 7aga fe el shared 34an t2dr tst5dmha fe ai 7ta t3mlha export fe array el epxorts</p>
@@ -1708,6 +1785,7 @@
 <p>el decorator ly esmo injectable ly pykon fe el services dh m3nah en el service de a2dr a3mlha inject fe ai component</p>
 <p>34an tstd3y service fe component lazme ykon leha provide lo mlha4 provide hyzhrlk error no provide el provide dh momken ykon fe el app module fe array el providers lkn dlo2ty m4 m7tag t7oto fe el provider mogrd ma t3ml service be el cli hyktp fe el decorator ly esmo injectable ly mogod fe el service hyktplk eno fe el root fa kda m4 m7tag t7otha fe el providers ht3mlha import 3ltol</p>
 <p>fe el klam 3n el inject 2alk t2dr t3ml inject le el title we t8yr el title pta3 el sf7a we kman inject le el meta we teef meta tags we t4el meta tags</p>
+<p>max pyshr7 el dependency injection beshkl tany py2olk lo 3mlt service esmha user mslan we get fe el component 3mlt x = new User() kda enta t2dr tst5dm ai 7aga fe el user service ps kda prdo enta wa5ed intance wahda mn el service we ai t8eer ht3mlo fe el service hy7sl fe el instance de ps , lkn lo 3ayz el service de tp2a instance wahda fe ai component ptast5dm el dependency injection 3n tre2 enk teinject el service fe el construtor we tp3an el service tkon provide in root</p>
 <h2 id="standalone"><mark>Standalone Components</mark></h2>
 <p>we dont need to make module every time we need to create component</p>
 <p>zhrt fe version 14 we mknt4 stable sa3tha ps dlo2ty p2t el defalut fe ai project gded</p>
@@ -1724,6 +1802,7 @@
 <p>typ hoa kan fate7 project 2dem we py7wel kol el components le standalone we 4al kol el components mn el declarations fe el app module na2es p2a el root component ly hoa el app component 4alo mn el app modules we 7to fe file el main js 8alpan fe version 17 dh hyt3ml lo7do 7to fe file el main js be el tre2a de estd3a function esmha bootstrapApplicaton(AppComponent) we mrr leha el app component we 7zf el app module 5ales we f3lan fe version 17 m4 htla2y app module</p>
 <p>services in standlone</p>
 <p>py2olk t2dr t7ot el services fe el decorator pta3 ai component fe property esmha providers ps kda kol component hyp2a 3ndo nos5 mo5tlfa mn nfs el service we el tre2a de mn import el service 2dema aslan , typ lo 3ayz kol el components t4of nfs el instance mn el service  ? yb2a tktp fe el service provide in root ao t7ot el service fe el providers fe al pp modules  ,type m3 el standalone components mfe4 app modules yb2a t7ot el services fe file el main js kda bootstrapApplicaton(AppComponent,{providers:[serviceName]}) ps enta m4 ht3ml kda fe el standalone components htktfy be el provide in root </p>
+<p>eh el fr2 pen injectable provide in root ly pn7otha fe l service we pen enk ttot el service fe el provider in app module or in providers in main ts el fr2 enk lma t3ml build lo 7atet prvide in root fe el service we mst5dmtha4 5ales fe el project m4 httl3 m3ak fe el build we de 7aga koisa 34an tstp3d el services ly mst5dmthash lkn lo 7attha fe main ts or app module lo m4 mst5dmha httl3 m3ak fe el build prdo ps fe kol el 7alat el service htkon mt4afa mn kol el components</p>
 <p>el routing fe el standalone project </p>
 <p>p3d ma ms7t el app module lazem angular tp2a 3arfa 3n el routing fa ht3ml import le el routermodule fe el app component we el main js file we kol dh hyt3ml lo7do fe version 17</p>
 <p id="lazyinstandalone"><mark>lazyloading in standalone components</mark></p>
@@ -1751,6 +1830,10 @@
 <p><mark>we hna by2olk lma t3ml el signal and computed fe service el computed hy7s be el changes l pt7sl fe el signal aian kan mst5dmo fe anho component mn 8er el 7aga le est5dam observables or subjects</mark></p>
 <p>computed is read only y3n m2dr4 a3mlha update or set</p>
 <p><mark>effect</mark> prdo import mn angular core ptktpha fe el ngonint pta5od arrow function we el effect de pttnfz kol ma y7sl update le el signal ly htmrro fe el effect ngoninit() {effect(() => console.log(this.signalAbove()))}</p>
+<img src="images/Screenshot 2025-07-24 212044.png" alt="">
+<p><mark>Signals with two way data binding :</mark> nfs kol 7aga apl kda el fr2 en el variable hykon signal example: </p>
+<p>x = signal('') < input [(ngModel)]="x" >  m4 ht2ol x() fe el ngModel l2 x ps lo 3mlt x() hydrp</p>
+<p>lo fe behaviorSubject fe service kona pn7tag nmn3 ai component eno y7ot data fe el behaviorSubject dh 34an n5ly msdr el data kolo mn mkan wahed we nmn3 7dos m4akel fe el subscribe fa 34an n3ml kda kona bn7ot el behaviorsubject fe variable we n3ml variable tany we n2ol asObservale() kda x = new behaviorSubject() z = this.x.asObservable() nfs el modo3 dh mogod fe el signals lo m7tag tmn3 ai component eno ye update el siganl ptst5dm asReadonly() ,,,, <mark>x = signal< any[] >() z = this.x.asReadOnly()</mark></p>
 <p><mark>signals with RxJS</mark></p>
 <p>ptbtdy ttklm 3n example be el rxjs p3d kda ht3mlo be el signals</p>
 <p>fe side bar el data pta3to btegy mn el backend  fe el service 3mlt varibale pysway http get request listOfData$= http.get() </p>
